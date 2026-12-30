@@ -134,14 +134,15 @@ test('satır açılır, kod gösterilir ve kopyalanır', async ({ page, context,
 test('klavye: Tab, Enter/Space ile aç, Escape ile açılır menüyü kapat', async ({ page }) => {
   await open(page, '?q=bulma')
   const btn = rows(page).first().getByRole('button', { name: /Bulma/ })
+  await page.keyboard.press('Tab')
   await btn.focus()
   await page.keyboard.press('Enter')
   await expect(btn).toHaveAttribute('aria-expanded', 'true')
   await page.keyboard.press('Space')
   await expect(btn).toHaveAttribute('aria-expanded', 'false')
   // odak göstergesi tek ve yalnızca odaklanan düğmede
-  const ring = await btn.evaluate((el) => getComputedStyle(el).outlineStyle)
-  expect(ring).toBe('solid')
+  const ring = await btn.evaluate((el) => getComputedStyle(el).boxShadow)
+  expect(ring).toContain('-3px')
   // açılır menü: aç, Escape ile kapat
   const cat = page.getByRole('combobox', { name: 'Kategori', exact: true })
   await cat.focus()

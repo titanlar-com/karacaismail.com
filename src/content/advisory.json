@@ -1,0 +1,148 @@
+{
+  "main": {
+    "name": "İsmail Karaca",
+    "company": "Karaca Consultant A.Ş.",
+    "headline": "Stratejik yönetim danışmanlığı",
+    "intro": "Çalışan sayısı 200 ile 2.000 arasında olan şirketlerin sahipleri, yönetim kurulları ve genel müdürleriyle çalışıyoruz.",
+    "example": {
+      "title": "Örnek yönetim kararı",
+      "decision": "Talep arttı. Kapasiteyi nasıl artıralım?",
+      "options": ["Yeni üretim hattı", "Ek vardiya"],
+      "measure": "İki seçeneğin birim maliyetini ve teslim süresini farklı sipariş miktarlarında karşılaştırırız."
+    },
+    "lead": "İsmail Karaca çalışmaya liderlik eder. Ekibimizle yatırım seçeneklerinizi karşılaştırır, uygulama planını sizinle hazırlarız.",
+    "servicesTitle": "Hangi kararı vermeniz gerekiyor?",
+    "teamTitle": "İsmail Karaca ve ekibi",
+    "team": "İsmail Karaca danışmanlık çalışmalarına liderlik eder. Karaca Consultant A.Ş. ekibi, karar için gereken verileri yöneticilerinizle birlikte inceler. Kararı siz verirsiniz. Uygulamayı kimin yöneteceğini ve ilerlemeyi nasıl izleyeceğinizi birlikte belirleriz.",
+    "processTitle": "Nasıl çalışıyoruz?",
+    "steps": [
+      {
+        "title": "Kapsam ve takvim",
+        "text": "Ön görüşmede kararı ve son tarihi konuşuruz. İşin kapsamına ve verilerin hazır olmasına göre süreyi birlikte belirleriz."
+      },
+      {
+        "title": "Seçeneklerin karşılaştırılması",
+        "text": "Her seçeneğin maliyetini, beklenen katkısını ve risklerini karşılaştırırız. Varsayımlarımızı karar notunda açıkça belirtiriz."
+      },
+      {
+        "title": "Uygulama ve takip",
+        "text": "Seçtiğiniz yol için görevleri, sorumluları ve tarihleri içeren bir plan hazırlarız. İlk değerlendirmede hangi sonuçlara bakacağımızı kararlaştırırız."
+      }
+    ],
+    "contactTitle": "Ön görüşme isteyin",
+    "contact": "Adınızı, şirketinizi, kurumsal e-posta adresinizi ve görüşmek istediğiniz konuyu yazın. Gizli bilgi veya belge paylaşmayın.",
+    "groups": [
+      {
+        "title": "Büyüme ve değer",
+        "services": [
+          {
+            "slug": "buyume-stratejisi",
+            "title": "Büyüme stratejisi",
+            "symptom": "Yeni pazarlara girmek istiyorsunuz ama bütçeniz tümüne yetmiyor.",
+            "decision": "Hangi pazara önce yatırım yapmalıyız?",
+            "work": "Talebi, pazara giriş maliyetini ve mevcut kapasitenizi karşılaştırırız. Öncelikli pazar için ilk satış planını çıkarırız.",
+            "owner": "Yönetim kurulu yatırım sınırını belirler. Satış yöneticiniz ilk müşterilere ulaşma planını yürütür.",
+            "measure": "İlk satışa kadar geçen süreyi ve yeni pazardan elde edilen brüt kârı aylık izleriz."
+          },
+          {
+            "slug": "birlesme-ve-satin-alma",
+            "title": "Birleşme ve satın alma",
+            "symptom": "Bir şirketi satın alma fırsatı doğdu. İki ekibin birlikte nasıl çalışacağı belirsiz.",
+            "decision": "Satın alma büyüme hedefimize uygun mu?",
+            "work": "Ortak müşterileri, tekrarlanan işleri ve birleşme maliyetlerini inceleriz. Satın alma seçeneğini kendi kaynaklarınızla büyümeyle karşılaştırırız.",
+            "owner": "Yönetim kurulu kararı verir. Genel müdürünüz birimlerin geçiş planlarını bir araya getirir.",
+            "measure": "Geçiş maliyetini bütçeyle karşılaştırır, birleşme sonrasında kaybedilen müşteri oranını izleriz."
+          },
+          {
+            "slug": "ozel-sermaye",
+            "title": "Özel sermaye ve portföy şirketleri",
+            "symptom": "Yeni ortaklık sonrasında yönetim ekibi birçok iyileştirme önerisiyle karşı karşıya.",
+            "decision": "Portföy şirketinde ilk yüz günün öncelikleri ne olmalı?",
+            "work": "Satış, stok ve tahsilat verilerini inceleriz. Her girişimin nakde etkisini ve uygulama yükünü karşılaştırırız.",
+            "owner": "Fon temsilcisi ve genel müdür öncelikleri belirler. Her iş için bir yönetici görevlendirirler.",
+            "measure": "Tahsilat süresini, stok devir hızını ve faaliyetlerden sağlanan nakdi başlangıç değerleriyle karşılaştırırız."
+          },
+          {
+            "slug": "fiyat-ve-satis",
+            "title": "Fiyatlandırma ve satış",
+            "symptom": "Satışlar artıyor ama indirimler kârı düşürüyor.",
+            "decision": "Hangi müşterilere ne kadar indirim verebiliriz?",
+            "work": "Müşteri gruplarına göre satış ve hizmet maliyetlerini hesaplarız. İndirim sınırlarını ve istisnalar için onay adımlarını belirleriz.",
+            "owner": "Satış yöneticiniz yeni sınırları uygular. Finans ekibiniz indirimlerin kâra etkisini hesaplar.",
+            "measure": "Müşteri grubu bazında brüt kâr oranını ve satışa dönüşen tekliflerin payını karşılaştırırız."
+          }
+        ]
+      },
+      {
+        "title": "Verimlilik ve dönüşüm",
+        "services": [
+          {
+            "slug": "operasyon-ve-tedarik",
+            "title": "Operasyon ve tedarik",
+            "symptom": "Siparişler zamanında çıkmıyor ve acil sevkiyat giderleri yükseliyor.",
+            "decision": "Teslimatı hızlandırmak için önce hangi işi değiştirmeliyiz?",
+            "work": "Siparişten teslimata kadar bekleme sürelerini çıkarırız. Tedarikçi takvimi ve üretim sırasındaki değişiklikleri bir ürün grubunda deneriz.",
+            "owner": "Operasyon yöneticiniz denemeyi yürütür. Satın alma ekibiniz tedarikçilerle teslim tarihlerini netleştirir.",
+            "measure": "Zamanında teslim edilen siparişlerin oranını ve sipariş başına sevkiyat maliyetini deneme öncesiyle karşılaştırırız."
+          },
+          {
+            "slug": "teknoloji-veri-ve-yapay-zeka",
+            "title": "Teknoloji, veri ve yapay zekâ",
+            "symptom": "Birimler farklı yazılımlar öneriyor. Yatırımların ne kadar iş yükü azaltacağı bilinmiyor.",
+            "decision": "Hangi işte yapay zekâ yatırımını denemeliyiz?",
+            "work": "Tekrarlanan işleri, veri kalitesini ve hata maliyetini inceleriz. Seçilen iş için insan kontrolü içeren sınırlı bir deneme planlarız.",
+            "owner": "İlgili birim yöneticiniz sonuçları kontrol eder. Teknoloji ekibiniz veri erişimini ve sistemin çalışmasını yönetir.",
+            "measure": "İnsan kontrolü dahil işlem süresini, düzeltme gerektiren işlem oranını ve toplam maliyeti mevcut yöntemle karşılaştırırız."
+          }
+        ]
+      },
+      {
+        "title": "Kriz ve risk",
+        "services": [
+          {
+            "slug": "yeniden-yapilandirma",
+            "title": "Maliyet ve yeniden yapılandırma",
+            "symptom": "Tahsilatlar gecikiyor ve yaklaşan ödemeler nakit sıkışıklığı yaratıyor.",
+            "decision": "Hangi giderleri işi aksatmadan erteleyebiliriz?",
+            "work": "Haftalık nakit giriş ve çıkışlarını çıkarırız. Ödeme seçeneklerini üretim ve teslimat üzerindeki etkileriyle birlikte sıralarız.",
+            "owner": "Genel müdürünüz öncelikleri onaylar. Finans yöneticiniz ödeme takvimini günceller.",
+            "measure": "Her hafta gerçekleşen nakit bakiyesini tahminle karşılaştırır, geciken sipariş sayısını izleriz."
+          },
+          {
+            "slug": "surdurulebilirlik",
+            "title": "Sürdürülebilirlik ve kaynak kullanımı",
+            "symptom": "Enerji giderleri yükseliyor. Tesisler farklı tüketim verileriyle yatırım talep ediyor.",
+            "decision": "Enerji tasarrufu için önce hangi tesise yatırım yapmalıyız?",
+            "work": "Tesisleri üretim miktarına göre karşılaştırırız. Tasarruf seçenekleri için yatırım maliyetini ve geri ödeme süresini hesaplarız.",
+            "owner": "Tesis yöneticiniz tüketim verilerini doğrular. Yatırım kararını yönetim ekibiniz verir.",
+            "measure": "Ürün başına enerji tüketimini ve gerçekleşen tasarrufu yatırım öncesindeki aynı dönemle karşılaştırırız."
+          }
+        ]
+      },
+      {
+        "title": "Yönetim ve insan",
+        "services": [
+          {
+            "slug": "organizasyon-ve-liderlik",
+            "title": "Organizasyon ve liderlik",
+            "symptom": "Günlük kararlar bile genel müdürün onayını bekliyor.",
+            "decision": "Hangi kararları birim yöneticilerine devretmeliyiz?",
+            "work": "Geciken kararları inceleriz. Her karar için yetki sınırını, sorumluyu ve hangi durumda üst yönetime danışılacağını yazarız.",
+            "owner": "Genel müdürünüz yetki sınırlarını onaylar. Birim yöneticileriniz kendi alanlarındaki kararları takip eder.",
+            "measure": "Ortalama onay süresini ve üst yönetime geri dönen kararların payını izleriz."
+          },
+          {
+            "slug": "insan-kaynaklari",
+            "title": "İnsan kaynakları ve yan haklar",
+            "symptom": "Kritik görevlerde çalışanlar ayrılıyor. Mevcut yan hakların hangilerini değerli buldukları belirsiz.",
+            "decision": "Çalışanları elde tutmak için hangi yan hakları değiştirelim?",
+            "work": "Ayrılma nedenlerini ve çalışan geri bildirimlerini toplu olarak inceleriz. Farklı yan hak seçeneklerini kullanım ve bütçe açısından karşılaştırırız.",
+            "owner": "İnsan kaynakları yöneticiniz seçenekleri çalışanlarla değerlendirir. Yönetim ekibiniz bütçeyi onaylar.",
+            "measure": "Yan haklardan yararlananların payını ve kritik görevlerde kendi isteğiyle ayrılanların oranını dönemler arasında karşılaştırırız."
+          }
+        ]
+      }
+    ],
+    "drafts": ["Vergi, sigorta ve adli inceleme"]
+  }
+}

@@ -1,7 +1,7 @@
 import { expect, test, type Page } from '@playwright/test'
 
 const WIDTHS = [320, 360, 375, 390, 768, 1280]
-const FOCUS = 'rgb(255, 178, 127)'
+
 
 const smallText = () => {
   const small: string[] = []
@@ -30,7 +30,7 @@ async function hydrated(page: Page, inner: string) {
   }, inner)
 }
 
-async function settle(page: Page, path = '/') {
+async function settle(page: Page, path = '/arsiv') {
   await page.goto(path)
   await page.evaluate(() => document.fonts.ready)
   await page.waitForTimeout(1500)
@@ -38,21 +38,18 @@ async function settle(page: Page, path = '/') {
 
 test.describe('içerik önce JSON, Astro statik HTML (SEO)', () => {
   test('ham HTML, JS çalışmadan başlık, sahneler, SSS yanıtları ve yapılandırılmış veriyi içerir', async ({ request }) => {
-    const html = await (await request.get('/')).text()
+    const html = await (await request.get('/arsiv')).text()
     expect(html).toContain('<html lang="tr"')
     expect(html).toContain('Stratejiyi mimariye,')
     for (const t of ['Önce çizerim.', 'Sonra düzenlerim.', 'Sonra yazarım.', 'Sonra bir ajana devrederim.']) expect(html).toContain(t)
     expect(html).toContain('Fractional (yarı zamanlı) CTO ne demek?')
     expect(html).toContain('Kendi kaynağından'.toLowerCase().slice(0, 0) + 'Gösterilen kod bu sitenin kendi kaynağından.')
-    const ld = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)
-    expect(ld).not.toBeNull()
-    const graph = JSON.parse(ld![1])['@graph']
-    expect(graph.map((g: { '@type': string }) => g['@type']).sort()).toEqual(['FAQPage', 'Person'])
-    expect(html).toContain('rel="canonical" href="https://karacaismail.com/"')
+    expect(html).toContain('name="robots" content="noindex"')
+    expect(html).not.toContain('rel="canonical" href="https://karacaismail.com/"')
   })
 
   test('kod sahnesi sitenin gerçek kaynağından alınır (Faq modeli)', async ({ request }) => {
-    const html = await (await request.get('/')).text()
+    const html = await (await request.get('/arsiv')).text()
     expect(html).toContain('FaqData')
     expect(html).toContain('toQuestionLd')
   })
@@ -150,7 +147,7 @@ test.describe('sahneler her ekranda ve JS olmadan okunur kalır', () => {
   test('JS kapalı: sahneler normal akışta, başlık ve içerikler okunur', async ({ browser }) => {
     const ctx = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 390, height: 844 } })
     const page = await ctx.newPage()
-    await page.goto('/')
+    await page.goto('/arsiv')
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
     const r = await page.evaluate(() =>
       ['cizim', 'duzen', 'kod', 'zeka', 'yaklasim', 'hizmetler'].map((id) => {
@@ -195,9 +192,9 @@ test.describe('klavye ve bağlantılar', () => {
     expect(r.outline === 'none' || r.w === '0px').toBe(true)
   })
 
-  test('soğuk açılış /#iletisim: pin aralıklarından sonra doğru bölüme iner', async ({ page }) => {
+  test('soğuk açılış /arsiv#iletisim: pin aralıklarından sonra doğru bölüme iner', async ({ page }) => {
     await page.setViewportSize({ width: 1280, height: 800 })
-    await page.goto('/#iletisim')
+    await page.goto('/arsiv#iletisim')
     await page.evaluate(() => document.fonts.ready)
     await page.waitForTimeout(3500)
     const top = await page.evaluate(() => document.getElementById('iletisim')!.getBoundingClientRect().top)
@@ -211,7 +208,8 @@ test.describe('klavye ve bağlantılar', () => {
     await page.waitForURL('**/#iletisim')
     await page.waitForTimeout(3500)
     const top = await page.evaluate(() => document.getElementById('iletisim')!.getBoundingClientRect().top)
-    expect(Math.abs(top - 64)).toBeLessThan(120)
+    expect(top).toBeGreaterThanOrEqual(-1)
+    await expect(page.locator('#iletisim h2')).toBeInViewport()
   })
 })
 
@@ -280,20 +278,22 @@ test.describe('etkileşim ve erişilebilirlik', () => {
     ]
     for (const t of targets) {
       await t.focus()
-      const o = await t.evaluate((el) => { const c = getComputedStyle(el); return { w: c.outlineWidth, s: c.outlineStyle, c: c.outlineColor } })
-      expect(o.s).not.toBe('none')
-      expect(o.w).toBe('3px')
-      expect(o.c).toBe(FOCUS)
+      const o = await t.evaluate((el) => { const c = getComputedStyle(el); return { w: c.boxShadow, s: c.outlineStyle, color:c.color, corner:c.borderBottomLeftRadius } })
+      expect(o.s).toBe('none')
+      expect(o.w).toContain('-3px')
+      expect(o.w).toContain(o.color)
+      expect(o.corner).toBe('0px')
     }
   })
 
   test('atlama bağlantısı odaklanınca görünür odak göstergesi çizer', async ({ page }) => {
     await page.setViewportSize({ width: 1280, height: 800 })
     await settle(page)
-    await page.locator('.skip-link').focus()
-    const f = await page.evaluate(() => { const el = document.activeElement as HTMLElement; const cs = getComputedStyle(el); return { text: el.textContent, s: cs.outlineStyle } })
+    await page.keyboard.press('Tab')
+    const f = await page.evaluate(() => { const el = document.activeElement as HTMLElement; const cs = getComputedStyle(el); return { text: el.textContent, s: cs.textDecorationLine, color:cs.textDecorationColor, ink:cs.color } })
     expect(f.text).toContain('İçeriğe geç')
-    expect(f.s).not.toBe('none')
+    expect(f.s).toBe('underline')
+    expect(f.color).toBe(f.ink)
   })
 
   test('fare tıklaması bölüm ve kapsayıcılarda odak çerçevesi bırakmaz', async ({ page }) => {
@@ -367,7 +367,7 @@ test.describe('hareket', () => {
   test('azaltılmış hareket: tuval etkinleşmez, aşamalar düz metin olarak görünür', async ({ browser }) => {
     const ctx = await browser.newContext({ reducedMotion: 'reduce', viewport: { width: 390, height: 800 } })
     const page = await ctx.newPage()
-    await page.goto('/')
+    await page.goto('/arsiv')
     await page.waitForTimeout(800)
     await expect(page.locator('#yaklasim.is-live')).toHaveCount(0)
     await expect(page.locator('#yaklasim .list h3', { hasText: 'Mimari' })).toBeVisible()

@@ -1,0 +1,67 @@
+.form {
+  --field-edge: 1px solid var(--muted);
+  --invalid: #9c2823;
+  --field-bg: #fff;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-2);
+  background: var(--paper);
+  color: var(--text);
+  padding: var(--space-2);
+  border-radius: var(--radius-1);
+  font: var(--fs-0)/var(--lh-body) var(--font-body);
+  overflow-wrap: break-word;
+  margin-block: var(--space-2);
+}
+.form :is(label, button, input, textarea, a, p, span) {
+  font: inherit;
+  color: inherit;
+  margin: 0;
+  white-space: normal;
+}
+.form :is(input, textarea) {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: var(--target);
+  background: var(--field-bg);
+  padding: var(--space-1);
+  border: var(--field-edge);
+  border-radius: var(--radius-1);
+}
+.form textarea { white-space: pre-wrap; resize: vertical; }
+.form :is(label, button, a) { font-weight: var(--major); }
+.form :is(button, a) {
+  display: block;
+  text-align: center;
+  height: auto;
+  min-height: var(--target);
+  background: var(--accent);
+  color: var(--paper);
+  cursor: pointer;
+  border: none;
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-1);
+  transition: background-color var(--motion);
+}
+.form :is(button, a):hover { background: var(--hover); }
+.form :is(button, a):active { background: var(--pressed); }
+.form .error { color: var(--invalid); }
+.form [aria-invalid=true] { border-color: var(--invalid); }
+.actions { display: grid; gap: var(--space-1); }
+.form :focus { outline: none; }
+:global([data-klavye]) .form :is(input, textarea):focus-visible {
+  border-radius: 0;
+  box-shadow: inset 0 calc(-1 * var(--focus-w)) var(--accent);
+  text-decoration: none;
+}
+:global([data-klavye]) .form :is(a, button):focus-visible {
+  text-decoration: underline var(--focus-w);
+  text-underline-offset: var(--focus-gap);
+}
+@media (forced-colors: active) {
+  :global([data-klavye]) .form :focus-visible { outline: 2px solid CanvasText; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .form :is(button, a) { transition: none; }
+}

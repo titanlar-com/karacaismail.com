@@ -19,16 +19,28 @@ p { margin: 0; }
 a { color: inherit; }
 ::selection { background: var(--c-ember); color: var(--c-ink); }
 
-/* tek, markalı klavye odağı; yalnızca odaklanan öğede */
-:where(a, button, input, textarea, select, summary, [tabindex]:not([tabindex='-1'])):focus-visible {
-  outline: var(--focus-w) solid var(--c-focus);
-  outline-offset: var(--focus-gap);
+:focus { outline: none; }
+[data-klavye] :focus-visible:not([tabindex='-1']) {
+  outline: none;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  box-shadow: inset 0 calc(-1 * var(--focus-w)) currentColor;
 }
-/* Mantine'in kendi halkasını aynı tokenlı gösterge ile değiştir (tek gösterge) */
-.mantine-focus-auto:focus-visible { outline: var(--focus-w) solid var(--c-focus); outline-offset: var(--focus-gap); }
-:where(a, button, [role='button']):focus:not(:focus-visible) { outline: none; }
-/* Programatik odak hedefleri (bölümler, main) kapsayıcıdır: tarayıcı varsayılan çerçevesi de çizilmesin */
-[tabindex='-1']:focus, [tabindex='-1']:focus-visible { outline: none; }
+[data-klavye] .skip-link:focus-visible:not([tabindex='-1']) {
+  box-shadow: none;
+  text-decoration: underline var(--focus-w);
+  text-underline-offset: var(--focus-gap);
+}
+@media (scripting: none) {
+  :focus-visible:not([tabindex='-1']) {
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    box-shadow: inset 0 calc(-1 * var(--focus-w)) currentColor;
+  }
+}
+@media (forced-colors: active) {
+  [data-klavye] :focus-visible:not([tabindex='-1']) { outline: 2px solid CanvasText; }
+}
 
 .wrap { width: 100%; max-width: var(--maxw); margin-inline: auto; padding-inline: var(--gutter); }
 .section { position: relative; padding-block: var(--space-5); }

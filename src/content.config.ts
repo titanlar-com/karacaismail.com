@@ -11,7 +11,26 @@ const link = z.object({ label: z.string(), href: z.string() })
 
 const json = (name: string) => file(`src/content/${name}.json`)
 
+const text = z.string().trim().min(1)
+const service = z.object({
+  slug: text.regex(/^[a-z0-9-]+$/), title: text, symptom: text,
+  decision: text, work: text, owner: text, measure: text,
+})
+
 export const collections = {
+  advisory: defineCollection({
+    loader: json('advisory'),
+    schema: z.object({
+      name: text, company: text, headline: text, intro: text, lead: text, servicesTitle: text,
+      teamTitle: text, team: text, processTitle: text, contactTitle: text, contact: text,
+      example: z.object({title:text, decision:text, options:z.array(text).length(2), measure:text}),
+      steps: z.array(z.object({title:text, text})).min(1),
+      groups: z.array(z.object({title:text, services:z.array(service).min(1)})).min(1),
+    }).refine(data => {
+      const slugs = data.groups.flatMap(group => group.services.map(item => item.slug))
+      return new Set(slugs).size === slugs.length
+    }, 'Hizmet adresleri benzersiz olmalı'),
+  }),
   profile: defineCollection({
     loader: json('profile'),
     schema: z.object({

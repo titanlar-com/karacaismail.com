@@ -13,6 +13,6 @@
 @media (min-width: 64rem) { .board { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 
 /* Mantine'in küçük varsayılan yazı boyutları: tüm okunur metin en az 1rem */
-.avatarText { font-size: var(--fs-0); }
+.board .avatarText { font-size: var(--fs-0); }
 .badge { height: auto; min-height: 1.75rem; padding-block: 0.15rem; }
 .badgeLabel { font-size: var(--fs-0); text-transform: none; font-weight: 500; }
