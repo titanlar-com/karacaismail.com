@@ -48,7 +48,8 @@ const { data, service } = vm
           <dl>
             <div class="columns"><dt>Verilecek karar</dt><dd>{service.decision}</dd></div>
             <div class="columns"><dt>Yapılacak iş</dt><dd>{service.work}</dd></div>
-            <div class="columns"><dt>Sorumlu</dt><dd>{service.owner}</dd></div>
+            <div class="columns"><dt>Danışmanlık ekibinin lideri</dt><dd>{data.name}, {data.company}</dd></div>
+            <div class="columns"><dt>Şirketinizdeki sorumluluklar</dt><dd>{service.owner}</dd></div>
             <div class="columns"><dt>Ölçülecek sonuç</dt><dd>{service.measure}</dd></div>
           </dl>
           <p>{data.team}</p>
