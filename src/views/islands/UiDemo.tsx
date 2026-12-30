@@ -1,4 +1,4 @@
-import { Avatar, Badge, Button, Progress, RingProgress, SegmentedControl, Slider, Switch, TextInput } from '@mantine/core'
+import { Avatar, Button, Progress, RingProgress, SegmentedControl, Slider, Switch, TextInput } from '@mantine/core'
 import { Providers } from './Providers'
 import classes from './UiDemo.module.css'
 
@@ -47,14 +47,6 @@ export function UiDemo() {
         <div className={classes.tile} data-tile>
           <span className={classes.label}>Doluluk</span>
           <RingProgress size={84} thickness={9} roundCaps sections={[{ value: 78, color: 'ember' }]} label={<span className={classes.ring}>78</span>} />
-        </div>
-        <div className={classes.tile} data-tile>
-          <span className={classes.label}>Durum</span>
-          <div className={classes.row}>
-            <Badge color="teal" variant="light" classNames={{ root: classes.badge, label: classes.badgeLabel }}>Hazır</Badge>
-            <Badge color="ember" variant="light" classNames={{ root: classes.badge, label: classes.badgeLabel }}>İnceleme</Badge>
-            <Badge color="gray" variant="light" classNames={{ root: classes.badge, label: classes.badgeLabel }}>Yeni</Badge>
-          </div>
         </div>
         <div className={classes.tile} data-tile>
           <span className={classes.label}>Ses</span>
