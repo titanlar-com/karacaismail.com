@@ -1,0 +1,9 @@
+    <script is:inline>
+      const keyboardMode = (enabled) => document.documentElement.toggleAttribute('data-klavye', enabled)
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Tab') keyboardMode(true)
+      }, true)
+      for (const event of ['pointerdown', 'touchstart']) {
+        document.addEventListener(event, () => keyboardMode(false), { capture: true, passive: true })
+      }
+    </script>

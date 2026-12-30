@@ -2,25 +2,25 @@
   {
     "id": "hakkimda",
     "label": "Hakkımda",
-    "href": "/#hakkimda",
+    "href": "/arsiv#hakkimda",
     "order": 1
   },
   {
     "id": "cizim",
     "label": "Çizim",
-    "href": "/#cizim",
+    "href": "/arsiv#cizim",
     "order": 2
   },
   {
     "id": "hizmetler",
     "label": "Hizmetler",
-    "href": "/#hizmetler",
+    "href": "/arsiv#hizmetler",
     "order": 3
   },
   {
     "id": "calismalar",
     "label": "Çalışmalar",
-    "href": "/#calismalar",
+    "href": "/arsiv#calismalar",
     "order": 4
   },
   {

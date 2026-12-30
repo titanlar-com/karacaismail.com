@@ -1,0 +1,10 @@
+---
+import { AdvisoryViewModel } from '../../viewmodels/AdvisoryViewModel'
+import Advisory from '../../views/layouts/Advisory.astro'
+export async function getStaticPaths() {
+  const home = await AdvisoryViewModel.load()
+  return home.services.map(({ slug }) => ({ params: { slug } }))
+}
+const vm = await AdvisoryViewModel.load(Astro.params.slug)
+---
+<Advisory vm={vm} />
