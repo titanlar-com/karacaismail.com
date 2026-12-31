@@ -133,10 +133,7 @@
     color-scheme: light; font-size: var(--guide-small);
   }
   .guide .wrap { width: 100%; }
-  .guide nav, .guide .back, .guide footer, .guide #filters, @media (scripting: none) and (forced-colors: active) {
-  .guide :is(a,button,input):focus-visible { box-shadow: none; outline: var(--guide-contrast-focus) solid CanvasText; }
-}
-.guide .skip { display: none; }
+  .guide nav, .guide .back, .guide footer, .guide #filters, .guide .skip { display: none; }
   .guide article[hidden] { display: grid; }
   .guide article, .guide li, .guide form { break-inside: avoid; }
   .guide :is(h1,h2,h3) { break-after: avoid; }
