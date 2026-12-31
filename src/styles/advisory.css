@@ -7,6 +7,7 @@
  --panel:#091928; --branch:#f4bd87; --tide:#81caca; --soft:#ccdae4;
  --print-blue:#143752; --print-copper:#713c2c; --print-green:#143f41;
  --rule:1px solid #c5cbca; --night-rule:1px solid #354656;
+ --title-height:1.06; --reading-height:1.55; --summary-height:1.5; --hero-tracking:-.043em;
  --major:560; --regular:400; --light:350; --leading:1.12; --tracking:-.036em;
  --headline:clamp(2rem,4.7vw,4.6rem); --cover:clamp(2rem,5.25vw,5.5rem);
  --section:clamp(2.6rem,6.6vw,6.6rem); --gap:clamp(1.5rem,4vw,4rem); --width:80rem;
@@ -33,12 +34,12 @@ a:active {color:var(--pressed)}
 .skip {position:absolute;z-index:var(--z-nav);background:var(--paper);padding:var(--space-1);transform:translateY(-120%)}
 .skip:focus {transform:none}
 h1,h2,h3,.identity,.copy strong,.triptych strong {font-weight:var(--major);line-height:var(--leading);letter-spacing:var(--tracking);text-wrap:balance}
-h1 {font-size:var(--headline);line-height:1.06;font-weight:var(--regular);margin-block:var(--space-3)}
+h1 {font-size:var(--headline);line-height:var(--title-height);font-weight:var(--regular);margin-block:var(--space-3)}
 h2 {font-size:var(--fs-3);font-weight:var(--regular)}
 h3,.copy strong,.triptych strong {font-size:var(--fs-2)}
 p,dd {max-width:var(--measure)}
 p+p,h2+p,h3+p,.back {margin-top:var(--space-2)}
-.intro,.essay p,dd {font-size:var(--fs-1);line-height:1.55}
+.intro,.essay p,dd {font-size:var(--fs-1);line-height:var(--reading-height)}
 .ink .intro,.ink nav,.ink p {color:var(--soft)}
 .label,.back,dt,ol li::before {color:var(--accent);font-weight:var(--major)}
 .ink .label,.ink .back,.ink .identity svg,.ink em {color:var(--branch)}
@@ -57,7 +58,7 @@ nav {gap:var(--space-1) var(--space-3)}
 .cover,.columns,.biography,.chapter,.essay section {display:grid;grid-template-columns:minmax(0,1fr);gap:var(--gap);align-items:center}
 .cover {padding-block:var(--section) var(--space-3);isolation:isolate}
 .hero-copy {position:relative;z-index:1}
-.hero-copy h1 {font-size:var(--cover);letter-spacing:-.043em;font-weight:var(--light)}
+.hero-copy h1 {font-size:var(--cover);letter-spacing:var(--hero-tracking);font-weight:var(--light)}
 em {font-style:normal}
 .hero-copy p {max-width:48ch}
 .hero-copy .label {display:flex;align-items:center;gap:var(--space-2)}
@@ -80,7 +81,7 @@ em {font-style:normal}
 .directory a:hover strong {text-decoration:underline;text-decoration-thickness:from-font;text-underline-offset:var(--focus-gap)}
 .copy,.copy strong,.triptych strong {display:block}
 .copy strong span {color:var(--accent)}
-small {font-size:var(--fs-0);display:block;font-weight:var(--regular);color:var(--muted);margin-top:var(--space-1);line-height:1.5}
+small {font-size:var(--fs-0);display:block;font-weight:var(--regular);color:var(--muted);margin-top:var(--space-1);line-height:var(--summary-height)}
 .preview a {border:none;padding:0}
 .print {display:grid;place-items:center;overflow:hidden;aspect-ratio:16/9;background:var(--print-blue);margin-bottom:var(--space-3)}
 .print img {width:82%;height:auto;transform:translateY(-16%) scale(1.16);transition:transform var(--sweep)}
@@ -134,7 +135,7 @@ footer .identity {width:fit-content}
  .masthead .identity svg {width:var(--space-3)}
  .masthead .action {gap:var(--space-1)}
  .masthead nav {justify-content:start}
- .hero-copy h1 {font-size:clamp(2rem,9vw,3rem)}
+ :root {--cover:clamp(2rem,9vw,3rem)}
  .hero-copy .action {margin-top:var(--space-3)}
  .cover {gap:var(--space-2)}
  .sample strong {float:none;display:block}
