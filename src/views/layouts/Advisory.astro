@@ -12,7 +12,7 @@ import type { AdvisoryViewModel } from '../../viewmodels/AdvisoryViewModel'
 
 interface Props { vm: AdvisoryViewModel }
 const { vm } = Astro.props
-const { data } = vm
+const { data, cover } = vm
 ---
 <!doctype html>
 <html lang="tr">
@@ -55,23 +55,20 @@ const { data } = vm
       <div class="ink">
        <section class="wrap cover">
         <div class="hero-copy">
-          <p class="label">{data.company}</p>
-          <h1>{vm.headline[0]} <br/>{vm.headline[1]} <br/><em>{vm.headline[2]}</em></h1>
-          <p class="intro">{data.intro}</p>
-          <a class="action" href="#hizmetler">Hizmetleri keşfedin <span aria-hidden="true">↓</span></a>
+          <p class="label">{cover.label}</p>
+          <h1>{cover.opening} <em>{cover.closing}</em></h1>
+          <p class="intro">{cover.text}</p>
+          <nav class="jobs" aria-label="Çalışma alanları">
+           {cover.jobs.map(job=><a href={job.href}><span aria-hidden="true">{job.number}</span> {job.title} <span aria-hidden="true">↓</span></a>)}
+          </nav>
         </div>
         <div class="cosmos" data-effect="constellation">
          <div aria-hidden="true" inert class="sky"><img src="/desen/0.svg" width="540" height="520" alt=""/><canvas width="1080" height="1080"></canvas></div>
          <button hidden type="button">Hareketi durdur</button>
         </div>
        </section>
-       <nav class="wrap shortcuts" aria-label="Danışmanlık dizini">
-        <a href="/yoneticiler"><span>01</span> Yönetici gündemi ↗</a>
-        <a href="/kurumlar"><span>02</span> Kurumlar ↗</a>
-        <a href="/ornekler"><span>03</span> Örnek çalışmalar ↗</a>
-       </nav>
       </div>
-      <Identity vm={vm} label={data.name}/>
+      <Identity vm={vm}/>
       <section class="wrap block">
        <div class="headline"><div><p class="label">Perspektifler</p><h2>Yönetim için notlar</h2></div><a class="back" href="/perspektifler">Tüm yazılar →</a></div>
        <Directory items={vm.featured} preview/>
@@ -88,11 +85,16 @@ const { data } = vm
        </div>
       </section>
       <section id="hizmetler" class="wrap block">
-       <div class="headline"><div><p class="label">Hizmetler</p><h2>{data.servicesTitle}</h2></div><a class="back" href="/uzmanliklar">Tüm uzmanlıklar →</a></div>
+       <div class="headline"><div><p class="label">{data.company}</p><h2>{data.headline}</h2><p class="intro">{data.intro}</p></div><a class="back" href="/uzmanliklar">Tüm uzmanlıklar →</a></div>
        {data.groups.map((group,i)=><section class="service-group columns">
         <h3><span class="label">0{i+1}</span> {group.title}</h3>
         <ul>{group.services.map(item=><li><a href={'/hizmetler/'+item.slug}><span>{item.title}<small>{item.decision}</small></span><span aria-hidden="true">↗</span></a></li>)}</ul>
        </section>)}
+       <nav class="shortcuts" aria-label="Danışmanlık dizini">
+        <a href="/yoneticiler"><span>01</span> Yönetici gündemi ↗</a>
+        <a href="/kurumlar"><span>02</span> Kurumlar ↗</a>
+        <a href="/ornekler"><span>03</span> Örnek çalışmalar ↗</a>
+       </nav>
       </section>
       <section class="ink">
        <div class="wrap block">
