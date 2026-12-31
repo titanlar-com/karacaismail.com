@@ -69,3 +69,14 @@ test('hizmetlerin karar kapsamı başlığa yeni bilgi ekler',async({page})=>{
   expect(scope).not.toEqual(question)
  }
 })
+test('merkezi başlık ölçüsü iki genişlikte de uygulanır',async({page})=>{
+ await page.goto('/')
+ await page.addStyleTag({content:':root {--cover: 2rem; --hero-tracking: 0em; --title-height: 1.25}'})
+ for(const width of [320,1366]){
+  await page.setViewportSize({width,height:820})
+  const heading=page.locator('h1')
+  await expect(heading).toHaveCSS('font-size','32px')
+  await expect(heading).toHaveCSS('line-height','40px')
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width)
+ }
+})
