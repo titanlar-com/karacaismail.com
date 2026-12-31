@@ -58,3 +58,14 @@ test('tam sayı sınırında ondalık yuvarlama bir adet sapmaz',async({page})=>
    await expect(page.locator('output')).toContainText('Sonuç · '+expected)
  }
 })
+test('hizmetlerin karar kapsamı başlığa yeni bilgi ekler',async({page})=>{
+ await page.goto('/')
+ const paths=await page.locator('.service-group a').evaluateAll(as=>as.map(a=>a.getAttribute('href')!))
+ for(const path of paths){
+  await page.goto(path)
+  const question=await page.locator('main h2').first().innerText()
+  const scope=await page.locator('dd').first().innerText()
+  expect(scope.length).toBeGreaterThan(40)
+  expect(scope).not.toEqual(question)
+ }
+})

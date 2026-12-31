@@ -45,7 +45,8 @@
             "decision": "Hangi pazara önce yatırım yapmalıyız?",
             "work": "Talebi, pazara giriş maliyetini ve mevcut kapasitenizi karşılaştırırız. Öncelikli pazar için ilk satış planını çıkarırız.",
             "owner": "Yönetim kurulu yatırım sınırını belirler. Satış yöneticiniz ilk müşterilere ulaşma planını yürütür.",
-            "measure": "İlk satışa kadar geçen süreyi ve yeni pazardan elde edilen brüt kârı aylık izleriz."
+            "measure": "İlk satışa kadar geçen süreyi ve yeni pazardan elde edilen brüt kârı aylık izleriz.",
+            "scope": "Yeni bir bölgeye doğrudan ekiple girme, dağıtıcıyla çalışma ve mevcut bölgeyi derinleştirme seçenekleri aynı bütçeyi paylaşır."
           },
           {
             "slug": "birlesme-ve-satin-alma",
@@ -54,7 +55,8 @@
             "decision": "Satın alma büyüme hedefimize uygun mu?",
             "work": "Ortak müşterileri, tekrarlanan işleri ve birleşme maliyetlerini inceleriz. Satın alma seçeneğini kendi kaynaklarınızla büyümeyle karşılaştırırız.",
             "owner": "Yönetim kurulu kararı verir. Genel müdürünüz birimlerin geçiş planlarını bir araya getirir.",
-            "measure": "Geçiş maliyetini bütçeyle karşılaştırır, birleşme sonrasında kaybedilen müşteri oranını izleriz."
+            "measure": "Geçiş maliyetini bütçeyle karşılaştırır, birleşme sonrasında kaybedilen müşteri oranını izleriz.",
+            "scope": "Hedef şirketin müşteri ilişkileri, dağıtım ağı ve uzman kadrosu işlemden sonra ne ölçüde korunabilir? Satın alma bedelinin gerekçesi bu sürekliliğe bağlıdır."
           },
           {
             "slug": "ozel-sermaye",
@@ -63,7 +65,8 @@
             "decision": "Portföy şirketinde ilk yüz günün öncelikleri ne olmalı?",
             "work": "Satış, stok ve tahsilat verilerini inceleriz. Her girişimin nakde etkisini ve uygulama yükünü karşılaştırırız.",
             "owner": "Fon temsilcisi ve genel müdür öncelikleri belirler. Her iş için bir yönetici görevlendirirler.",
-            "measure": "Tahsilat süresini, stok devir hızını ve faaliyetlerden sağlanan nakdi başlangıç değerleriyle karşılaştırırız."
+            "measure": "Tahsilat süresini, stok devir hızını ve faaliyetlerden sağlanan nakdi başlangıç değerleriyle karşılaştırırız.",
+            "scope": "İlk yüz günün öncelikleri, şirketin kısa vadeli nakit ihtiyacı ve yöneticilerin aynı anda üstlenebileceği işlerle sınırlıdır."
           },
           {
             "slug": "fiyat-ve-satis",
@@ -72,7 +75,8 @@
             "decision": "Hangi müşterilere ne kadar indirim verebiliriz?",
             "work": "Müşteri gruplarına göre satış ve hizmet maliyetlerini hesaplarız. İndirim sınırlarını ve istisnalar için onay adımlarını belirleriz.",
             "owner": "Satış yöneticiniz yeni sınırları uygular. Finans ekibiniz indirimlerin kâra etkisini hesaplar.",
-            "measure": "Müşteri grubu bazında brüt kâr oranını ve satışa dönüşen tekliflerin payını karşılaştırırız."
+            "measure": "Müşteri grubu bazında brüt kâr oranını ve satışa dönüşen tekliflerin payını karşılaştırırız.",
+            "scope": "Bir müşteriye verilen indirim, sipariş sıklığına, teslimat koşullarına ve ödeme vadesine göre farklı sonuçlar doğurur."
           }
         ]
       },
@@ -86,7 +90,8 @@
             "decision": "Teslimatı hızlandırmak için önce hangi işi değiştirmeliyiz?",
             "work": "Siparişten teslimata kadar bekleme sürelerini çıkarırız. Tedarikçi takvimi ve üretim sırasındaki değişiklikleri bir ürün grubunda deneriz.",
             "owner": "Operasyon yöneticiniz denemeyi yürütür. Satın alma ekibiniz tedarikçilerle teslim tarihlerini netleştirir.",
-            "measure": "Zamanında teslim edilen siparişlerin oranını ve sipariş başına sevkiyat maliyetini deneme öncesiyle karşılaştırırız."
+            "measure": "Zamanında teslim edilen siparişlerin oranını ve sipariş başına sevkiyat maliyetini deneme öncesiyle karşılaştırırız.",
+            "scope": "Teslimat gecikmesi, sipariş onayından son sevkiyata kadar birden fazla aşamada birikebilir. Öncelik, müşterinin bekleme süresini en çok azaltacak değişikliktedir."
           },
           {
             "slug": "teknoloji-veri-ve-yapay-zeka",
@@ -95,7 +100,8 @@
             "decision": "Hangi işte yapay zekâ yatırımını denemeliyiz?",
             "work": "Tekrarlanan işleri, veri kalitesini ve hata maliyetini inceleriz. Seçilen iş için insan kontrolü içeren sınırlı bir deneme planlarız.",
             "owner": "İlgili birim yöneticiniz sonuçları kontrol eder. Teknoloji ekibiniz veri erişimini ve sistemin çalışmasını yönetir.",
-            "measure": "İnsan kontrolü dahil işlem süresini, düzeltme gerektiren işlem oranını ve toplam maliyeti mevcut yöntemle karşılaştırırız."
+            "measure": "İnsan kontrolü dahil işlem süresini, düzeltme gerektiren işlem oranını ve toplam maliyeti mevcut yöntemle karşılaştırırız.",
+            "scope": "İlk denemeye uygun işler, çıktısı denetlenebilen ve hata durumunda mevcut sürece dönülebilen işlerdir."
           }
         ]
       },
@@ -109,7 +115,8 @@
             "decision": "Hangi giderleri işi aksatmadan erteleyebiliriz?",
             "work": "Haftalık nakit giriş ve çıkışlarını çıkarırız. Ödeme seçeneklerini üretim ve teslimat üzerindeki etkileriyle birlikte sıralarız.",
             "owner": "Genel müdürünüz öncelikleri onaylar. Finans yöneticiniz ödeme takvimini günceller.",
-            "measure": "Her hafta gerçekleşen nakit bakiyesini tahminle karşılaştırır, geciken sipariş sayısını izleriz."
+            "measure": "Her hafta gerçekleşen nakit bakiyesini tahminle karşılaştırır, geciken sipariş sayısını izleriz.",
+            "scope": "Ödemeleri ötelemek kısa vadede nakit yaratabilir. Kritik tedarikçinin teslimatı durdurması ise daha büyük bir kayba yol açabilir."
           },
           {
             "slug": "surdurulebilirlik",
@@ -118,7 +125,8 @@
             "decision": "Enerji tasarrufu için önce hangi tesise yatırım yapmalıyız?",
             "work": "Tesisleri üretim miktarına göre karşılaştırırız. Tasarruf seçenekleri için yatırım maliyetini ve geri ödeme süresini hesaplarız.",
             "owner": "Tesis yöneticiniz tüketim verilerini doğrular. Yatırım kararını yönetim ekibiniz verir.",
-            "measure": "Ürün başına enerji tüketimini ve gerçekleşen tasarrufu yatırım öncesindeki aynı dönemle karşılaştırırız."
+            "measure": "Ürün başına enerji tüketimini ve gerçekleşen tasarrufu yatırım öncesindeki aynı dönemle karşılaştırırız.",
+            "scope": "Tesislerin enerji yatırımı ihtiyacı, ekipman ömrü ve beklenen üretim hacmiyle birlikte değişir. Duruş süresi de yatırım maliyetine dahildir."
           }
         ]
       },
@@ -132,7 +140,8 @@
             "decision": "Hangi kararları birim yöneticilerine devretmeliyiz?",
             "work": "Geciken kararları inceleriz. Her karar için yetki sınırını, sorumluyu ve hangi durumda üst yönetime danışılacağını yazarız.",
             "owner": "Genel müdürünüz yetki sınırlarını onaylar. Birim yöneticileriniz kendi alanlarındaki kararları takip eder.",
-            "measure": "Ortalama onay süresini ve üst yönetime geri dönen kararların payını izleriz."
+            "measure": "Ortalama onay süresini ve üst yönetime geri dönen kararların payını izleriz.",
+            "scope": "Tekrarlanan kararlar için yetki sınırı, istisnalarda izlenecek yol ve yönetim kuruluna ayrılan konular birlikte tanımlanır."
           },
           {
             "slug": "insan-kaynaklari",
@@ -141,7 +150,8 @@
             "decision": "Çalışanları elde tutmak için hangi yan hakları değiştirelim?",
             "work": "Ayrılma nedenlerini ve çalışan geri bildirimlerini toplu olarak inceleriz. Farklı yan hak seçeneklerini kullanım ve bütçe açısından karşılaştırırız.",
             "owner": "İnsan kaynakları yöneticiniz seçenekleri çalışanlarla değerlendirir. Yönetim ekibiniz bütçeyi onaylar.",
-            "measure": "Yan haklardan yararlananların payını ve kritik görevlerde kendi isteğiyle ayrılanların oranını dönemler arasında karşılaştırırız."
+            "measure": "Yan haklardan yararlananların payını ve kritik görevlerde kendi isteğiyle ayrılanların oranını dönemler arasında karşılaştırırız.",
+            "scope": "Aynı yan hak, vardiyalı çalışanlarla uzaktan çalışanlar için farklı değer taşır. Sunulan imkânın erişilebilirliği bütçe kadar önemlidir."
           }
         ]
       }
