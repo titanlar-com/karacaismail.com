@@ -12,7 +12,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   test:
-    if: github.event_name != 'push' || github.event.before != '89364f530ee5ae929b295f6203fb711f4230a6d4'
+    if: github.event_name != 'push' || github.event.before != '3bd2da815ede8c9d7831f8a3eb5467cb2180c059'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -41,6 +41,7 @@ jobs:
           path: dist
   deploy:
     needs: build
+    if: ${{ !cancelled() && needs.build.result == 'success' }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages

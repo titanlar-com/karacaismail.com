@@ -91,8 +91,7 @@
   }
 }
 @media (forced-colors: active) {
-  [data-klavye] .guide :is(a,button,input,summary):focus-visible,
-  .guide :is(a,button,input,summary):focus-visible { box-shadow: none; outline: var(--guide-contrast-focus) solid CanvasText; outline-offset: var(--guide-focus); }
+  [data-klavye] .guide :is(a,button,input,summary):focus-visible { box-shadow: none; outline: var(--guide-contrast-focus) solid CanvasText; outline-offset: var(--guide-focus); }
 }
 .guide .skip { position: absolute; inset: var(--guide-space-2) auto auto var(--guide-space-2); transform: translateY(-160%); background: var(--surface); padding: var(--guide-space-4); }
 .guide .skip:focus-visible { transform: none; }
@@ -172,7 +171,6 @@
 @media(max-width:54rem) {
   .guide .paths { grid-template-columns:1fr; }
   .guide .paths a { padding:var(--guide-space-4);gap:var(--guide-space-2); }
-  .guide .hero p { font-size:var(--guide-small); }
   .guide summary { grid-template-columns:1fr auto;gap:var(--guide-space-2);padding:var(--guide-space-4) var(--guide-space-1); }
   .guide summary .chevron { grid-column:2;grid-row:1; }
   .guide .price,.guide .status { grid-column:1/-1; }
