@@ -1,0 +1,59 @@
+---
+import type {AdvisoryViewModel} from '../../viewmodels/AdvisoryViewModel'
+import Directory from './Directory.astro'
+import {Calculator} from '../islands/Calculator'
+interface Props {vm:AdvisoryViewModel}
+const {vm}=Astro.props
+const {desk,article,service,data}=vm
+const row=article?.row
+---
+<section class="ink">
+ <div class="wrap chapter">
+  <div>
+   <nav aria-label="Sayfa yolu"><a href="/">Ana sayfa</a> <span aria-hidden="true">/</span>
+    {service?<a href="/#hizmetler">Hizmetler</a>:article?<a href={'/'+desk!.id}>{desk!.title}</a>:<span>{desk!.title}</span>}
+   </nav>
+   {['ornekler','araclar'].includes(desk?.id||'') && <p class="label">Kurgusal örnek</p>}
+   <h1>{vm.subject}</h1>
+   <p class="intro">{service?.symptom??row?.lead??desk?.intro}</p>
+  </div>
+  {vm.isProfile?<img class="portrait" src="/ismail-karaca.jpg" alt="İsmail Karaca" width="460" height="460"/>:<picture class="seal"><source media="(max-width:56.99rem)" srcset="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E"/><img class="seal" src={'/desen/'+(article?.art??1)+'.svg'} alt="" width="540" height="520" aria-hidden="true" inert/></picture>}
+ </div>
+</section>
+{service && <>
+ <section class="wrap block">
+  <p class="label">{data.company}</p><h2>{service.decision}</h2>
+  <dl>
+   <div class="columns"><dt>Kararın kapsamı</dt><dd>{service.decision}</dd></div>
+   <div class="columns"><dt>İnceleme</dt><dd>{service.work}</dd></div>
+   <div class="columns"><dt>Çalışma lideri</dt><dd><a href="/profil/ismail-karaca">{data.name} ↗</a></dd></div>
+   <div class="columns"><dt>Şirket içi sorumluluklar</dt><dd>{service.owner}</dd></div>
+   <div class="columns"><dt>İzlenecek sonuç</dt><dd>{service.measure}</dd></div>
+  </dl>
+ </section>
+ <section class="wrap block"><h2>Uzmanlıklar</h2><Directory items={vm.list('uzmanliklar',service.slug)}/></section>
+</>}
+{desk && !row && <section class="wrap block">
+ <h2>{desk.id==='profil'?'Kurumsal profil':'Tüm başlıklar'}</h2>
+ <Directory items={vm.list(desk.id)} preview={desk.id==='perspektifler'}/>
+</section>}
+{row && desk && <article class="wrap block">
+ {row.calc && <Calculator calc={row.calc} client:load/>}
+ <div class:list={['essay',{'narrative':desk.id==='perspektifler'}]}>
+  {row.parts.map((part,i)=><section>
+   <div><span class="label" aria-hidden="true">0{i+1}</span><h2>{desk.labels[i]}</h2></div>
+   <p>{part}</p>
+  </section>)}
+ </div>
+ {vm.isProfile&&<a class="back" href="/arsiv">Teknik çalışmalar arşivini inceleyin ↗</a>}
+ {vm.parent && <a class="back" href={'/hizmetler/'+vm.parent.slug}>{vm.parent.title} danışmanlığı ↗</a>}
+</article>}
+{vm.serviceKey&&<section class="ink"><div class="wrap block">
+ <h2>Uygulama dosyası</h2>
+ <div class="triptych">{['yontemler','ornekler','araclar'].map((key)=>{
+  const item=vm.list(key,vm.serviceKey)[0]
+  return item!==article&&<a href={item.path}><span class="label">{vm.desks.find(d=>d.id===key)?.title}</span><strong>{item.row.title} ↗</strong><span>{item.row.lead}</span></a>
+ })}</div>
+</div></section>}
+{service&&<section class="wrap block"><h2>Perspektifler</h2><Directory items={vm.list('perspektifler',service.slug)}/></section>}
+{article&&<section class="wrap block"><h2>{desk!.title} içinden</h2><Directory items={vm.more}/><a class="back" href={'/'+desk!.id}>Dizine dön →</a></section>}

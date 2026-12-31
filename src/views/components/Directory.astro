@@ -1,0 +1,14 @@
+---
+import type {Article} from '../../models/Article'
+interface Props {items:Article[]; preview?:boolean}
+const {items,preview}=Astro.props
+---
+<div class:list={['directory',{preview}]}>
+ {items.map((item,i)=><a href={item.path}>
+  {preview && <span class="print" aria-hidden="true" inert><img src={'/desen/'+(i%3)+'.svg'} alt="" width="540" height="520" loading="lazy"/></span>}
+  <span class="copy">
+   <strong>{item.row.title}<span aria-hidden="true"> ↗</span></strong>
+   <small>{item.row.lead}</small>
+  </span>
+ </a>)}
+</div>

@@ -1,7 +1,4 @@
 .form {
-  --field-edge: 1px solid var(--muted);
-  --invalid: #9c2823;
-  --field-bg: #fff;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: var(--space-2);
@@ -56,6 +53,7 @@
   text-decoration: none;
 }
 :global([data-klavye]) .form :is(a, button):focus-visible {
+  box-shadow: none;
   text-decoration: underline var(--focus-w);
   text-underline-offset: var(--focus-gap);
 }

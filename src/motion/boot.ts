@@ -9,6 +9,7 @@ type Loader = () => Promise<EffectCtor>
  * Efektler tembel yüklenir: sayfada kökü yoksa kodu hiç indirilmez. Yeni efekt = bu kayda bir satır.
  */
 const registry: Record<string, Loader> = {
+  constellation: () => import('./effects/Constellation').then(m=>m.Constellation),
   'nav-solid': () => import('./effects/NavSolid').then((m) => m.NavSolid),
   'scroll-progress': () => import('./effects/ScrollProgress').then((m) => m.ScrollProgress),
   'parallax-x': () => import('./effects/ParallaxX').then((m) => m.ParallaxX),
@@ -66,6 +67,7 @@ export function destroyAll(): void {
 const isPlainLeftClick = (e: MouseEvent) => e.button === 0 && !e.defaultPrevented && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey
 
 async function boot() {
+  if(document.body.hasAttribute("data-advisory")) { await mountAll(); return }
   const smooth = new SmoothScroll()
   smooth.mount()
 

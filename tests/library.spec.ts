@@ -1,0 +1,60 @@
+import {test,expect} from '@playwright/test'
+test('yayın dizini her yönetim konusuna doğrudan ulaşır',async({page,request})=>{
+ const xml=await (await request.get('/sitemap.xml')).text()
+ const paths=[...xml.matchAll(/<loc>https:\/\/karacaismail.com(.*?)<\/loc>/g)].map(m=>m[1])
+ for(const [slug,count] of Object.entries({uzmanliklar:40,sektorler:10,kurumlar:6,yoneticiler:6,perspektifler:20,ornekler:10,yontemler:10,araclar:10,profil:5})){
+   expect(paths.filter(path=>path.startsWith('/'+slug+'/'))).toHaveLength(count)
+   await page.goto('/'+slug)
+   await expect(page.locator('main h1')).toHaveCount(1)
+   await expect(page.locator('.directory a')).toHaveCount(count)
+ }
+ expect(new Set(paths).size).toEqual(paths.length)
+})
+test('hesaplama girdilerle güncellenir ve sıfırlanır',async({page})=>{
+ await page.goto('/araclar/buyume-stratejisi')
+ const inputs=page.getByRole('spinbutton')
+ await inputs.first().fill('500')
+ await inputs.nth(1).fill('20')
+ await expect(page.locator('output')).toContainText('25')
+ await inputs.nth(1).fill('0')
+ await expect(page.locator('output')).toContainText('pozitif')
+ await page.getByRole('button',{name:'Örneğe dön'}).click()
+ await expect(inputs.first()).not.toHaveValue('500')
+})
+test('hareket durur ve gezinme kullanılabilir',async({page})=>{
+ await page.goto('/')
+ const pause=page.getByRole('button',{name:'Hareketi durdur'})
+ await pause.click()
+ await expect(page.getByRole('button',{name:'Hareketi başlat'})).toBeVisible()
+ await page.emulateMedia({reducedMotion:'reduce'})
+ await expect(page.locator('main h1')).toBeVisible()
+ await expect(page.locator('main canvas')).toBeHidden()
+})
+test('dar ekranda menü klavyeyle açılır, Escape odağı geri verir',async({page})=>{
+ await page.setViewportSize({width:320,height:680})
+ await page.goto('/araclar/buyume-stratejisi')
+ const toggle=page.getByRole('button',{name:'Menü'})
+ await toggle.press('Enter',{timeout:3000})
+ await expect(page.getByRole('navigation',{name:'Ana menü'})).toBeVisible()
+ await page.keyboard.press('Tab')
+ await page.keyboard.press('Escape')
+ await expect(toggle).toBeFocused()
+ await page.evaluate(()=>document.documentElement.style.fontSize='200%')
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(320)
+})
+test('tam sayı sınırında ondalık yuvarlama bir adet sapmaz',async({page})=>{
+ for(const [slug,first,second,expected] of [
+   ['buyume-stratejisi','4.2','0.7','6 sipariş'],
+   ['operasyon-ve-tedarik','100','1.15','115 adet'],
+   ['operasyon-ve-tedarik','100','1.1499','114 adet'],
+   ['operasyon-ve-tedarik','100','1.1501','115 adet'],
+   ['buyume-stratejisi','4.1999','0.7','6 sipariş'],
+   ['fiyat-ve-satis','4.2001','0.7','7 adet']
+ ]){
+   await page.goto('/araclar/'+slug)
+   await page.locator('astro-island[component-export="Calculator"]:not([ssr])').waitFor()
+   await page.getByRole('spinbutton').first().fill(first)
+   await page.getByRole('spinbutton').last().fill(second)
+   await expect(page.locator('output')).toContainText('Sonuç · '+expected)
+ }
+})

@@ -1,0 +1,1720 @@
+[
+  {
+    "id": "profil-ismail-karaca",
+    "category": "profil",
+    "service": "",
+    "slug": "ismail-karaca",
+    "title": "İsmail Karaca",
+    "lead": "Stratejik yönetim danışmanı ve Karaca Consultant A.Ş. ekibinin lideri.",
+    "parts": [
+      "İsmail Karaca’nın çalışma alanı, şirket sahiplerinin sermaye kararlarıyla bu kararları uygulayacak ekiplerin günlük işlerinin kesiştiği yerdir. Yönetim görüşmelerinde hangi seçeneğin neden tercih edildiğini ve hangi koşulda yeniden ele alınacağını gündeme getirir.",
+      "Teknoloji yöneticiliği ve dijital strateji deneyimi, veri kalitesinden yazılım kapasitesine kadar uygulamayı sınırlayan unsurları değerlendirmesine olanak verir. Teknik çalışmalar arşivinde proje seçimi ve ürün kârlılığı üzerine geliştirdiği araçları inceleyebilirsiniz.",
+      "Karaca, ilk görüşmede şirketin karar gündemini dinler. Ekip, seçeneklerin maliyetlerini ve dayandıkları varsayımları karşılaştırır. Yönetimle birlikte bir sonraki incelemenin kapsamını belirler."
+    ],
+    "order": 1
+  },
+  {
+    "id": "profil-karaca-consultant",
+    "category": "profil",
+    "service": "",
+    "slug": "karaca-consultant",
+    "title": "Karaca Consultant A.Ş.",
+    "lead": "İstanbul merkezli çalışmalarımızda şirket sahipleri, yönetim kurulları ve icra ekipleriyle aynı karar üzerinde çalışıyoruz.",
+    "parts": [
+      "200 ile 2.000 çalışanı olan şirketlerde büyüme, kurucunun doğrudan yönettiği işlerin bir bölümünü farklı yöneticilere devretmesini gerektirebilir. Bu ölçekte yeni bir pazarın getirisi ile onu yönetecek kadronun kapasitesini birlikte ele alıyoruz.",
+      "Çalışma kapsamı, karar sahibi ve beklenen çıktı ilk görüşmede netleşir. Finans, ticaret, insan ve teknoloji başlıklarından hangilerinin birlikte inceleneceğini karara göre belirleriz.",
+      "Hukuki görüş, vergi incelemesi veya sigorta aracılığı gerektiren konularda şirketin yetkili uzmanlarıyla sorumluluk ayrımını gözetiriz. Ekibimizin rolü işletme kararının seçeneklerini değerlendirmektir."
+    ],
+    "order": 2
+  },
+  {
+    "id": "profil-ekip",
+    "category": "profil",
+    "service": "",
+    "slug": "ekip",
+    "title": "Çalışma ekibi",
+    "lead": "İsmail Karaca çalışmayı yönetir. Şirketin konu sahipleri, değerlendirmeye kendi faaliyet alanlarındaki bilgiyle katılır.",
+    "parts": [
+      "İlk toplantıda yönetimden bir karar sahibi belirlemesini isteriz. Bu kişi ele alınacak seçeneklerin sınırlarını ve karar takvimini netleştirir.",
+      "Danışmanlık ekibi verileri inceler, varsayımları belgeler ve farklı işlevler arasındaki görüş ayrılıklarını görünür kılar. Satış tahminleri ile kapasite planı uyuşmuyorsa iki kaynağı aynı dönem için karşılaştırırız.",
+      "Uygulama sorumluluğu müşterinin ilgili yöneticisindedir. Karar notunda her adımın sahibini, teslim tarihini ve hangi sonuçta yeniden değerlendirme yapılacağını kaydederiz."
+    ],
+    "order": 3
+  },
+  {
+    "id": "profil-calisma-bicimi",
+    "category": "profil",
+    "service": "",
+    "slug": "calisma-bicimi",
+    "title": "Çalışma biçimimiz",
+    "lead": "Yönetim kurulunun karar vereceği tarihi başlangıç noktası alır, inceleme planını geriye doğru kurarız.",
+    "parts": [
+      "İlk adımda tek cümlelik bir karar sorusu yazarız. Mevcut düzenin sürdürülmesi de seçenekler arasındadır. Böylece değişimin maliyetini bugünkü işleyişle karşılaştırabiliriz.",
+      "Her seçenek için talep, maliyet, süre ve insan kaynağı varsayımlarını kaydederiz. Belirsizliği yüksek bir varsayım kararı değiştiriyorsa önce küçük bir deneme tasarlarız.",
+      "Karar notunda önerilen yol, en güçlü itiraz ve geri dönüş koşulu birlikte yer alır. Uygulama toplantısında gerçekleşen sonuçları ilk varsayımlarla karşılaştırırız."
+    ],
+    "order": 4
+  },
+  {
+    "id": "profil-ilkeler",
+    "category": "profil",
+    "service": "",
+    "slug": "ilkeler",
+    "title": "Mesleki ilkeler",
+    "lead": "Bağımsız muhakeme, bilgiye özen ve kararın izlenebilirliği çalışma biçimimizi belirler.",
+    "parts": [
+      "Önerimizi değiştirebilecek bulguyu baştan tanımlarız. Çalışma sırasında yeni bir kanıt çıkarsa ilk değerlendirmeyi ve değişiklik gerekçesini birlikte sunarız.",
+      "İlk temas için şirketin gündemini anlatan kısa bir not yeterlidir. Müşteri kayıtları, kişisel veriler ve ticari sırlar bu aşamada gerekli değildir.",
+      "Bir çalışmanın kapsamı dışında kalan konuları ayrıca belirtiriz. Yönetim kurulunun takdirine sunulan senaryolar, geleceğe ilişkin kesin sonuç taahhüdü taşımaz."
+    ],
+    "order": 5
+  },
+  {
+    "id": "ornekler-buyume-stratejisi",
+    "category": "ornekler",
+    "service": "buyume-stratejisi",
+    "slug": "buyume-stratejisi",
+    "title": "Yeni bölgenin ilk yılı",
+    "lead": "Bir üretici ikinci satış bölgesini açmayı değerlendiriyor. Bölge ofisinin yıllık sabit maliyeti 1,2 milyon TL.",
+    "parts": [
+      "Her yeni sipariş değişken giderlerden sonra 6.000 TL bırakıyor. İlk yıl için 160 siparişin tekrarlanabileceği öngörülüyor.",
+      "200 sipariş sabit maliyeti karşılıyor. Beklenen 160 siparişte 240.000 TL açık kalıyor.",
+      "Dağıtıcı üzerinden bir satış dönemi izlenebilir. Doğrudan ekip kararı için tekrar siparişlerle birlikte dağıtıcı komisyonu da incelenmeli."
+    ],
+    "order": 6
+  },
+  {
+    "id": "yontemler-buyume-stratejisi",
+    "category": "yontemler",
+    "service": "buyume-stratejisi",
+    "slug": "buyume-stratejisi",
+    "title": "Pazara giriş eşiği",
+    "lead": "Sabit giderleri yeni pazara özgü kalemlerle sınırlayın. Merkez kadrosunun başka bir işi bırakması gerekiyorsa bu maliyeti ayrıca kaydedin.",
+    "parts": [
+      "Her müşteri grubunun satış fiyatından doğrudan giderleri düşün. Sipariş bileşimi değiştikçe ağırlıklı katkıyı güncelleyin.",
+      "En düşük talep tahminini başabaş eşiğiyle karşılaştırın. Bir siparişin tekrarlanması için gereken süreyi de karar notuna ekleyin.",
+      "Bir üretici ikinci satış bölgesini açmayı değerlendiriyor. Bölge ofisinin yıllık sabit maliyeti 1,2 milyon TL."
+    ],
+    "order": 7
+  },
+  {
+    "id": "araclar-buyume-stratejisi",
+    "category": "araclar",
+    "service": "buyume-stratejisi",
+    "slug": "buyume-stratejisi",
+    "title": "Başabaş sipariş sayısı",
+    "lead": "Siparişler aynı katkıyı sağladığında gereken adet yukarı yuvarlanır.",
+    "parts": [
+      "Bir üretici ikinci satış bölgesini açmayı değerlendiriyor. Bölge ofisinin yıllık sabit maliyeti 1,2 milyon TL.",
+      "200 sipariş sabit maliyeti karşılıyor. Beklenen 160 siparişte 240.000 TL açık kalıyor.",
+      "Dağıtıcı üzerinden bir satış dönemi izlenebilir. Doğrudan ekip kararı için tekrar siparişlerle birlikte dağıtıcı komisyonu da incelenmeli."
+    ],
+    "order": 8,
+    "calc": {
+      "first": "Yıllık sabit gider (TL)",
+      "a": 1200000,
+      "second": "Sipariş başına katkı (TL)",
+      "b": 6000,
+      "unit": "sipariş",
+      "op": "ceil"
+    }
+  },
+  {
+    "id": "ornekler-birlesme-ve-satin-alma",
+    "category": "ornekler",
+    "service": "birlesme-ve-satin-alma",
+    "slug": "birlesme-ve-satin-alma",
+    "title": "Entegrasyonun görünmeyen gideri",
+    "lead": "İki dağıtım ağı birleştiğinde depoların ortak kullanımı yılda 4 milyon TL tasarruf sağlayabilir.",
+    "parts": [
+      "Sistem geçişi ve taşınma için bir defalık 6 milyon TL gerekir. İlk altı ay depoların birlikte çalışması zorunludur.",
+      "Tam tasarruf başlayınca geçiş maliyeti 18 ayda karşılanır. Altı aylık bekleme süreyi iki yıla uzatır.",
+      "Karardan önce kira çıkış tarihlerini ve taşınma sırasını eşleştirin. Gecikmenin maliyetini satın alma gerekçesine yansıtın."
+    ],
+    "order": 9
+  },
+  {
+    "id": "yontemler-birlesme-ve-satin-alma",
+    "category": "yontemler",
+    "service": "birlesme-ve-satin-alma",
+    "slug": "birlesme-ve-satin-alma",
+    "title": "Birleşme faydalarının doğrulanması",
+    "lead": "İki şirketin maliyetlerini ortak hesap adları ve aynı dönem üzerinden karşılaştırın.",
+    "parts": [
+      "Her tasarrufu mümkün kılan koşulu, sorumlu yöneticiyi ve ilk gerçekleşme tarihini yazın. Birbirini dışlayan tasarrufları birlikte toplamayın.",
+      "Tek seferlik giderleri ve geçiş dönemindeki gelir kaybını ayrı satırlarda gösterin. Gecikme senaryosunu yönetimle tartışın.",
+      "İki dağıtım ağı birleştiğinde depoların ortak kullanımı yılda 4 milyon TL tasarruf sağlayabilir."
+    ],
+    "order": 10
+  },
+  {
+    "id": "araclar-birlesme-ve-satin-alma",
+    "category": "araclar",
+    "service": "birlesme-ve-satin-alma",
+    "slug": "birlesme-ve-satin-alma",
+    "title": "Entegrasyon süresi",
+    "lead": "Tam tasarruf başladıktan sonraki basit geri dönüş süresidir. Bekleme dönemi ve paranın zaman değeri hariçtir.",
+    "parts": [
+      "İki dağıtım ağı birleştiğinde depoların ortak kullanımı yılda 4 milyon TL tasarruf sağlayabilir.",
+      "Tam tasarruf başlayınca geçiş maliyeti 18 ayda karşılanır. Altı aylık bekleme süreyi iki yıla uzatır.",
+      "Karardan önce kira çıkış tarihlerini ve taşınma sırasını eşleştirin. Gecikmenin maliyetini satın alma gerekçesine yansıtın."
+    ],
+    "order": 11,
+    "calc": {
+      "first": "Geçiş maliyeti (TL)",
+      "a": 6000000,
+      "second": "Yıllık net tasarruf (TL)",
+      "b": 4000000,
+      "unit": "ay",
+      "op": "months"
+    }
+  },
+  {
+    "id": "ornekler-ozel-sermaye",
+    "category": "ornekler",
+    "service": "ozel-sermaye",
+    "slug": "ozel-sermaye",
+    "title": "İlk yüz günün nakit önceliği",
+    "lead": "Portföy şirketinin aylık satışları artıyor. Alacakların tahsil süresi ise 60 günden 75 güne çıktı.",
+    "parts": [
+      "Günlük ortalama vadeli satış 200.000 TL. Ek 15 gün, yaklaşık 3 milyon TL tutarında kaynağın alacaklarda beklemesine yol açıyor.",
+      "Müşterilerin bir bölümünde sorun ödeme koşulu, diğerlerinde teslimat belgelerinin gecikmesi. İkinci grupta sözleşmeyi değiştirmeden ilerlemek mümkün.",
+      "Önce belge sorununu giderin. Vadesi gelen faturaların tahsil oranını müşteri grubu bazında izleyin."
+    ],
+    "order": 12
+  },
+  {
+    "id": "yontemler-ozel-sermaye",
+    "category": "yontemler",
+    "service": "ozel-sermaye",
+    "slug": "ozel-sermaye",
+    "title": "İlk yüz gün planı",
+    "lead": "Satın alma gerekçesini işletmede sınanabilecek üç varsayıma indirin. Nakit gereksinimi yüksek konuları ilk toplantıya alın.",
+    "parts": [
+      "İlk ayda ölçüm kaynağını doğrulayın. İkinci aşamada sınırlı bir ekipte deneme yapın ve istisnaları kaydedin.",
+      "Yüzüncü gün değerlendirmesinde hangi adımların genişletileceğini ve hangilerinin duracağını belirleyin.",
+      "Portföy şirketinin aylık satışları artıyor. Alacakların tahsil süresi ise 60 günden 75 güne çıktı."
+    ],
+    "order": 13
+  },
+  {
+    "id": "araclar-ozel-sermaye",
+    "category": "araclar",
+    "service": "ozel-sermaye",
+    "slug": "ozel-sermaye",
+    "title": "Alacaklara bağlı kaynak",
+    "lead": "Satışların günlere eşit dağıldığı varsayılır. Hesaplanan tutar muhasebe kârı değildir.",
+    "parts": [
+      "Portföy şirketinin aylık satışları artıyor. Alacakların tahsil süresi ise 60 günden 75 güne çıktı.",
+      "Müşterilerin bir bölümünde sorun ödeme koşulu, diğerlerinde teslimat belgelerinin gecikmesi. İkinci grupta sözleşmeyi değiştirmeden ilerlemek mümkün.",
+      "Önce belge sorununu giderin. Vadesi gelen faturaların tahsil oranını müşteri grubu bazında izleyin."
+    ],
+    "order": 14,
+    "calc": {
+      "first": "Günlük vadeli satış (TL)",
+      "a": 200000,
+      "second": "Ek tahsil süresi (gün)",
+      "b": 15,
+      "unit": "TL",
+      "op": "multiply"
+    }
+  },
+  {
+    "id": "ornekler-fiyat-ve-satis",
+    "category": "ornekler",
+    "service": "fiyat-ve-satis",
+    "slug": "fiyat-ve-satis",
+    "title": "İndirimin hacim karşılığı",
+    "lead": "Birim katkısı 40 TL olan bir üründe satış ekibi 10 TL indirim öneriyor.",
+    "parts": [
+      "Doğrudan maliyetler sabitken katkı 30 TL’ye iner. İlk durumda 900 adet satış 36.000 TL katkı yaratıyor.",
+      "Aynı katkı için 1.200 adet satış gerekir. Bu miktar, mevcut hacmin yaklaşık üçte bir fazlasıdır.",
+      "Ek siparişler fazla mesai gerektiriyorsa birim katkıyı yeniden hesaplayın. İndirimi sınırlı bir müşteri grubunda sınayın."
+    ],
+    "order": 15
+  },
+  {
+    "id": "yontemler-fiyat-ve-satis",
+    "category": "yontemler",
+    "service": "fiyat-ve-satis",
+    "slug": "fiyat-ve-satis",
+    "title": "Fiyat gerçekleşme analizi",
+    "lead": "Liste fiyatından faturaya, faturadan tahsilata kadar müşteriye tanınan indirimleri sıralayın.",
+    "parts": [
+      "İade, sevkiyat ve vade farkını sipariş bazında eşleştirin. Aynı ürünü alan müşteriler arasındaki farkı görünür kılın.",
+      "Fiyat değişikliğini önce benzer müşteri gruplarında deneyin. Toplam katkıyı ve müşteri kaybını birlikte izleyin.",
+      "Birim katkısı 40 TL olan bir üründe satış ekibi 10 TL indirim öneriyor."
+    ],
+    "order": 16
+  },
+  {
+    "id": "araclar-fiyat-ve-satis",
+    "category": "araclar",
+    "service": "fiyat-ve-satis",
+    "slug": "fiyat-ve-satis",
+    "title": "İndirim sonrası satış hacmi",
+    "lead": "Yeni fiyatla aynı toplam katkıya ulaşmak için gereken asgari satış adedidir.",
+    "parts": [
+      "Birim katkısı 40 TL olan bir üründe satış ekibi 10 TL indirim öneriyor.",
+      "Aynı katkı için 1.200 adet satış gerekir. Bu miktar, mevcut hacmin yaklaşık üçte bir fazlasıdır.",
+      "Ek siparişler fazla mesai gerektiriyorsa birim katkıyı yeniden hesaplayın. İndirimi sınırlı bir müşteri grubunda sınayın."
+    ],
+    "order": 17,
+    "calc": {
+      "first": "Korunacak toplam katkı (TL)",
+      "a": 36000,
+      "second": "Yeni birim katkı (TL)",
+      "b": 30,
+      "unit": "adet",
+      "op": "ceil"
+    }
+  },
+  {
+    "id": "ornekler-operasyon-ve-tedarik",
+    "category": "ornekler",
+    "service": "operasyon-ve-tedarik",
+    "slug": "operasyon-ve-tedarik",
+    "title": "Darboğazın gerçek kapasitesi",
+    "lead": "Üç istasyonlu bir hatta makineler saatte sırasıyla 90, 60 ve 85 parça işliyor.",
+    "parts": [
+      "Üretim müdürü ilk istasyona yatırım öneriyor. Oysa ikinci istasyonun önünde yarı mamul birikiyor.",
+      "Sekiz verimli çalışma saatinde ikinci istasyon en fazla 480 parça işleyebilir. İlk istasyon hızlandığında birikim artar.",
+      "Önce ikinci istasyondaki ayar süresini inceleyin. Küçük bir iyileştirmeden sonra yeni darboğazı tekrar ölçün."
+    ],
+    "order": 18
+  },
+  {
+    "id": "yontemler-operasyon-ve-tedarik",
+    "category": "yontemler",
+    "service": "operasyon-ve-tedarik",
+    "slug": "operasyon-ve-tedarik",
+    "title": "Darboğaz analizi",
+    "lead": "Siparişten sevkiyata kadar her işlemin çevrim süresini ve bekleyen iş miktarını kaydedin.",
+    "parts": [
+      "Kapasiteyi aynı ürün bileşimine göre hesaplayın. Bakım, değişim ve yeniden işleme sürelerini düşerek kullanılabilir zamanı bulun.",
+      "Darboğazda küçük bir değişiklik yapın. Sevk edilen sağlam ürün sayısındaki farkı ölçün.",
+      "Üç istasyonlu bir hatta makineler saatte sırasıyla 90, 60 ve 85 parça işliyor."
+    ],
+    "order": 19
+  },
+  {
+    "id": "araclar-operasyon-ve-tedarik",
+    "category": "araclar",
+    "service": "operasyon-ve-tedarik",
+    "slug": "operasyon-ve-tedarik",
+    "title": "Vardiya kapasitesi",
+    "lead": "En yavaş istasyonun hızı sabit kabul edilir. Yalnız tamamlanabilen ürünler sayılır.",
+    "parts": [
+      "Üç istasyonlu bir hatta makineler saatte sırasıyla 90, 60 ve 85 parça işliyor.",
+      "Sekiz verimli çalışma saatinde ikinci istasyon en fazla 480 parça işleyebilir. İlk istasyon hızlandığında birikim artar.",
+      "Önce ikinci istasyondaki ayar süresini inceleyin. Küçük bir iyileştirmeden sonra yeni darboğazı tekrar ölçün."
+    ],
+    "order": 20,
+    "calc": {
+      "first": "Saatlik sağlam ürün",
+      "a": 60,
+      "second": "Net çalışma süresi (saat)",
+      "b": 8,
+      "unit": "adet",
+      "op": "floor"
+    }
+  },
+  {
+    "id": "ornekler-teknoloji-veri-ve-yapay-zeka",
+    "category": "ornekler",
+    "service": "teknoloji-veri-ve-yapay-zeka",
+    "slug": "teknoloji-veri-ve-yapay-zeka",
+    "title": "Otomasyonun kontrol yükü",
+    "lead": "Bir destek ekibi, başvuru özetlerini hazırlamak için ayda 300 saat harcıyor.",
+    "parts": [
+      "Denemede taslak hazırlama süresi 90 saate düşüyor. İnsan denetimi ve düzeltmeler 120 saat daha gerektiriyor.",
+      "Net kazanım 90 saattir. Yalnız ilk adımı ölçen rapor ise 210 saatlik bir tasarruf gösterirdi.",
+      "Hata oranı artıyorsa denetim kapsamını daraltmayın. Süre hesabını işin son teslimine kadar izleyin."
+    ],
+    "order": 21
+  },
+  {
+    "id": "yontemler-teknoloji-veri-ve-yapay-zeka",
+    "category": "yontemler",
+    "service": "teknoloji-veri-ve-yapay-zeka",
+    "slug": "teknoloji-veri-ve-yapay-zeka",
+    "title": "Kontrollü teknoloji denemesi",
+    "lead": "Tekrarlanan bir işi ve bugün kabul edilen hata sınırını belirleyin. Örnekleri zorluk düzeylerine göre ayırın.",
+    "parts": [
+      "Benzer işleri mevcut süreç ve yeni araçla tamamlayın. İnceleme ve düzeltme sürelerini birlikte ölçün.",
+      "Kararı net zaman kazanımı, hata oranı ve geri dönüş imkânı üzerinden verin.",
+      "Bir destek ekibi, başvuru özetlerini hazırlamak için ayda 300 saat harcıyor."
+    ],
+    "order": 22
+  },
+  {
+    "id": "araclar-teknoloji-veri-ve-yapay-zeka",
+    "category": "araclar",
+    "service": "teknoloji-veri-ve-yapay-zeka",
+    "slug": "teknoloji-veri-ve-yapay-zeka",
+    "title": "Net zaman kazanımı",
+    "lead": "Eksi değer yeni sürecin daha uzun sürdüğünü gösterir. Kalite farkını ayrıca inceleyin.",
+    "parts": [
+      "Bir destek ekibi, başvuru özetlerini hazırlamak için ayda 300 saat harcıyor.",
+      "Net kazanım 90 saattir. Yalnız ilk adımı ölçen rapor ise 210 saatlik bir tasarruf gösterirdi.",
+      "Hata oranı artıyorsa denetim kapsamını daraltmayın. Süre hesabını işin son teslimine kadar izleyin."
+    ],
+    "order": 23,
+    "calc": {
+      "first": "Mevcut iş yükü (saat)",
+      "a": 300,
+      "second": "Denetim dahil yeni süre (saat)",
+      "b": 210,
+      "unit": "saat",
+      "op": "minus"
+    }
+  },
+  {
+    "id": "ornekler-yeniden-yapilandirma",
+    "category": "ornekler",
+    "service": "yeniden-yapilandirma",
+    "slug": "yeniden-yapilandirma",
+    "title": "Nakit açığına kalan süre",
+    "lead": "Mevsimsel çalışan bir şirketin serbest nakdi 4,8 milyon TL. Haftalık net nakit çıkışı 600.000 TL.",
+    "parts": [
+      "Tahsilatların beklenenden geç gelmesi hâlinde sekizinci haftanın sonunda eldeki kaynak tükeniyor.",
+      "Altıncı haftada yapılacak toplu ödeme bu ortalamanın içinde yoksa açık daha erken oluşur.",
+      "Ödeme takvimini hafta bazında yeniden kurun. Erteleme kararından önce tedarik sürekliliğini inceleyin."
+    ],
+    "order": 24
+  },
+  {
+    "id": "yontemler-yeniden-yapilandirma",
+    "category": "yontemler",
+    "service": "yeniden-yapilandirma",
+    "slug": "yeniden-yapilandirma",
+    "title": "Haftalık nakit planı",
+    "lead": "Banka mevcudunu kullanımı sınırlandırılmış bakiyelerden ayırın. İşe serbest tutarla başlayın.",
+    "parts": [
+      "Tahsilatları vade tarihine ve gerçekleşme olasılığına göre ayırın. Kesin ödemeleri ait oldukları haftaya kaydedin.",
+      "Her hafta plan ile gerçekleşen arasındaki farkı açıklayın. İlk açık haftasını yeni bilgiyle güncelleyin.",
+      "Mevsimsel çalışan bir şirketin serbest nakdi 4,8 milyon TL. Haftalık net nakit çıkışı 600.000 TL."
+    ],
+    "order": 25
+  },
+  {
+    "id": "araclar-yeniden-yapilandirma",
+    "category": "araclar",
+    "service": "yeniden-yapilandirma",
+    "slug": "yeniden-yapilandirma",
+    "title": "Nakit dayanma süresi",
+    "lead": "Haftalık çıkışın sabit kaldığı basitleştirilmiş senaryodur. Toplu ödemeleri ayrıca değerlendirin.",
+    "parts": [
+      "Mevsimsel çalışan bir şirketin serbest nakdi 4,8 milyon TL. Haftalık net nakit çıkışı 600.000 TL.",
+      "Altıncı haftada yapılacak toplu ödeme bu ortalamanın içinde yoksa açık daha erken oluşur.",
+      "Ödeme takvimini hafta bazında yeniden kurun. Erteleme kararından önce tedarik sürekliliğini inceleyin."
+    ],
+    "order": 26,
+    "calc": {
+      "first": "Serbest nakit (TL)",
+      "a": 4800000,
+      "second": "Haftalık net çıkış (TL)",
+      "b": 600000,
+      "unit": "hafta",
+      "op": "ratio"
+    }
+  },
+  {
+    "id": "ornekler-surdurulebilirlik",
+    "category": "ornekler",
+    "service": "surdurulebilirlik",
+    "slug": "surdurulebilirlik",
+    "title": "Üretim artarken enerji verimliliği",
+    "lead": "Bir tesisin tüketimi 100.000 kWh düzeyinden 108.000 kWh düzeyine çıktı.",
+    "parts": [
+      "Aynı dönemde sağlam ürün adedi 50.000’den 60.000’e yükseldi. İlk bakışta artış görülen iki seri farklı hızlarda değişti.",
+      "Ürün başına tüketim 2 kWh düzeyinden 1,8 kWh düzeyine geriledi. Toplam tüketim artarken birim tüketim yüzde 10 düştü.",
+      "Ürün bileşimi ve vardiya düzeni değiştiyse iki dönemi benzer üretim koşullarında tekrar karşılaştırın."
+    ],
+    "order": 27
+  },
+  {
+    "id": "yontemler-surdurulebilirlik",
+    "category": "yontemler",
+    "service": "surdurulebilirlik",
+    "slug": "surdurulebilirlik",
+    "title": "Kaynak yoğunluğu karşılaştırması",
+    "lead": "Ölçüm sınırını belirleyin. Ortak kullanım alanları ve üretim hattının tüketimini ayrı izleyin.",
+    "parts": [
+      "Enerji tüketimini aynı zaman aralığındaki sağlam ürün miktarına bölün. Ürün bileşimi değiştiğinde ayrı seriler oluşturun.",
+      "Toplam tüketim ile birim tüketimi yan yana sunun. Yoğunluk azalsa bile kapasite ihtiyacı artabilir.",
+      "Bir tesisin tüketimi 100.000 kWh düzeyinden 108.000 kWh düzeyine çıktı."
+    ],
+    "order": 28
+  },
+  {
+    "id": "araclar-surdurulebilirlik",
+    "category": "araclar",
+    "service": "surdurulebilirlik",
+    "slug": "surdurulebilirlik",
+    "title": "Enerji yoğunluğu",
+    "lead": "Aynı dönemin tüketim ve üretim verilerini girin. Ürün bileşiminin etkisi hesaba katılmaz.",
+    "parts": [
+      "Bir tesisin tüketimi 100.000 kWh düzeyinden 108.000 kWh düzeyine çıktı.",
+      "Ürün başına tüketim 2 kWh düzeyinden 1,8 kWh düzeyine geriledi. Toplam tüketim artarken birim tüketim yüzde 10 düştü.",
+      "Ürün bileşimi ve vardiya düzeni değiştiyse iki dönemi benzer üretim koşullarında tekrar karşılaştırın."
+    ],
+    "order": 29,
+    "calc": {
+      "first": "Dönem tüketimi (kWh)",
+      "a": 108000,
+      "second": "Sağlam ürün adedi",
+      "b": 60000,
+      "unit": "kWh/adet",
+      "op": "ratio"
+    }
+  },
+  {
+    "id": "ornekler-organizasyon-ve-liderlik",
+    "category": "ornekler",
+    "service": "organizasyon-ve-liderlik",
+    "slug": "organizasyon-ve-liderlik",
+    "title": "Onay yetkisini devretmek",
+    "lead": "Bir genel müdür her ay 160 standart harcama talebini tek tek değerlendiriyor.",
+    "parts": [
+      "İnceleme başına ortalama 12 dakika ayrılıyor. Olağan talepler ve istisnalar aynı sırada bekliyor.",
+      "Aylık 32 saat incelemeye gidiyor. Standart işlemleri birim yöneticilerine devretmek iş yükünü şirket içinde yeniden dağıtır.",
+      "Yetki sınırını, istisna ölçütlerini ve ikinci kontrol gerektiren durumları yazılı hâle getirin."
+    ],
+    "order": 30
+  },
+  {
+    "id": "yontemler-organizasyon-ve-liderlik",
+    "category": "yontemler",
+    "service": "organizasyon-ve-liderlik",
+    "slug": "organizasyon-ve-liderlik",
+    "title": "Karar yetkisi haritası",
+    "lead": "Son dönemde geciken kararları seçin. Öneriyi hazırlayan, görüş veren ve onaylayan kişileri kaydedin.",
+    "parts": [
+      "Aynı kontrolü tekrarlayan adımları belirleyin. Risk düzeyi yükseldiğinde hangi yöneticiye başvurulacağını tanımlayın.",
+      "Yeni dağılımı sınırlı bir birimde deneyin. Karar süresi ve geri dönen başvuru sayısını izleyin.",
+      "Bir genel müdür her ay 160 standart harcama talebini tek tek değerlendiriyor."
+    ],
+    "order": 31
+  },
+  {
+    "id": "araclar-organizasyon-ve-liderlik",
+    "category": "araclar",
+    "service": "organizasyon-ve-liderlik",
+    "slug": "organizasyon-ve-liderlik",
+    "title": "Onay yükü",
+    "lead": "Toplam inceleme süresidir. Talepler arasındaki bekleme dahil değildir.",
+    "parts": [
+      "Bir genel müdür her ay 160 standart harcama talebini tek tek değerlendiriyor.",
+      "Aylık 32 saat incelemeye gidiyor. Standart işlemleri birim yöneticilerine devretmek iş yükünü şirket içinde yeniden dağıtır.",
+      "Yetki sınırını, istisna ölçütlerini ve ikinci kontrol gerektiren durumları yazılı hâle getirin."
+    ],
+    "order": 32,
+    "calc": {
+      "first": "Aylık talep sayısı",
+      "a": 160,
+      "second": "Talep başına dakika",
+      "b": 12,
+      "unit": "saat",
+      "op": "hours"
+    }
+  },
+  {
+    "id": "ornekler-insan-kaynaklari",
+    "category": "ornekler",
+    "service": "insan-kaynaklari",
+    "slug": "insan-kaynaklari",
+    "title": "Yan hak bütçesinde kullanım farkı",
+    "lead": "Bir şirket yeni bir ulaşım desteğini 400 çalışanına sunmayı planlıyor.",
+    "parts": [
+      "Aylık kişi başı maliyet 1.500 TL. İlk ankette 240 çalışan hizmetten yararlanacağını belirtti.",
+      "Hizmet yalnız kullananlara göre faturalandırılıyorsa aylık tutar 360.000 TL olur. Tüm kadro için sabit sözleşmede tutar 600.000 TL’dir.",
+      "Anket ile fiilî kullanım arasındaki farkı bir dönem ölçün. Tedarikçinin asgari katılım şartını da hesaba katın."
+    ],
+    "order": 33
+  },
+  {
+    "id": "yontemler-insan-kaynaklari",
+    "category": "yontemler",
+    "service": "insan-kaynaklari",
+    "slug": "insan-kaynaklari",
+    "title": "Yan hak kullanım analizi",
+    "lead": "İhtiyaçları çalışma yeri ve vardiya düzenine göre gruplandırın. Kişisel bilgileri paylaşmadan toplamlar üzerinden ilerleyin.",
+    "parts": [
+      "Hak sahibi sayısını, başvuranları ve hizmeti düzenli kullananları ayrı ölçün.",
+      "Kullanım maliyetini kapsama oranıyla birlikte değerlendirin. Erişimi sınırlayan koşulları araştırın.",
+      "Bir şirket yeni bir ulaşım desteğini 400 çalışanına sunmayı planlıyor."
+    ],
+    "order": 34
+  },
+  {
+    "id": "araclar-insan-kaynaklari",
+    "category": "araclar",
+    "service": "insan-kaynaklari",
+    "slug": "insan-kaynaklari",
+    "title": "Aylık yan hak maliyeti",
+    "lead": "Kullanıma göre ücretlendirme varsayılır. Sabit sözleşme bedelleri ve vergiler dahil değildir.",
+    "parts": [
+      "Bir şirket yeni bir ulaşım desteğini 400 çalışanına sunmayı planlıyor.",
+      "Hizmet yalnız kullananlara göre faturalandırılıyorsa aylık tutar 360.000 TL olur. Tüm kadro için sabit sözleşmede tutar 600.000 TL’dir.",
+      "Anket ile fiilî kullanım arasındaki farkı bir dönem ölçün. Tedarikçinin asgari katılım şartını da hesaba katın."
+    ],
+    "order": 35,
+    "calc": {
+      "first": "Katılımcı sayısı",
+      "a": 240,
+      "second": "Aylık kişi başı tutar (TL)",
+      "b": 1500,
+      "unit": "TL",
+      "op": "multiply"
+    }
+  },
+  {
+    "id": "uzmanliklar-yeni-bolge",
+    "category": "uzmanliklar",
+    "service": "buyume-stratejisi",
+    "slug": "yeni-bolge",
+    "title": "Yeni bölge seçimi",
+    "lead": "İlk satış ekibinizi hangi bölgede kurmalısınız?",
+    "parts": [
+      "Teklifleri teslim mesafesine göre gruplarız. Bölgesel sipariş sıklığının yol ve servis giderlerini karşılayıp karşılamadığını hesaplarız.",
+      "Bölge tablosunda ekibin giderlerini karşılayacak aylık sipariş sayısını gösteririz.",
+      "Tek bir büyük proje bölgedeki düzenli talebi olduğundan yüksek gösterebilir."
+    ],
+    "order": 36
+  },
+  {
+    "id": "uzmanliklar-urun-portfoyu",
+    "category": "uzmanliklar",
+    "service": "buyume-stratejisi",
+    "slug": "urun-portfoyu",
+    "title": "Ürün portföyü",
+    "lead": "Üretim hattı doluyken hangi ürüne daha çok süre ayırmalısınız?",
+    "parts": [
+      "Satış gelirinden siparişe bağlı giderleri düşeriz. Kalan tutarı en yavaş istasyonda harcanan süreye böleriz.",
+      "Ürünleri saat başına katkıya göre sıralarız. Birlikte satılan ürünleri ayrıca işaretleriz.",
+      "Bir tamamlayıcı ürünü kaldırmak ana ürünün satışını da düşürebilir."
+    ],
+    "order": 37
+  },
+  {
+    "id": "uzmanliklar-bayi-agi",
+    "category": "uzmanliklar",
+    "service": "buyume-stratejisi",
+    "slug": "bayi-agi",
+    "title": "Bayi ağının genişletilmesi",
+    "lead": "Yeni bir bayi hangi ilçede ek satış getirebilir?",
+    "parts": [
+      "Teslimat adreslerini bayi sınırlarıyla karşılaştırırız. Mevcut bayiden alışveriş yapan müşterileri ilk kez ulaşılacak müşterilerden ayırırız.",
+      "İlçe haritasında olası yeni siparişleri ve bayiler arasında kayabilecek satışları gösteririz.",
+      "Bayinin ilk stok alımını son müşterinin talebi saymak büyüme beklentisini şişirir."
+    ],
+    "order": 38
+  },
+  {
+    "id": "uzmanliklar-yeni-urun-denemesi",
+    "category": "uzmanliklar",
+    "service": "buyume-stratejisi",
+    "slug": "yeni-urun-denemesi",
+    "title": "Yeni ürün denemesi",
+    "lead": "Hangi müşteri grubuyla ücretli denemeye başlamalısınız?",
+    "parts": [
+      "Destek kayıtlarında tekrar eden sorunları ararız. Müşterilerin geçici çözümlere ayırdığı bütçeyi yeni ürünün maliyetiyle karşılaştırırız.",
+      "Deneme planına ilk teklifi, bütçe sınırını ve devam için gereken ücretli sipariş sayısını yazarız.",
+      "Ürünü deneyen kişi satın alma bütçesine karar veremeyebilir."
+    ],
+    "order": 39
+  },
+  {
+    "id": "uzmanliklar-hedef-sirket",
+    "category": "uzmanliklar",
+    "service": "birlesme-ve-satin-alma",
+    "slug": "hedef-sirket",
+    "title": "Hedef şirket seçimi",
+    "lead": "Hangi şirketle görüşmek dağıtım ağınızdaki boşluğu kapatabilir?",
+    "parts": [
+      "Adayların hizmet bölgelerini ve teslim sürelerini mevcut ağınızla karşılaştırırız. Yeni erişim sağlayan noktaları ayırırız.",
+      "Aday listesini her şirketin sağlayabileceği ek erişim ve doğrulanacak bilgilerle sunarız.",
+      "Şube adresi, ekibin düzenli teslimat yapabildiği alanı tek başına göstermez."
+    ],
+    "order": 40
+  },
+  {
+    "id": "uzmanliklar-gelir-surekliligi",
+    "category": "uzmanliklar",
+    "service": "birlesme-ve-satin-alma",
+    "slug": "gelir-surekliligi",
+    "title": "Satışların sürekliliği",
+    "lead": "Satın alma planında hangi satışların tekrarlanacağını varsayabilirsiniz?",
+    "parts": [
+      "Sipariş geçmişini müşteri ve proje bazında inceleriz. Aynı projenin aşamalarını bağımsız siparişlerden ayırırız.",
+      "Yenileme takviminde beklenen siparişleri, son alım tarihlerini ve belirsiz tutarları gösteririz.",
+      "Aynı gruba bağlı şirketleri ayrı alıcılar saymak tek müşteriye bağımlılığı gizleyebilir."
+    ],
+    "order": 41
+  },
+  {
+    "id": "uzmanliklar-ortak-satin-alma",
+    "category": "uzmanliklar",
+    "service": "birlesme-ve-satin-alma",
+    "slug": "ortak-satin-alma",
+    "title": "Ortak alım tasarrufu",
+    "lead": "Birleşmeden sonra hangi malzemeleri birlikte sipariş etmelisiniz?",
+    "parts": [
+      "Ürün özelliklerini, asgari alım miktarlarını ve teslim noktalarını eşleştiririz. Ek taşıma ve depolama giderlerini indirimden düşeriz.",
+      "Malzeme listesinde net tasarruf tahminini ve ortak alıma geçilebilecek ilk tarihi belirtiriz.",
+      "İki şirketin farklı kalite koşullarını tek fiyat altında toplamak yanıltıcı olabilir."
+    ],
+    "order": 42
+  },
+  {
+    "id": "uzmanliklar-ilk-gun",
+    "category": "uzmanliklar",
+    "service": "birlesme-ve-satin-alma",
+    "slug": "ilk-gun",
+    "title": "İlk gün operasyonları",
+    "lead": "Devir gününde hangi işlemler için yedek düzen kurmalısınız?",
+    "parts": [
+      "Bir siparişi kabulden sevkiyata kadar izleriz. Her adımda gereken sistem erişimini ve onay yetkisini kontrol ederiz.",
+      "İlk gün kontrol listesinde her işlem için sorumluyu, yedeğini ve aksama durumunda izlenecek yolu gösteririz.",
+      "Sistemleri açmak, ekibin siparişi baştan sona tamamlayabileceğini kanıtlamaz."
+    ],
+    "order": 43
+  },
+  {
+    "id": "uzmanliklar-buyume-varsayimlari",
+    "category": "uzmanliklar",
+    "service": "ozel-sermaye",
+    "slug": "buyume-varsayimlari",
+    "title": "Büyüme varsayımları",
+    "lead": "Ortaklık planındaki satış hedefi hangi koşullarda ulaşılabilir?",
+    "parts": [
+      "Satıcı başına kazanılan müşteri sayısını ve işe alışma süresini inceleriz. Yeni ekibin aylık katkısını kademeli hesaplarız.",
+      "Senaryo tablosunda işe alım geciktiğinde satış planının hangi ayda geride kalacağını gösteririz.",
+      "Yeni satıcının ilk günden ekip ortalamasına ulaşacağını varsaymak tahmini yükseltir."
+    ],
+    "order": 44
+  },
+  {
+    "id": "uzmanliklar-ilk-yuz-gun",
+    "category": "uzmanliklar",
+    "service": "ozel-sermaye",
+    "slug": "ilk-yuz-gun",
+    "title": "İlk 100 gün planı",
+    "lead": "Yeni ortaklıkta yönetim ekibi önce hangi projeleri başlatmalı?",
+    "parts": [
+      "Proje takvimlerini bölüm yöneticilerinin iş yüküyle karşılaştırırız. Aynı uzmana ihtiyaç duyan işleri sıraya koyarız.",
+      "Haftalık planda her projenin sorumlusu, ilk teslimi ve ortaklardan beklenen karar yer alır.",
+      "Bütün projelere aynı başlangıç tarihini vermek kritik işleri bekletebilir."
+    ],
+    "order": 45
+  },
+  {
+    "id": "uzmanliklar-portfoy-takibi",
+    "category": "uzmanliklar",
+    "service": "ozel-sermaye",
+    "slug": "portfoy-takibi",
+    "title": "Portföy şirketlerinin takibi",
+    "lead": "Ortaklar aylık toplantıda hangi sapmaları ele almalı?",
+    "parts": [
+      "Şirketlerin sipariş, iade ve iptal tanımlarını karşılaştırırız. Tanım farklarını ayırdıktan sonra hedefe göre değişimi inceleriz.",
+      "Toplantı tablosunda her sapmayı nedeni, sorumlusu ve karar tarihiyle sunarız.",
+      "Toplam satış artışı, tek bir şirkette süren müşteri kaybını örtebilir."
+    ],
+    "order": 46
+  },
+  {
+    "id": "uzmanliklar-devir-hazirligi",
+    "category": "uzmanliklar",
+    "service": "ozel-sermaye",
+    "slug": "devir-hazirligi",
+    "title": "Ortaklık devrine hazırlık",
+    "lead": "Yönetim, alıcı görüşmelerinden önce hangi büyüme iddialarını belgelemeli?",
+    "parts": [
+      "Aylık satış raporlarını fatura satırlarına kadar izleriz. Fiyat artışını, yeni müşteri kazanımını ve ek siparişleri ayrıştırırız.",
+      "Her iddiayı kaynak kaydıyla eşleştiren bir dosya dizini hazırlarız. Eksik belgeleri sorumlusuna göre listeleriz.",
+      "Eski ve yeni ürün kodları eşleşmezse mevcut satışlar yeni gelir gibi görünebilir."
+    ],
+    "order": 47
+  },
+  {
+    "id": "uzmanliklar-net-fiyat",
+    "category": "uzmanliklar",
+    "service": "fiyat-ve-satis",
+    "slug": "net-fiyat",
+    "title": "Gerçekleşen satış fiyatı",
+    "lead": "Hangi müşterilerde teklif koşullarını yeniden ele almalısınız?",
+    "parts": [
+      "Fatura tutarından dönem sonu primlerini ve satıcının karşıladığı nakliyeyi düşeriz. Aynı ürünü benzer miktarda alanları karşılaştırırız.",
+      "Müşteri tablosunda liste fiyatından birim başına kalan tutara kadar her kesintiyi gösteririz.",
+      "Yıllık primi yalnız son faturaya yüklemek o siparişi zararlı gösterebilir."
+    ],
+    "order": 48
+  },
+  {
+    "id": "uzmanliklar-indirim-yetkisi",
+    "category": "uzmanliklar",
+    "service": "fiyat-ve-satis",
+    "slug": "indirim-yetkisi",
+    "title": "İndirim yetkileri",
+    "lead": "Satış ekibi hangi indirimleri yöneticiyi beklemeden verebilir?",
+    "parts": [
+      "Benzer tekliflerde indirim oranını, kazanma sıklığını ve onay süresini inceleriz. Ek indirimin siparişe katkısını sorgularız.",
+      "Yetki tablosunda ürün grubuna göre indirim sınırını ve istisnaları kimin onaylayacağını belirtiriz.",
+      "Yalnız kazanılan tekliflere bakmak, yüksek indirime rağmen kaybedilen işleri dışarıda bırakır."
+    ],
+    "order": 49
+  },
+  {
+    "id": "uzmanliklar-satis-tahmini",
+    "category": "uzmanliklar",
+    "service": "fiyat-ve-satis",
+    "slug": "satis-tahmini",
+    "title": "Aylık satış tahmini",
+    "lead": "Açık tekliflerin hangilerini bu ayın üretim planına almalısınız?",
+    "parts": [
+      "Geçmiş tekliflerde müşteri onayıyla sipariş arasındaki süreyi ölçeriz. Açık teklifleri kalan süre ve son müşteri yanıtıyla karşılaştırırız.",
+      "Sipariş takviminde kesinleşen işleri, onay bekleyenleri ve sonraki aya kayabilecek miktarları ayırırız.",
+      "Satıcının güncellediği kapanış tarihi müşterinin siparişi o gün onaylayacağı anlamına gelmez."
+    ],
+    "order": 50
+  },
+  {
+    "id": "uzmanliklar-musteri-kaybi",
+    "category": "uzmanliklar",
+    "service": "fiyat-ve-satis",
+    "slug": "musteri-kaybi",
+    "title": "Müşteri kaybını önleme",
+    "lead": "Satış temsilcisi hangi müşterileri önce aramalı?",
+    "parts": [
+      "Her müşterinin olağan sipariş aralığını hesaplarız. Gecikmeleri mevsimsel duruşlar ve açık servis talepleriyle birlikte değerlendiririz.",
+      "Arama listesinde gecikme süresini, son sorunu ve görüşmeyi üstlenecek kişiyi gösteririz.",
+      "Teslimat sorunu yaşayan müşteriye doğrudan indirim sunmak asıl sorunu çözümsüz bırakabilir."
+    ],
+    "order": 51
+  },
+  {
+    "id": "uzmanliklar-hat-kapasitesi",
+    "category": "uzmanliklar",
+    "service": "operasyon-ve-tedarik",
+    "slug": "hat-kapasitesi",
+    "title": "Üretim hattı kapasitesi",
+    "lead": "Ek vardiya hangi istasyonda teslimatı hızlandırır?",
+    "parts": [
+      "İstasyon önündeki beklemeyi, duruşları ve ürün değişim sürelerini inceleriz. Ek vardiyanın tamamlanmış sipariş sayısına etkisini hesaplarız.",
+      "Vardiya seçeneklerini ek maliyet, biten sipariş ve teslim süresiyle karşılaştıran bir çizelge hazırlarız.",
+      "Hızlı çalışan bir istasyona personel eklemek sonraki aşamada yalnızca kuyruğu büyütebilir."
+    ],
+    "order": 52
+  },
+  {
+    "id": "uzmanliklar-stok-esikleri",
+    "category": "uzmanliklar",
+    "service": "operasyon-ve-tedarik",
+    "slug": "stok-esikleri",
+    "title": "Yeniden sipariş zamanı",
+    "lead": "Her malzeme için stok hangi düzeye indiğinde sipariş vermelisiniz?",
+    "parts": [
+      "Günlük tüketimi gerçek teslim süreleriyle eşleştiririz. Tedarik geciktiğinde üretimin kaç gün dayanabileceğini hesaplarız.",
+      "Malzeme kartında sipariş eşiğini, önerilen miktarı ve yeniden inceleme tarihini belirtiriz.",
+      "Açık siparişlerin tamamını eldeki stok saymak yakın bir kesintiyi gizleyebilir."
+    ],
+    "order": 53
+  },
+  {
+    "id": "uzmanliklar-ikinci-tedarikci",
+    "category": "uzmanliklar",
+    "service": "operasyon-ve-tedarik",
+    "slug": "ikinci-tedarikci",
+    "title": "İkinci tedarikçi seçimi",
+    "lead": "Hangi parça için ikinci bir üreticiyi denemelisiniz?",
+    "parts": [
+      "Tek kaynaktan gelen parçaları duruş maliyeti ve eldeki stokla karşılaştırırız. Alternatif üreticinin numune hazırlama süresini hesaba katarız.",
+      "Deneme sırasını, numune kabul ölçütlerini ve ilk sipariş miktarını içeren bir plan çıkarırız.",
+      "Aynı fabrikadan mal alan iki dağıtıcı ortak kesinti riskini taşır."
+    ],
+    "order": 54
+  },
+  {
+    "id": "uzmanliklar-depo-toplama",
+    "category": "uzmanliklar",
+    "service": "operasyon-ve-tedarik",
+    "slug": "depo-toplama",
+    "title": "Depoda sipariş toplama",
+    "lead": "Hangi ürünleri paketleme alanına yaklaştırmalısınız?",
+    "parts": [
+      "Sipariş satırlarından birlikte toplanan ürünleri buluruz. Yürüme mesafesindeki azalmayı raflara yeni mal taşıma sıklığıyla karşılaştırırız.",
+      "Raf planında taşınacak ürünleri ve deneme öncesi ölçülecek toplama sürelerini işaretleriz.",
+      "En sık alınan ürünleri aynı koridora yığmak yoğun saatlerde beklemeyi artırabilir."
+    ],
+    "order": 55
+  },
+  {
+    "id": "uzmanliklar-yazilim-secimi",
+    "category": "uzmanliklar",
+    "service": "teknoloji-veri-ve-yapay-zeka",
+    "slug": "yazilim-secimi",
+    "title": "İşletme yazılımı seçimi",
+    "lead": "Hangi yazılım günlük sipariş akışınıza daha iyi uyuyor?",
+    "parts": [
+      "Aday sistemlerde kısmi teslimat, iade ve sipariş değişikliğini aynı örnek kayıtlarla deneriz. Elle yapılan düzeltmeleri sayarız.",
+      "Karşılaştırma tablosunda her işlem için gereken adımları, ek geliştirmeleri ve geçiş maliyetini gösteririz.",
+      "Ürün tanıtımında yalnız sorunsuz siparişleri izlemek günlük istisnaların maliyetini gizler."
+    ],
+    "order": 56
+  },
+  {
+    "id": "uzmanliklar-veri-tutarliligi",
+    "category": "uzmanliklar",
+    "service": "teknoloji-veri-ve-yapay-zeka",
+    "slug": "veri-tutarliligi",
+    "title": "Yönetim raporlarında veri tutarlılığı",
+    "lead": "Satış ve finans ekipleri hangi ortak rakamı kullanmalı?",
+    "parts": [
+      "Aynı siparişin sevk, fatura ve iade tarihlerini izleriz. İki rapor arasındaki farkı kayıt bazında açıklarız.",
+      "Gösterge sözlüğünde her rakamın kaynağını, hesaplama yöntemini, güncelleme saatini ve sorumlusunu tanımlarız.",
+      "Gün içindeki satışları kapanmış günün rakamlarıyla karşılaştırmak sahte bir düşüş yaratabilir."
+    ],
+    "order": 57
+  },
+  {
+    "id": "uzmanliklar-yapay-zeka-denemesi",
+    "category": "uzmanliklar",
+    "service": "teknoloji-veri-ve-yapay-zeka",
+    "slug": "yapay-zeka-denemesi",
+    "title": "Yapay zekâ ile talep yönlendirme",
+    "lead": "Hangi destek taleplerini yapay zekâ yardımıyla sınıflandırabilirsiniz?",
+    "parts": [
+      "Kimlik bilgilerinden arındırılmış örneklerde sistemin önerdiği ekibi uzman seçimiyle karşılaştırırız. Acil taleplerdeki yanlış yönlendirmeleri ayrıca sayarız.",
+      "Deneme planı, çalışan onayı gerektiren konuları ve hangi hatada elle yönlendirmeye dönüleceğini belirtir.",
+      "Yüksek genel doğruluk, seyrek gelen acil taleplerdeki hataları gizleyebilir."
+    ],
+    "order": 58
+  },
+  {
+    "id": "uzmanliklar-otomasyon-onceligi",
+    "category": "uzmanliklar",
+    "service": "teknoloji-veri-ve-yapay-zeka",
+    "slug": "otomasyon-onceligi",
+    "title": "Tekrarlanan işlerin otomasyonu",
+    "lead": "Hangi veri girişini önce yazılıma devretmelisiniz?",
+    "parts": [
+      "İşlem sayısını, giriş süresini ve istisnaları ölçeriz. Kazanılacak zamandan kontrol ve hata düzeltme süresini çıkarırız.",
+      "Öncelik listesinde aylık net zaman kazancını, kurulum yükünü ve hatalı kayıtları kimin inceleyeceğini gösteririz.",
+      "Kaynak form sık değişiyorsa bakım süresi başlangıçtaki tasarrufu tüketebilir."
+    ],
+    "order": 59
+  },
+  {
+    "id": "uzmanliklar-nakit-takvimi",
+    "category": "uzmanliklar",
+    "service": "yeniden-yapilandirma",
+    "slug": "nakit-takvimi",
+    "title": "13 haftalık nakit takvimi",
+    "lead": "Hangi haftanın ödeme planını bugünden gözden geçirmelisiniz?",
+    "parts": [
+      "Açık faturaları müşterilerin geçmiş ödeme günleriyle eşleştiririz. Büyük bir tahsilat geciktiğinde haftalık bakiyeyi yeniden hesaplarız.",
+      "Takvimde beklenen girişleri, planlı ödemeleri ve açığın ilk görüldüğü haftayı gösteririz.",
+      "Aylık toplam yeterli görünse bile ayın ilk haftasında ödeme açığı oluşabilir."
+    ],
+    "order": 60
+  },
+  {
+    "id": "uzmanliklar-gider-oncelikleri",
+    "category": "uzmanliklar",
+    "service": "yeniden-yapilandirma",
+    "slug": "gider-oncelikleri",
+    "title": "Giderlerin yeniden planlanması",
+    "lead": "Hangi giderleri teslimatı aksatmadan azaltabilirsiniz?",
+    "parts": [
+      "Tekrarlanan harcamaları kullanım kayıtları ve yenileme tarihleriyle eşleştiririz. Hizmet kesildiğinde oluşabilecek ek iş yükünü hesaplarız.",
+      "Gider planında her kalemin ilk tasarruf ayını, geçiş giderini ve etkilenen ekibi belirtiriz.",
+      "Kullanımı düşük bir yedek sistemi kaldırmak kesinti anında sevkiyatı durdurabilir."
+    ],
+    "order": 61
+  },
+  {
+    "id": "uzmanliklar-sube-karliligi",
+    "category": "uzmanliklar",
+    "service": "yeniden-yapilandirma",
+    "slug": "sube-karliligi",
+    "title": "Şube kârlılığı",
+    "lead": "Zarar görünen bir şubede çalışma saatlerini değiştirmek yeterli mi?",
+    "parts": [
+      "Saatlik satışları vardiya maliyetleriyle karşılaştırırız. Şube kapansa da sürecek merkez giderlerini ayrı tutarız.",
+      "Karar tablosunda mevcut düzeni, kısa çalışma saatlerini ve müşterilerin başka şubeye taşınmasını karşılaştırırız.",
+      "Dağıtılan merkez giderlerinin tümünü tasarruf saymak kapanışın etkisini abartır."
+    ],
+    "order": 62
+  },
+  {
+    "id": "uzmanliklar-stok-tasfiyesi",
+    "category": "uzmanliklar",
+    "service": "yeniden-yapilandirma",
+    "slug": "stok-tasfiyesi",
+    "title": "Hareketsiz stokların azaltılması",
+    "lead": "Hangi stokları indirimle satabilir, hangilerini servise ayırabilirsiniz?",
+    "parts": [
+      "Stok çıkışlarını açık bakım işleri ve yedek parça talepleriyle eşleştiririz. Yeniden tedarik süresini hesaba katarız.",
+      "Ürün listesinde servise ayrılacak miktarı, başka depoya aktarılacak stoku ve satışa uygun fazlayı gösteririz.",
+      "Seyrek kullanılan bir parçanın eksikliği uzun bir servis gecikmesine yol açabilir."
+    ],
+    "order": 63
+  },
+  {
+    "id": "uzmanliklar-enerji-tuketimi",
+    "category": "uzmanliklar",
+    "service": "surdurulebilirlik",
+    "slug": "enerji-tuketimi",
+    "title": "Üretimde enerji tüketimi",
+    "lead": "Enerji tasarrufu denemesine hangi hatta başlamalısınız?",
+    "parts": [
+      "Sayaç kayıtlarını üretim saatleri ve sağlam ürün sayısıyla eşleştiririz. Benzer ürünleri işleyen hatların boşta tüketimini karşılaştırırız.",
+      "Hat çizelgesinde birim başına tüketimi, boşta geçen süreyi ve denemenin ölçüm tarihlerini gösteririz.",
+      "Üretim azalınca düşen toplam tüketimi verim artışı sanmak yanlış yatırımlara yol açabilir."
+    ],
+    "order": 64
+  },
+  {
+    "id": "uzmanliklar-su-kullanimi",
+    "category": "uzmanliklar",
+    "service": "surdurulebilirlik",
+    "slug": "su-kullanimi",
+    "title": "Tesiste su kullanımı",
+    "lead": "Hangi üretim aşamasına ayrı sayaç takmalısınız?",
+    "parts": [
+      "Ana sayaç değerlerini vardiya, temizlik ve üretim kayıtlarıyla karşılaştırırız. Açıklanamayan tüketimin yoğunlaştığı saatleri belirleriz.",
+      "Tesis planında ölçüm noktalarını, okuma sıklığını ve ilk incelemeyi yapacak ekibi işaretleriz.",
+      "Gece tüketimini doğrudan kaçak saymak planlı yıkama işlemlerini gözden kaçırabilir."
+    ],
+    "order": 65
+  },
+  {
+    "id": "uzmanliklar-ambalaj-atiklari",
+    "category": "uzmanliklar",
+    "service": "surdurulebilirlik",
+    "slug": "ambalaj-atiklari",
+    "title": "Ambalaj atıklarının azaltılması",
+    "lead": "Daha hafif ambalajı hangi teslimat hattında denemelisiniz?",
+    "parts": [
+      "Ambalaj ağırlığını, taşıma mesafesini ve hasarlı teslimatları inceleriz. Yeniden gönderilen ürünlerin ambalajını da toplama ekleriz.",
+      "Deneme kartında sağlam teslimat başına malzeme miktarını ve denemeyi durduracak hasar sınırını belirtiriz.",
+      "Paket başına daha az malzeme kullanmak, iadeler artarsa toplam atığı büyütebilir."
+    ],
+    "order": 66
+  },
+  {
+    "id": "uzmanliklar-tedarikci-verileri",
+    "category": "uzmanliklar",
+    "service": "surdurulebilirlik",
+    "slug": "tedarikci-verileri",
+    "title": "Tedarikçi çevre verileri",
+    "lead": "Hangi tedarikçilerden önce ek tüketim bilgisi istemelisiniz?",
+    "parts": [
+      "Alım miktarlarını tedarikçilerin bildirdiği enerji ve su verileriyle eşleştiririz. Dönemi veya ölçü birimi eksik kayıtları ayırırız.",
+      "Veri talep listesinde eksik alanı, beklenen belgeyi ve takibi yapacak satın alma sorumlusunu gösteririz.",
+      "Tesisin toplam tüketimini tek bir ürüne yüklemek karşılaştırmayı bozar."
+    ],
+    "order": 67
+  },
+  {
+    "id": "uzmanliklar-karar-yetkileri",
+    "category": "uzmanliklar",
+    "service": "organizasyon-ve-liderlik",
+    "slug": "karar-yetkileri",
+    "title": "Karar yetkilerinin dağılımı",
+    "lead": "Hangi kararları bölge yöneticilerine devredebilirsiniz?",
+    "parts": [
+      "Son onay kayıtlarında bekleme süresini ve geri dönen talepleri inceleriz. Merkezin hangi koşullarda kararı değiştirdiğini araştırırız.",
+      "Yetki çizelgesinde bölgenin karar sınırını ve hangi istisnaların merkeze gideceğini belirtiriz.",
+      "Sorumluluğu devredip sistem yetkisini merkezde bırakmak beklemeyi sürdürür."
+    ],
+    "order": 68
+  },
+  {
+    "id": "uzmanliklar-yonetim-kademeleri",
+    "category": "uzmanliklar",
+    "service": "organizasyon-ve-liderlik",
+    "slug": "yonetim-kademeleri",
+    "title": "Yönetim kademeleri",
+    "lead": "Hangi ekipte yeni bir yönetim kademesine ihtiyaç var?",
+    "parts": [
+      "Yöneticilerin doğrudan çalıştığı kişi sayısını, vardiya dağılımını ve çalışanlara ayırdığı zamanı inceleriz. Tekrarlanan onayları ayırırız.",
+      "Ekip şemasında önerilen görev dağılımını ve her yöneticinin haftalık görüşme yükünü gösteririz.",
+      "Aynı ekip büyüklüğü, farklı deneyim düzeylerinde aynı yönetim yükünü doğurmayabilir."
+    ],
+    "order": 69
+  },
+  {
+    "id": "uzmanliklar-bolumler-arasi-devir",
+    "category": "uzmanliklar",
+    "service": "organizasyon-ve-liderlik",
+    "slug": "bolumler-arasi-devir",
+    "title": "Bölümler arasında iş devri",
+    "lead": "Satıştan üretime geçen siparişin eksiklerini kim tamamlamalı?",
+    "parts": [
+      "Geri gönderilen siparişlerde eksik alanları ve bekleme sürelerini inceleriz. Bilginin ilk kez hangi aşamada edinildiğini belirleriz.",
+      "Devir formunda gerekli bilgileri, kontrol sorumlusunu ve eksik siparişin dönüş yolunu tanımlarız.",
+      "Aynı bilgiyi iki ekibin ayrı girmesi güncel kaydın hangisi olduğunu belirsizleştirir."
+    ],
+    "order": 70
+  },
+  {
+    "id": "uzmanliklar-yonetici-devri",
+    "category": "uzmanliklar",
+    "service": "organizasyon-ve-liderlik",
+    "slug": "yonetici-devri",
+    "title": "Yönetici değişimine hazırlık",
+    "lead": "Bir yönetici ayrılmadan önce hangi kararları birlikte çalışarak devretmelisiniz?",
+    "parts": [
+      "Son dönemde tek kişinin çözdüğü müşteri sorunlarını ve istisnai kararları tararız. Yazılı kuralı olmayan durumları önceliklendiririz.",
+      "Devir takviminde yeni yöneticinin önce izleyeceği, sonra tek başına üstleneceği kararları sıralarız.",
+      "Dosya erişimini devretmek, istisnalarda kime danışılacağını öğretmez."
+    ],
+    "order": 71
+  },
+  {
+    "id": "uzmanliklar-is-gucu-plani",
+    "category": "uzmanliklar",
+    "service": "insan-kaynaklari",
+    "slug": "is-gucu-plani",
+    "title": "Vardiya ve kadro planı",
+    "lead": "Yoğun dönemde hangi vardiyaya ek çalışan gerekiyor?",
+    "parts": [
+      "Saatlik iş hacmini işlem süresiyle çarparız. İzinleri, eğitim saatlerini ve görev için gereken becerileri hesaba katarız.",
+      "Haftalık çizelgede vardiya başına ihtiyaç duyulan çalışma saatini ve karşılanamayan görevleri gösteririz.",
+      "Toplam çalışan sayısı yeterli görünürken bir vardiyada yetkin operatör eksik kalabilir."
+    ],
+    "order": 72
+  },
+  {
+    "id": "uzmanliklar-ise-alim",
+    "category": "uzmanliklar",
+    "service": "insan-kaynaklari",
+    "slug": "ise-alim",
+    "title": "İşe alım süresinin kısaltılması",
+    "lead": "Adayların bekleme süresini azaltmak için hangi adımı değiştirmelisiniz?",
+    "parts": [
+      "Kimlik bilgisi içermeyen başvuru kayıtlarında aşamalar arası süreyi ölçeriz. Vazgeçmelerin yoğunlaştığı adımları görev türüne göre karşılaştırırız.",
+      "Süreç çizelgesinde her adım için yanıt süresini, sorumlu kişiyi ve gecikmede devreye girecek yöneticiyi belirtiriz.",
+      "Yalnız işe başlayanları incelemek süreçten erken ayrılan adayların beklediği süreyi gizler."
+    ],
+    "order": 73
+  },
+  {
+    "id": "uzmanliklar-ise-uyum",
+    "category": "uzmanliklar",
+    "service": "insan-kaynaklari",
+    "slug": "ise-uyum",
+    "title": "İşe uyum programı",
+    "lead": "Yeni çalışan hangi görevi ne zaman tek başına üstlenebilir?",
+    "parts": [
+      "İlk haftalardaki uygulama kayıtlarını ve tekrar gereken işleri inceleriz. Görevleri deneyimli çalışanların destek verdiği adımlara ayırırız.",
+      "Görev kartında gözlem, gözetimli deneme ve bağımsız çalışma için gereken becerileri tanımlarız.",
+      "Eğitime katılmak, çalışanın istisnai bir siparişi doğru işleyebildiğini göstermez."
+    ],
+    "order": 74
+  },
+  {
+    "id": "uzmanliklar-calisan-devri",
+    "category": "uzmanliklar",
+    "service": "insan-kaynaklari",
+    "slug": "calisan-devri",
+    "title": "Çalışan ayrılıklarının incelenmesi",
+    "lead": "Hangi ekipte çalışma düzenini önce gözden geçirmelisiniz?",
+    "parts": [
+      "Ayrılma oranlarını benzer kıdem gruplarında karşılaştırırız. Vardiya değişikliklerini ve toplu görüşme bulgularını birlikte inceleriz.",
+      "Ekip raporunda kişileri açığa çıkarabilecek küçük grupları birleştiririz. Araştırılacak nedenleri ve takip tarihini belirtiriz.",
+      "Ayrılıkların vardiya değişimiyle aynı döneme denk gelmesi tek başına nedeni açıklamaz."
+    ],
+    "order": 75
+  },
+  {
+    "id": "perspektifler-ikinci-siparis",
+    "category": "perspektifler",
+    "service": "buyume-stratejisi",
+    "slug": "ikinci-siparis",
+    "title": "Yeni bölgede ikinci sipariş ne anlatır?",
+    "lead": "Bir bayi açılış indirimiyle deposunu doldurabilir. Bölge müdürü kalıcı bir ekip kurmadan önce o malın kime gittiğini bilmeli.",
+    "parts": [
+      "Bir boya üreticisinin yeni bir şehirde dört bayiye mal verdiğini düşünün. İlk ay her bayi yüz kutu alsın. İkinci ay yalnız bir bayi yeniden sipariş versin. Bu tablo tek başına diğer üç bayinin başarısız olduğunu göstermez.",
+      "Bir bayi büyük bir şantiyeye teslimat için stok tutuyor olabilir. Diğeri yanlış renkleri seçmiş olabilir. Satış ekibi her bayiden haftalık satış adedini ve kalan renkleri istesin. Alıcıların hangi ürünü bulamadığını da sorsun. Renkleri bayiler arasında değiştirmek yeni bir reklam kampanyasından daha ucuz olabilir.",
+      "Kira kararı bekleyebiliyorsa ilk stokların olağan satış süresini tamamlamasını bekleyin. Ardından normal fiyattan gelen siparişleri inceleyin. Bu siparişlerin kazancı yerel ekibin düzenli giderini karşılıyorsa kalıcı ofis seçeneğini gündeme alın."
+    ],
+    "order": 76
+  },
+  {
+    "id": "perspektifler-yeni-urunun-eski-musterisi",
+    "category": "perspektifler",
+    "service": "buyume-stratejisi",
+    "slug": "yeni-urunun-eski-musterisi",
+    "title": "Yeni ürün hangi satışı devralıyor?",
+    "lead": "Yeni modelin ilk alıcıları eski müşterilerinizse satış raporu büyümeyi abartabilir. Ürün yöneticisi iki modelin şirkete birlikte ne kazandırdığını hesaplamalı.",
+    "parts": [
+      "Örneğin bir mobilya şirketi dar odalar için katlanır masa çıkarsın. İlk ay yüz masa satsın. Aynı mağazalarda küçük sabit masanın satışı geçen aya göre yetmiş adet düşsün. Yeni modelin otuz ek müşteri kazandırdığı sonucuna varmak için erkendir.",
+      "Okulların açılması veya rakibin indirimi eski modelin satışını etkilemiş olabilir. Yeni masayı henüz satmayan benzer mağazalarda aynı dönemi inceleyin. Ardından alıcılara katlanır masa olmasaydı hangi ürünü seçeceklerini sorun. Yanıtları mağaza kayıtlarıyla birlikte değerlendirin.",
+      "Eski modelden geçiş bazen istenen sonuçtur. Katlanır masa daha çok kazandırıyor ve daha az yer kaplıyorsa geçişi destekleyin. Yaygınlaştırma kararında iki ürünün toplam kazancından yeni teşhir ve montaj giderlerini düşmeyi unutmayın."
+    ],
+    "order": 77
+  },
+  {
+    "id": "perspektifler-ortak-musterinin-iki-tedarikcisi",
+    "category": "perspektifler",
+    "service": "birlesme-ve-satin-alma",
+    "slug": "ortak-musterinin-iki-tedarikcisi",
+    "title": "Ortak müşteri neden iki tedarikçi seçti?",
+    "lead": "İki şirketin de en büyük müşterisi aynı fabrikaysa birleşme sonrasında sipariş kaybı yaşanabilir. Fabrikanın alımı neden böldüğü satın alma kararını etkiler.",
+    "parts": [
+      "Bir ambalaj fabrikasının karton ihtiyacını iki üreticiden eşit miktarda aldığını varsayın. Bir üretici diğerini satın almak istiyor. Fabrika siparişlerini iki ayrı tesise dağıtarak üretim kesintisine karşı önlem alıyor olabilir. Bu durumda tesislerin ayrı kalması müşteriye yetebilir.",
+      "Fabrika iki bağımsız şirketten alım yapmayı da şart koşabilir. O zaman iki tesisin çalışmaya devam etmesi siparişleri korumaya yetmez. İnceleme ekibi izin verilen belgelerde tedarikçi seçim koşullarını arasın. Müşteriyle görüşme yetkisi varsa satın alma sorumlusundan kuralın hangi durumlarda geçerli olduğunu öğrensin.",
+      "Yönetim, siparişlerin yarısının başka bir üreticiye kaydığı durumda kapasite kullanımını yeniden hesaplasın. Boşalan hattı doldurmak uzun sürecekse bu süreyi satın alma teklifini değerlendirirken hesaba katsın."
+    ],
+    "order": 78
+  },
+  {
+    "id": "perspektifler-birlesme-sonrasi-acik-siparisler",
+    "category": "perspektifler",
+    "service": "birlesme-ve-satin-alma",
+    "slug": "birlesme-sonrasi-acik-siparisler",
+    "title": "Birleşmenin ilk sabahı telefonu kim açacak?",
+    "lead": "Müşteri, iki şirket birleşmeden önce verdiği siparişin tarihini öğrenmek ister. Yanıt almak için kaç kişiyi arayacağına geçiş ekibi bugünden karar verebilir.",
+    "parts": [
+      "Bir makine üreticisinin yerel servis şirketini satın aldığını düşünün. Servis pazartesi günü kuruluma gidecek. Parçayı cuma günü eski şirketin deposu göndermiş. Müşteri adres değişikliğini cumartesi sabahı yeni merkeze bildiriyor. Merkezdeki görevli hangi kaydı açacak?",
+      "Bütün kayıtları hemen tek sisteme taşımak çift girişi azaltır. Ancak eski iş numarası taşınmazsa saha ekibi doğru siparişi bulamayabilir. Geçiş sorumlusu önce açık işlerden birkaçını seçsin. Bir adres değişikliğini ve bir iptali her iki ekiple birlikte denesin.",
+      "Her açık iş için müşteriyi arayacak kişiyi belirleyin. Eski numarayla arama yapıldığında bu kişiye ulaşılabildiğini doğrulayın. Son açık iş kapanana kadar eski kayıtların kimin sorumluluğunda kalacağını da duyurun."
+    ],
+    "order": 79
+  },
+  {
+    "id": "perspektifler-ilk-yuz-gunun-takvimi",
+    "category": "perspektifler",
+    "service": "ozel-sermaye",
+    "slug": "ilk-yuz-gunun-takvimi",
+    "title": "İlk yüz günün planı kimin takvimine sığıyor?",
+    "lead": "Yeni ortaklar satışları artırmak ve depoyu yenilemek isteyebilir. İki iş de aynı üç uzmana bağlıysa yönetim kurulu önce hangisinin başlayacağını seçmeli.",
+    "parts": [
+      "Bir dağıtım şirketinde ürün kodlarını yalnız üç kişinin bildiğini düşünün. Yeni satış kanalı her ürün için doğru fotoğraf ve ölçü istiyor. Depo projesi aynı ürünlerin raf adreslerini değiştirecek. Uzmanların günlük sevkiyata da zaman ayırması gerekiyor.",
+      "Her iki projeye ayrı bütçe vermek işi hızlandırabilir. Ancak dışarıdan gelen ekibin de ilk ürün listesini bu uzmanlara doğrulatması gerekecek. Genel müdür ilk iki haftanın işlerini takvime yerleştirsin. Aynı kişinin iki yerde görünmesi hangi kararın gecikeceğini gösterir.",
+      "Satış sezonu yaklaşıyorsa en çok satılan ürünleri önce yeni kanala açın. Depo ekibi bu sırada boş raflarla çalışabilir. Ortaklar ilk toplantıda ertelenen işlerin yeni başlangıç tarihlerini de görsün."
+    ],
+    "order": 80
+  },
+  {
+    "id": "perspektifler-portfoyde-ortak-alim",
+    "category": "perspektifler",
+    "service": "ozel-sermaye",
+    "slug": "portfoyde-ortak-alim",
+    "title": "Portföy şirketleri hangi alımları birleştirmeli?",
+    "lead": "Bir yatırım fonunun ortak olduğu üç şirket aynı kutuyu kullanıyor olabilir. Kutunun her tesise hangi sıklıkta gittiği ortak alımın sonucunu değiştirir.",
+    "parts": [
+      "Bir tedarikçi toplu sipariş karşılığında kutu başına iki lira indirim sunsun. En küçük tesis ayda bin kutu kullanıyor. Yeni teklif üç aylık teslimat şartı getiriyor. Tesisin aylık kazancı iki bin lira olacak. Fazladan kutular için tuttuğu deponun aylık kirası üç bin liraysa bu tesis zarar eder.",
+      "Büyük tesislerde boş alan bulunabilir. Küçük tesise oradan kutu göndermek ilk bakışta uygun görünür. Satın alma ekibi mevcut araçların güzergâhını ve yükleme sürelerini kontrol etsin. Ek sefer gerekirse taşıma maliyeti indirimi tüketebilir.",
+      "Ortak pazarlıkta her tesis için ayrı teslimat seçeneği isteyin. Fon yönetimi toplam indirimi açıklarken her şirketin üstleneceği ek gideri de göstersin. Küçük tesisin mevcut anlaşmasını korumak mümkün olabilir."
+    ],
+    "order": 81
+  },
+  {
+    "id": "perspektifler-indirim-ve-teslimat",
+    "category": "perspektifler",
+    "service": "fiyat-ve-satis",
+    "slug": "indirim-ve-teslimat",
+    "title": "İndirimin karşılığında hangi teslimat değişiyor?",
+    "lead": "Satış temsilcisi indirim isteyen bir müşteriye önce teslimat günlerini sorabilir. Müşteri siparişlerini birleştirebiliyorsa iki tarafın da kabul edeceği bir fiyat ortaya çıkabilir.",
+    "parts": [
+      "Bir ofis malzemeleri satıcısı aynı binaya haftada dört kez uğruyor olsun. Her durak için araç ve çalışan gideri toplam üç yüz lira olsun. Teslimatı haftada bire indirmek kâğıt üzerinde dokuz yüz lira kazandırır.",
+      "Araç yan binaya zaten gidiyorsa yol gideri aynı kalabilir. Bu durumda satıcı yalnızca boşaltma ve bekleme süresinden kazanır. Dağıtım sorumlusu rota üzerinde gerçekten hangi giderlerin ortadan kalkacağını hesaplasın. Müşterinin acil ihtiyaçları için ayda kaç ek sefer gerekeceğini de sorsun.",
+      "Teklifte indirimli fiyatın hangi teslimat günleri için geçerli olduğunu yazın. Bir ay sonra gerçekleşen seferleri birlikte inceleyin. Acil talepler sıklaştıysa müşteriye iki sabit teslimat günü için yeni bir seçenek sunun."
+    ],
+    "order": 82
+  },
+  {
+    "id": "perspektifler-kayip-teklifin-nedeni",
+    "category": "perspektifler",
+    "service": "fiyat-ve-satis",
+    "slug": "kayip-teklifin-nedeni",
+    "title": "Kaybedilen teklifte fiyat ne zaman belirleyici oldu?",
+    "lead": "Müşteri son görüşmede fiyatı yüksek bulduğunu söyleyebilir. Satış müdürü indirim yetkisini artırmadan önce alıcının hangi aşamada başka bir satıcıya yöneldiğini araştırmalı.",
+    "parts": [
+      "Bir ekip otel mutfağı için ekipman teklifi hazırlıyor olsun. Alıcı ilk görüşmede kurulum tarihini soruyor. Satıcı kesin tarihi iki hafta sonra bildiriyor. O sırada otel yönetimi açılışa yetişmek için başka bir firmaya ön ödeme yapmış olabilir.",
+      "Görüşme kaydına yalnızca fiyat itirazı girilirse ekip sonraki ihalede gereksiz bir indirim yapabilir. Satış müdürü kaybedilen son tekliflerde ilk tarih talebini ve verilen yanıtı yan yana koysun. Uygunsa alıcıya kısa listesini ne zaman kesinleştirdiğini sorsun.",
+      "Rakipler aynı kurulum tarihini güvence altına aldıysa fiyat gerçekten belirleyici olabilir. Bu teklifleri ayrı inceleyin. Gecikme yüzünden elenen teklifler için kurulum takvimini satış ekibinin erişimine açmayı deneyin."
+    ],
+    "order": 83
+  },
+  {
+    "id": "perspektifler-ikinci-tedarikcinin-kaynagi",
+    "category": "perspektifler",
+    "service": "operasyon-ve-tedarik",
+    "slug": "ikinci-tedarikcinin-kaynagi",
+    "title": "İki tedarikçi aynı fabrikayı bekliyorsa",
+    "lead": "Satın alma listesinde iki ayrı firma görmek üretim müdürünü rahatlatabilir. Her iki firma da parçayı aynı tesiste işliyorsa tek arıza iki siparişi de durdurabilir.",
+    "parts": [
+      "Bir pompa üreticisi metal gövdeleri iki dökümhaneden alıyor olsun. Dökümhaneler yüzey kaplama işini aynı atölyeye gönderiyor. Atölye bakım için kapandığında iki firma da dökümü bitirebilir. Üretici ise kaplaması tamamlanmamış gövdeyi montaja alamaz.",
+      "Yeni bir dökümhane bulmak pahalı ve uzun bir iş olabilir. Önce kaplama için ikinci bir atölye deneyin. Kalite ekibi örnek parçayı olağan kabul ölçülerine göre incelesin. Planlama ekibi de taşıma dahil toplam bekleme süresini kaydetsin.",
+      "Bakım tarihleri önceden belliyse fazladan hazır gövde tutmak daha ekonomik olabilir. İki seçeneği aynı kesinti süresi üzerinden karşılaştırın. Beklenmedik duruşlar için ikinci atölyenin en erken hangi gün işe başlayabileceğini ayrıca öğrenin."
+    ],
+    "order": 84
+  },
+  {
+    "id": "perspektifler-paketleme-kuyrugu",
+    "category": "perspektifler",
+    "service": "operasyon-ve-tedarik",
+    "slug": "paketleme-kuyrugu",
+    "title": "Paketleme kuyruğu için yeni makine gerekir mi?",
+    "lead": "Her akşam paketleme önünde ürün birikmesi ek makine ihtiyacına işaret edebilir. Yatırımı onaylamadan önce sabah saatlerinde aynı hattın nasıl çalıştığına bakın.",
+    "parts": [
+      "Bir gıda işletmesinde üretim sabah yedide başlasın. Kalite ekibi gün boyunca aldığı örneklerin sonuçlarını öğleden sonra topluca sisteme girsin. Paketleme çalışanları ilk saatlerde onay beklerken akşam vardiyası bir anda bütün partileri önünde bulur.",
+      "Sonuçları topluca girmek uzmanın işini kolaylaştırabilir. Bazı incelemeler zaten uzun sürer. Kalite müdürü her partinin incelemesinin bittiği saati ve onayın kayda geçtiği saati ayırsın. Aradaki süre uzunsa tamamlanan sonuçları daha sık paylaşmayı denesin. Tüm kabul koşulları aynen geçerli kalsın.",
+      "Deneme haftasında benzer miktarda üretim yapılan günleri karşılaştırın. Akşam bekleyen koli sayısı ve fazla mesai birlikte azalıyorsa yatırım ertelenebilir. Hat sabah da tam kapasite çalışıyorsa ek makine hesabına dönün."
+    ],
+    "order": 85
+  },
+  {
+    "id": "perspektifler-yapay-zeka-duzeltme-suresi",
+    "category": "perspektifler",
+    "service": "teknoloji-veri-ve-yapay-zeka",
+    "slug": "yapay-zeka-duzeltme-suresi",
+    "title": "Yapay zekânın taslağını düzeltmek kaç dakika sürüyor?",
+    "lead": "Müşteri temsilcisi birkaç saniyede yanıt taslağı alabilir. Yanlış bir teslimat sözünü bulmak için üç ayrı ekran açıyorsa müşterinin bekleme süresi yine uzar.",
+    "parts": [
+      "Bir servis merkezinde yapay zekânın geçmiş görüşmelerden yanıt hazırladığını varsayın. Müşteri geçen hafta cuma gününü tercih etmiş. Sistem bu tercihi kesin randevu gibi yazmış. Temsilci hatayı ancak güncel servis takvimine baktığında fark ediyor.",
+      "Taslaklar sık sorulan bakım sorularında yine de zaman kazandırabilir. Ekip lideri kişisel bilgilerden arındırılmış örnekleri konuya göre ayırsın. Temsilciler benzer zorluktaki soruları sırayla taslakla ve taslaksız yanıtlasın. Ölçüm, temsilci yanıtı kontrol edip gönderime hazır bulduğunda bitsin.",
+      "Yanlış vaatleri ayrıca sayın. Sık düzeltme gereken konularda otomatik taslağı kapatın. Diğer konularda kullanımı genişletirken son kararı temsilcide bırakın. Müşterinin aynı sorun için tekrar başvurup başvurmadığını da izleyin."
+    ],
+    "order": 86
+  },
+  {
+    "id": "perspektifler-aktif-musteri-tanimi",
+    "category": "perspektifler",
+    "service": "teknoloji-veri-ve-yapay-zeka",
+    "slug": "aktif-musteri-tanimi",
+    "title": "İki raporda aktif müşteri sayısı neden farklı?",
+    "lead": "Satış müdürü son bir yılda sipariş verenleri sayıyor. Servis müdürü bakım anlaşması devam edenleri sayıyor. Yönetim toplantısında iki doğru sayı birbirini tutmayabilir.",
+    "parts": [
+      "Bir asansör şirketi geçen yıl bir siteye sekiz asansör kurmuş olsun. Site yönetimi bu yıl yeni sipariş vermemiş. Sekiz asansörün de bakım anlaşması sürüyor. Satış raporunda bu site görünmezken servis raporunda bir müşteri veya sekiz cihaz görünebilir.",
+      "Bütün ekiplere tek tanım vermek rapor hazırlamayı kolaylaştırır. Ancak servis kadrosunu planlayan kişi kaç cihazın bakım beklediğini bilmek zorunda. Yeni teklif hazırlayan kişi içinse kaç ayrı yönetimle görüşüleceği daha yararlı. Ortak bir kayıt numarası bu iki hesabı ilişkilendirmeye yeter.",
+      "Rapor başlığında neyi hangi dönem için saydığınızı belirtin. Yönetim bir sayıyı hedef olarak seçtiğinde örnek bir müşteri kaydını açın. Hangi olayın bu müşteriyi listeye ekleyeceğini ve çıkaracağını birlikte doğrulayın."
+    ],
+    "order": 87
+  },
+  {
+    "id": "perspektifler-sube-kapaninca-kalan-gider",
+    "category": "perspektifler",
+    "service": "yeniden-yapilandirma",
+    "slug": "sube-kapaninca-kalan-gider",
+    "title": "Şube kapandığında hangi gider merkezde kalır?",
+    "lead": "Aylık raporda zarar yazan bir şubeyi kapatmak şirketin toplam giderini beklenenden az düşürebilir. Karardan önce her masrafın kapanıştan sonraki adresini belirleyin.",
+    "parts": [
+      "Bir servis şubesinin aylık gelirinin altı yüz bin lira olduğunu varsayın. Merkez bu şubeye kendi giderlerinden iki yüz bin lira pay ayırıyor. Şubenin doğrudan gideri beş yüz bin lira. Raporda yüz bin lira zarar görünüyor.",
+      "Şube kapanınca merkez giderleri aynı kalır ve bütün müşteriler ayrılırsa şirket ayda yüz bin lira kaybeder. Buna karşılık komşu şube müşterilerin çoğuna ek personel almadan ulaşabiliyorsa sonuç değişir. Yol süresi ve randevu kapasitesi burada belirleyicidir.",
+      "Bölge müdürü son ayın servis adreslerini komşu şubenin takvimine yerleştirsin. Verilen süreye sığmayan işleri işaretlesin. Yönetim, korunabilecek geliri bu denemeye göre hesaplasın. Taşınma gibi tek seferlik giderleri ayrı bir satırda göstersin."
+    ],
+    "order": 88
+  },
+  {
+    "id": "perspektifler-stok-azaltma-sirasi",
+    "category": "perspektifler",
+    "service": "yeniden-yapilandirma",
+    "slug": "stok-azaltma-sirasi",
+    "title": "Stok azaltmaya hangi raftan başlamalı?",
+    "lead": "Depodaki her ürünü aynı oranda azaltmak kolay bir hedeftir. Eksikliği bütün sevkiyatı durduran ucuz bir parça bu hedefi pahalıya çevirebilir.",
+    "parts": [
+      "Bir aydınlatma üreticisinin deposunda geçen sezondan kalan dekoratif camlar ve standart bağlantı parçaları bulunsun. Camlar yalnız tek seriye uyuyor. Bağlantı parçaları ise on farklı modelde kullanılıyor. İki ürün de son ayda az hareket görmüş olsun.",
+      "Depo sorumlusu önce gelecek ayın kesin siparişlerine baksın. Her parça için eldeki miktarın kaç siparişi tamamladığını çıkarsın. Bekleyen alımları ve yeni siparişin geliş süresini de eklesin. Tedarikçi her gün teslimat yapabiliyorsa ortak parçanın stokunu azaltmak da mümkün olabilir.",
+      "Camların yeni siparişini durdurmak depodaki camları kendiliğinden paraya çevirmez. Satış ekibi mevcut seriyi almak isteyen bayileri arasın. Yönetim, iptal edilen alımlarla eldeki malın satışından gelen parayı ayrı ayrı izlesin."
+    ],
+    "order": 89
+  },
+  {
+    "id": "perspektifler-enerji-ve-urun-dagilimi",
+    "category": "perspektifler",
+    "service": "surdurulebilirlik",
+    "slug": "enerji-ve-urun-dagilimi",
+    "title": "Enerji tüketimi düştü, fırın daha verimli mi?",
+    "lead": "Bir fabrikanın geçen aya göre daha az enerji kullanması ürünlerin değişmesinden kaynaklanabilir. Fabrika müdürü yeni ayarın etkisini görmek için benzer üretim günlerini seçmeli.",
+    "parts": [
+      "Bir seramik fabrikası aynı fırında ince duvar karosu ve kalın yer karosu üretiyor olsun. Yeni ayarın denendiği ay ince karo siparişleri artsın. İki ürünün pişirme süresi farklıysa metrekare başına ortalama tüketim ürün dağılımıyla birlikte değişebilir.",
+      "İşletme toplam tüketimi takip etmeyi sürdürmeli. Faturayı açıklamak için bu sayı gerekli. Ayarı değerlendirmek içinse üretim ekibi aynı kalınlıkta ve benzer dolulukta partileri eşleştirsin. Her parti için sayaç farkını kalite kontrolünden geçen metrekareye bölsün.",
+      "İkinci kez fırına giren ürünlerin tüketimini ilk hesaba ekleyin. Yeni ayar yalnız ince karoda tasarruf sağlıyorsa uygulamayı o ürünle sınırlayın. Sonraki ayın üretim planına göre beklenen toplam tüketimi yeniden hesaplayın."
+    ],
+    "order": 90
+  },
+  {
+    "id": "perspektifler-kasalarin-donus-yolu",
+    "category": "perspektifler",
+    "service": "surdurulebilirlik",
+    "slug": "kasalarin-donus-yolu",
+    "title": "Boş kasalar üreticiye nasıl dönecek?",
+    "lead": "Tek yönlü ambalajı dayanıklı kasayla değiştirmek atığı azaltabilir. Kararın sonucu kasaların müşteriden kaç kez sağlam döndüğüne ve dönüşte ne kadar yol aldığına bağlıdır.",
+    "parts": [
+      "Bir parça üreticisi yakınındaki fabrikaya her sabah teslimat yapıyor olsun. Araç dönüşte boş kasaları alabilir. Uzak şehirdeki ikinci müşteri ise ayda bir teslimat alıyor. Aynı kasayı orada kullanmak için üretici daha çok kasa satın almak zorunda kalabilir.",
+      "Uzak müşterinin başka bir tedarikçisi dönüş yolunda boş araç çalıştırıyor olabilir. Bu seçeneği araştırmadan uzak hattı elemek erken olur. Dağıtım ekibi deneme kasalarını numaralandırsın. Her dönüşte geçen günleri, hasarı ve temizlik ihtiyacını kaydetsin.",
+      "İki hat için yüz sağlam teslimat başına atılan ambalaj miktarını karşılaştırın. Ek taşıma mesafesini ve yıkamada kullanılan suyu ayrıca gösterin. Atık azalırken araç kullanımı artıyorsa tüm çevresel etkilerin azaldığını söylemekten kaçının."
+    ],
+    "order": 91
+  },
+  {
+    "id": "perspektifler-yetki-devrinde-ikinci-imza",
+    "category": "perspektifler",
+    "service": "organizasyon-ve-liderlik",
+    "slug": "yetki-devrinde-ikinci-imza",
+    "title": "Yetki devrinden sonra ikinci imza neden bekleniyor?",
+    "lead": "Bölge müdürü müşteri iadesini onaylayabiliyor ama her seferinde genel müdürü arıyorsa yazılı yetki günlük işe henüz yansımamış demektir. İlk görüşmeyi bekleyen dosya üzerinden yapın.",
+    "parts": [
+      "Bir mağaza zincirinde müdürlerin belirli tutara kadar iadeleri sonuçlandırabildiğini düşünün. Müşteri aynı üründen on adet getirmiş. Her ürün tek başına sınırın altında kalıyor. Toplam tutar ise sınırı aşıyor. Müdürün duraksaması bu durumda yerinde olabilir.",
+      "Genel müdür her dosyada son sözü söyleyerek kısa vadede tutarlılık sağlayabilir. Fakat bölge müdürleri bir sonraki benzer durumda yine bekler. Önce tutar sınırının hangi işlem için geçerli olduğunu açıklayın. Ardından birkaç eski dosyayı farklı müdürlere ayrı ayrı verin.",
+      "Müdürler aynı gerekçeyle farklı kararlar alıyorsa kuralı örneklerle tamamlayın. Kararlar örtüşüyorsa gereksiz ikinci onayı kaldırın. İlk ay sonunda yeniden açılan iadeleri inceleyerek hangi durumların hâlâ destek gerektirdiğini belirleyin."
+    ],
+    "order": 92
+  },
+  {
+    "id": "perspektifler-toplantida-karar-sahibi",
+    "category": "perspektifler",
+    "service": "organizasyon-ve-liderlik",
+    "slug": "toplantida-karar-sahibi",
+    "title": "Toplantı bittiğinde üretim sırasını kim değiştirebilir?",
+    "lead": "Satış ve üretim ekipleri pazartesi günü ortak bir plan yapabilir. Salı sabahı acil sipariş geldiğinde hangi müşterinin bekleyeceğine kimin karar vereceği de belli olmalı.",
+    "parts": [
+      "Bir tekstil fabrikasında büyük bir müşteri teslimatını üç gün öne çekmek istesin. Planlama müdürü siparişi sıraya alabiliyor. Ancak iki küçük müşteriye verilen tarih artık tutmuyor. Satış temsilcilerinin her biri kendi müşterisine öncelik verilmesini istiyor.",
+      "Bütün ekibi yeniden toplamak önemli bir müşteri kaybını önleyebilir. Her küçük değişiklikte aynı yolu izlemek ise üretim hazırlığını geciktirir. Haftalık toplantıda hangi değişiklikleri planlama müdürünün tek başına yapabileceğini belirleyin. Verilmiş bir tarih değişecekse kararı üstlenecek yöneticiyi de seçin.",
+      "Acil sipariş kaydında sırası değişen diğer işleri gösterin. Etkilenen müşterilere kimin haber vereceğini yazın. Bir sonraki toplantıda sürekli aynı müşteriler bekliyorsa öncelik kuralını yeniden ele alın."
+    ],
+    "order": 93
+  },
+  {
+    "id": "perspektifler-adaylara-ortak-is-ornegi",
+    "category": "perspektifler",
+    "service": "insan-kaynaklari",
+    "slug": "adaylara-ortak-is-ornegi",
+    "title": "İşe alımda aynı işi nasıl karşılaştırırsınız?",
+    "lead": "İki yönetici aynı adayla görüşüp farklı sonuçlara varabilir. Adaydan kısa bir iş örneği istemek yöneticilerin hangi davranışa değer verdiğini görünür kılar.",
+    "parts": [
+      "Bir dağıtım şirketinin sevkiyat sorumlusu aradığını düşünün. Adaylara altı teslimat adresi, iki araç ve geciken bir yük içeren kurgusal bir plan verin. Gecikmeyi öğrendiklerinde önce kimi arayacaklarını ve hangi teslimatı değiştireceklerini sorun.",
+      "Tek bir doğru rota belirlemek puanlamayı kolaylaştırır. Ancak bir aday araç kapasitesini gözeterek farklı ve geçerli bir yol bulabilir. Görüşmeden önce yöneticiler hangi davranışları aradıklarını yazsın. Kapasiteyi kontrol etmek ve gecikecek müşteriyi belirlemek ayrı ayrı değerlendirilebilir.",
+      "Tüm adaylara eşdeğer koşullar ve gerekli erişim desteğini sağlayın. Yöneticiler önce kendi gözlemlerini kaydetsin. Görüş ayrılığı varsa adayın hangi adımının farklı yorumlandığını tartışın. Eksik kalan noktayı aynı takip sorusuyla açın."
+    ],
+    "order": 94
+  },
+  {
+    "id": "perspektifler-egitim-sonrasi-ilk-vardiya",
+    "category": "perspektifler",
+    "service": "insan-kaynaklari",
+    "slug": "egitim-sonrasi-ilk-vardiya",
+    "title": "Eğitimden sonraki ilk vardiyada ne değişti?",
+    "lead": "Yeni çalışan eğitimde bir iade kaydını doğru açabilir. İlk vardiyada aynı işi yapabilmesi için gerekli ekranlara erişmesi ve yardım isteyeceği kişiyi tanıması gerekir.",
+    "parts": [
+      "Bir mağazada kasiyerlerin eğitim sırasında örnek fişle iade yaptığını varsayın. Mağazaya döndüklerinde yalnız vardiya sorumlusunun hesabında iade seçeneği görünüyor. Kasiyer her işlemde sorumluyu çağırıyor. Kuyruk uzayınca mağaza müdürü eğitimin tekrarlanmasını istiyor.",
+      "Tekrar eğitimi işlem sırasını karıştıran çalışanlara yardımcı olabilir. Önce deneyimli bir çalışan yeni kasiyerle bir işlemi baştan sona izlesin. Beklemenin hangi adımda başladığını kaydetsin. Yetki kısıtı bilinçli bir kararsa vardiya planında onay verecek kişinin ulaşılabilir olmasını sağlayın.",
+      "İnsan kaynakları ekibi sonraki hafta aynı işi yeniden gözlemlesin. Çalışanın kendi başına tamamlaması beklenen adımları ayrıca saysın. Gecikme yalnız onay aşamasında sürüyorsa çözümü mağaza müdürüyle birlikte planlasın."
+    ],
+    "order": 95
+  },
+  {
+    "id": "sektorler-finans",
+    "category": "sektorler",
+    "service": "buyume-stratejisi",
+    "slug": "finans",
+    "title": "Finans",
+    "lead": "Dijital başvuruların hangi adımında müşteriye bir temsilci eşlik etmeli?",
+    "parts": [
+      "Başvurunun başladığı kanalı, eksik belge taleplerini ve ilk işlemi aynı kayıt üzerinden izleriz. Benzer başvurularda temsilci desteğinin süreyi ve tekrar arama sayısını nasıl değiştirdiğine bakarız. Şubede tamamlanan işlemleri de hesaba katarız.",
+      "Kanal haritasında müşterinin nerede beklediğini ve hangi ekibin devreye gireceğini görürsünüz. Deneme planı, destek verilen grupla karşılaştırma grubunu ve işlem başına maliyeti tanımlar.",
+      "Şubeye geçen herkesi kayıp saymak, dijital kanaldan başlayan müşteri ilişkilerini görünmez kılar."
+    ],
+    "order": 96
+  },
+  {
+    "id": "sektorler-enerji-ve-altyapi",
+    "category": "sektorler",
+    "service": "operasyon-ve-tedarik",
+    "slug": "enerji-ve-altyapi",
+    "title": "Enerji ve altyapı",
+    "lead": "Sınırlı bakım bütçesiyle hangi ekipmanları önce yenilemelisiniz?",
+    "parts": [
+      "Teknik ekibinizin zorunlu gördüğü işleri önce takvime alırız. Kalan ekipmanlar için arıza sıklığını, kesinti süresini ve yedek parça bekleme süresini inceleriz. Aynı arızanın yedek hat bulunan ve bulunmayan bölgelerde kaç aboneyi etkilediğini karşılaştırırız.",
+      "Yenileme takvimi her iş için tahmini maliyeti, ekip ihtiyacını ve planlı kesinti süresini gösterir. Bir işi ertelerseniz hangi bölgelerin daha uzun süre kesinti riski taşıyacağını görebilirsiniz.",
+      "Arızaları yalnızca saymak, seyrek arızalanan ama onarımı haftalar süren bir hattı listenin sonuna itebilir."
+    ],
+    "order": 97
+  },
+  {
+    "id": "sektorler-sanayi-ve-otomotiv",
+    "category": "sektorler",
+    "service": "operasyon-ve-tedarik",
+    "slug": "sanayi-ve-otomotiv",
+    "title": "Sanayi ve otomotiv",
+    "lead": "Yeni bir siparişi karşılamak için ek vardiya yeterli mi, yeni makine gerekiyor mu?",
+    "parts": [
+      "Siparişleri parça ailesine göre ayırırız. Her parçanın tezgâhta geçirdiği süreye kalıp değişimini ve hatalı parçaların tekrar işlenmesini ekleriz. Ek vardiyanın montaj ve kalite kontrol önünde nasıl bir sıra oluşturacağını hesaplarız.",
+      "Haftalık üretim çizelgesi her seçenekte kaç sağlam parçanın zamanında sevk edilebileceğini gösterir. Sipariş hacmi düşerse boş kalacak makine saatlerini de görürsünüz.",
+      "Presin daha çok parça üretmesi, montaj hattı doluysa sevkiyatı hızlandırmaz."
+    ],
+    "order": 98
+  },
+  {
+    "id": "sektorler-tuketici-ve-perakende",
+    "category": "sektorler",
+    "service": "fiyat-ve-satis",
+    "slug": "tuketici-ve-perakende",
+    "title": "Tüketici ürünleri ve perakende",
+    "lead": "Gelecek sezon hangi indirimleri tekrarlamalısınız?",
+    "parts": [
+      "Kampanyalı mağazaları benzer satış geçmişine sahip mağazalarla karşılaştırırız. İndirimden önceki ve sonraki haftalarda aynı ürün grubunun satışlarını izleriz. Tedarikçi desteğini, iadeleri ve raf maliyetini hesaba katarız.",
+      "Kampanya tablosunda her ürünün ek satışını ve giderlerden sonra kalan tutarı görürsünüz. Satın alma ekibi, indirimin hangi tedarikçi katkısıyla maliyetini karşılayacağını hesaplayabilir.",
+      "Müşteri gelecek ayın alışverişini erkene çekmiş olabilir. Yalnızca kampanya haftasına bakmak ek talebi olduğundan büyük gösterir."
+    ],
+    "order": 99
+  },
+  {
+    "id": "sektorler-teknoloji-medya-ve-telekomunikasyon",
+    "category": "sektorler",
+    "service": "fiyat-ve-satis",
+    "slug": "teknoloji-medya-ve-telekomunikasyon",
+    "title": "Teknoloji, medya ve telekomünikasyon",
+    "lead": "Abonelikte ilk ay indirimi mi, ek kullanım hakkı mı daha kalıcı müşteri kazandırıyor?",
+    "parts": [
+      "Aynı dönemde aynı kanaldan gelen aboneleri aldıkları teklife göre gruplarız. İlk tam ücretli faturayı ödeyenleri, daha ucuz pakete geçenleri ve ayrılanları izleriz. Her grubun kullanım ve destek maliyetini gelirinden düşeriz.",
+      "Teklif karşılaştırmasında her ay kaç abonenin kaldığını görürsünüz. Gelirin müşteri kazanma maliyetini hangi ayda karşıladığını her paket için ayrı gösteririz.",
+      "Yıllık taahhüdü süren müşterilerle her ay ayrılabilen müşterileri birlikte değerlendirmek paketler arasındaki farkı gizler."
+    ],
+    "order": 100
+  },
+  {
+    "id": "sektorler-saglik",
+    "category": "sektorler",
+    "service": "operasyon-ve-tedarik",
+    "slug": "saglik",
+    "title": "Sağlık",
+    "lead": "Randevu bekleme süresini kısaltmak için hangi birimde ek mesai açmalısınız?",
+    "parts": [
+      "Kimlik bilgisi içermeyen randevu kayıtlarından talep, iptal ve gerçekleşen ziyaret saatlerini çıkarırız. Klinik ekibinizin belirlediği süreleri ve öncelikleri koruruz. Ek mesainin kayıt masası, oda ve cihaz ihtiyacını birlikte hesaplarız.",
+      "Birimlere ve saatlere göre bir kapasite planı hazırlarız. Planda ek personel gerektiren saatleri ve iptal edilen randevuların yeniden sunulabileceği zamanları görürsünüz.",
+      "Yalnızca gerçekleşen ziyaretleri sayarsanız uygun saat bulamayan kişilerin talebi plana girmez."
+    ],
+    "order": 101
+  },
+  {
+    "id": "sektorler-lojistik-ve-turizm",
+    "category": "sektorler",
+    "service": "buyume-stratejisi",
+    "slug": "lojistik-ve-turizm",
+    "title": "Lojistik ve turizm",
+    "lead": "Yoğun sezonda hangi güzergâhta ek araç kiralamak mantıklı?",
+    "parts": [
+      "Taşıma taleplerini ve tur rezervasyonlarını gün, saat ve yön bazında inceleriz. İptalleri, boş dönüşleri ve bekleme sürelerini sefer maliyetine ekleriz. Aynı talebi ek seferle veya dışarıdan taşıma hizmetiyle karşılamanın maliyetini karşılaştırırız.",
+      "Güzergâh çizelgesi, ek aracın giderini karşılayacak asgari yük veya yolcu sayısını gösterir. Rezervasyonlar azalırsa hangi tarihe kadar kiralamadan vazgeçebileceğinizi sözleşme ekibinizle netleştiririz.",
+      "Gidiş seferindeki doluluğu dönüş için de varsaymak, aracın günlük kazancını olduğundan yüksek gösterir."
+    ],
+    "order": 102
+  },
+  {
+    "id": "sektorler-tarim-ve-gida",
+    "category": "sektorler",
+    "service": "surdurulebilirlik",
+    "slug": "tarim-ve-gida",
+    "title": "Tarım ve gıda",
+    "lead": "Ürün kaybını azaltmak için önce hasat saatini mi, soğuk depo kapasitesini mi değiştirmelisiniz?",
+    "parts": [
+      "Aynı hasattan çıkan ürünleri tarladan sevkiyata kadar izleriz. Kasaların depoya giriş saatlerini, sıcaklık kayıtlarını ve alıcıların ret nedenlerini eşleştiririz. Benzer hava koşullarında bekleme süresiyle satılabilir ürün miktarının nasıl değiştiğine bakarız.",
+      "Kayıp haritası her aşamada kaç kilogram ürünün elendiğini gösterir. Seçenekleri kurtarılabilecek ürün miktarı, ek işçilik ve elektrik tüketimi üzerinden karşılaştırabilirsiniz.",
+      "Tartımdaki her farkı bozulma saymak, doğal nem kaybını da önlenebilir kayıplara ekler."
+    ],
+    "order": 103
+  },
+  {
+    "id": "sektorler-egitim-ve-sehir-planlama",
+    "category": "sektorler",
+    "service": "buyume-stratejisi",
+    "slug": "egitim-ve-sehir-planlama",
+    "title": "Eğitim ve şehir planlama",
+    "lead": "Yeni bir eğitim merkezi hangi mahallede daha fazla öğrencinin yolunu kısaltır?",
+    "parts": [
+      "Mahalle düzeyinde öğrenci sayılarını, mevcut kontenjanları ve toplu taşıma saatlerini inceleriz. Aday binalara ders başlangıcında ulaşmak için gereken yürüyüş, aktarma ve bekleme sürelerini hesaplarız. Mevcut merkezlerde ek sınıf açma seçeneğini de değerlendiririz.",
+      "Erişim haritasında her aday bina için yol süresi kısalan mahalleleri görürsünüz. Kontenjan tablosu, yeni merkez açılsa bile yer bulamayabilecek öğrenci sayısını gösterir.",
+      "Kuş uçuşu mesafeye göre yer seçmek, bir demiryolunun iki yakası arasındaki ulaşım güçlüğünü gizleyebilir."
+    ],
+    "order": 104
+  },
+  {
+    "id": "sektorler-sosyal-etki",
+    "category": "sektorler",
+    "service": "surdurulebilirlik",
+    "slug": "sosyal-etki",
+    "title": "Sosyal etki",
+    "lead": "Bir meslek edindirme programını yeni ilçelere yaymadan önce hangi sonuçları aramalısınız?",
+    "parts": [
+      "Katılım, mezuniyet ve işe başlama sayılarını aynı grup için izleriz. İşte kalma süresini ve takibin dışında kalan kişilerin oranını ayrıca gösteririz. Yerel iş ilanlarını inceleyerek her ilçede hangi becerilere talep olduğunu araştırırız.",
+      "İlçe karşılaştırması, eğitmen ihtiyacını ve takip döneminde çalışmayı sürdüren kişi başına program giderini gösterir. Yeni gruplar için ölçüm tarihlerini ve sonuçları kimin toplayacağını planlarız.",
+      "Yalnızca ankete yanıt veren mezunların istihdam oranını paylaşmak tüm katılımcılar için yanıltıcı olabilir."
+    ],
+    "order": 105
+  },
+  {
+    "id": "yoneticiler-yonetim-kurulu-ve-ceo",
+    "category": "yoneticiler",
+    "service": "birlesme-ve-satin-alma",
+    "slug": "yonetim-kurulu-ve-ceo",
+    "title": "Yönetim kurulu ve genel müdür (CEO)",
+    "lead": "Yeni bir pazara yerel bir şirketi satın alarak mı, kendi ekibinizi kurarak mı girmelisiniz?",
+    "parts": [
+      "Hedef şirketin müşteri sözleşmelerini, satış ekibine bağımlılığını ve dağıtım ağını inceleriz. Kendi ekibinizin ilk siparişe ulaşması için gereken süreyi ve harcamayı hesaplarız. Önemli bir müşteri ayrılırsa satın almanın zaman avantajını yeniden değerlendiririz.",
+      "Kurul için iki seçeneğin kaynak ihtiyacını ve geri dönüşü zor adımlarını özetleriz. Genel müdür, görüşmeler ilerlemeden önce hangi varsayımları kimin doğrulayacağını görebilir.",
+      "Satın alınacak şirketin tüm müşterilerinin yeni sahibiyle çalışacağını varsaymak, beklenen geliri şişirebilir."
+    ],
+    "order": 106
+  },
+  {
+    "id": "yoneticiler-cfo",
+    "category": "yoneticiler",
+    "service": "yeniden-yapilandirma",
+    "slug": "cfo",
+    "title": "Finans yöneticisi (CFO)",
+    "lead": "Büyük müşterileriniz ödemeyi bir ay geciktirirse hangi hafta nakit açığı doğar?",
+    "parts": [
+      "Açık faturaları müşterilerin geçmiş ödeme tarihleriyle eşleştiririz. İtirazlı faturaları ayırırız. Ücret, tedarikçi ödemesi ve borç taksitlerini haftalara yerleştiririz. Müşteri bazında gecikme varsayımını değiştirerek kasanın ilk ne zaman yetersiz kaldığını hesaplarız.",
+      "Her hafta güncelleyebileceğiniz 13 haftalık nakit planında beklenen ve gerçekleşen tutarları görürsünüz. Tahsilat listesi, her faturayı takip eden kişiyi ve bir sonraki görüşme tarihini gösterir.",
+      "Ay sonu bakiyesi pozitif görünse bile ay ortasındaki ödeme gününde kasada yeterli para bulunmayabilir."
+    ],
+    "order": 107
+  },
+  {
+    "id": "yoneticiler-coo-ve-cpo",
+    "category": "yoneticiler",
+    "service": "operasyon-ve-tedarik",
+    "slug": "coo-ve-cpo",
+    "title": "Operasyon ve satın alma yöneticileri (COO ve CPO)",
+    "lead": "Kritik bir parça için ikinci tedarikçiye ne kadar sipariş ayırmalısınız?",
+    "parts": [
+      "İlk tedarikçinin teslimat geçmişini üretim hattının günlük tüketimiyle karşılaştırırız. Alternatif kaynağın numune onay süresini, en küçük sipariş miktarını ve taşıma giderini araştırırız. Bir sevkiyat gecikirse her sipariş dağılımında stokun kaç gün yeteceğini hesaplarız.",
+      "Satın alma ekibi, farklı sipariş paylarının toplam maliyetini görür. Operasyon ekibi, hangi stok düzeyinde ikinci kaynaktan sevkiyat isteyeceğini ve kararı kimin vereceğini izler.",
+      "İki tedarikçi aynı alt üreticiye bağlıysa siparişi bölmek ortak kesinti riskini çözmez."
+    ],
+    "order": 108
+  },
+  {
+    "id": "yoneticiler-cmo-ve-cco",
+    "category": "yoneticiler",
+    "service": "fiyat-ve-satis",
+    "slug": "cmo-ve-cco",
+    "title": "Pazarlama ve ticaret yöneticileri (CMO ve CCO)",
+    "lead": "Hangi satış kanalına ek bütçe ayırırsanız daha fazla müşteriden tekrar sipariş alabilirsiniz?",
+    "parts": [
+      "İlk reklam temasından ikinci siparişe kadar satış kayıtlarını eşleştiririz. Aynı müşteriyi birden fazla kanalda saymamak için tekrarları ayırırız. İndirim, satış komisyonu ve iade giderlerini düşerek benzer müşteri gruplarından kalan kazancı karşılaştırırız.",
+      "Kanal tablosu, ilk ve ikinci siparişin giderleri ne ölçüde karşıladığını gösterir. Ek bütçeyi sınırlı bir bölgede denemek için karşılaştırma bölgesi ve izleme süresi belirleriz.",
+      "Satışın tamamını son tıklamaya bağlamak, talebi ilk oluşturan kanalın bütçesini gereksiz yere azaltabilir."
+    ],
+    "order": 109
+  },
+  {
+    "id": "yoneticiler-cio-cto-ve-cdo",
+    "category": "yoneticiler",
+    "service": "teknoloji-veri-ve-yapay-zeka",
+    "slug": "cio-cto-ve-cdo",
+    "title": "Bilgi sistemleri, teknoloji ve veri yöneticileri (CIO, CTO ve CDO)",
+    "lead": "Destek taleplerini yapay zekâyla sınıflandırmak ekibin iş yükünü azaltır mı?",
+    "parts": [
+      "Kişisel bilgilerden arındırılmış geçmiş talepleri uzmanların verdiği kararlarla karşılaştırırız. Sistemin hangi tür talepleri yanlış ekibe gönderdiğini inceleriz. Düzeltme ve insan kontrolü için gereken süreyi kazanılan zamandan düşeriz.",
+      "Deneme planı, hangi taleplerin doğrudan uzmana gideceğini ve hataları kimin inceleyeceğini belirler. Hata sınırı aşılırsa ekip önceki işleyişe nasıl döneceğini adım adım görür.",
+      "Genel doğruluk oranı yüksek olsa bile sistem az gelen acil talepleri sürekli yanlış yönlendirebilir."
+    ],
+    "order": 110
+  },
+  {
+    "id": "yoneticiler-chro",
+    "category": "yoneticiler",
+    "service": "insan-kaynaklari",
+    "slug": "chro",
+    "title": "İnsan kaynakları yöneticisi (CHRO)",
+    "lead": "Yeni vardiyanın ekip liderlerini içeriden yetiştirmek için yeterli zamanınız var mı?",
+    "parts": [
+      "Vardiya başlangıç tarihini, görev başında öğrenme süresini ve eğitmenlerin ayırabileceği saatleri inceleriz. Adayları aynı iş örneği üzerinden değerlendirmek için yöneticilerle ölçütler belirleriz. İçeriden atama yapılırsa boşalacak görevleri de plana alırız.",
+      "Görev takviminde eğitim, uygulama ve değerlendirme tarihlerini görürsünüz. Adaylar hazır olana kadar hangi vardiyada geçici desteğe ihtiyaç duyulacağını hesaplarız.",
+      "En deneyimli çalışanı liderliğe geçirmek, vardiyanın tek yetkin makine operatörünü kaybetmesine yol açabilir."
+    ],
+    "order": 111
+  },
+  {
+    "id": "kurumlar-holdingler",
+    "category": "kurumlar",
+    "service": "organizasyon-ve-liderlik",
+    "slug": "holdingler",
+    "title": "Holdingler",
+    "lead": "Grup şirketlerinin hangi işlerini ortak bir merkezde toplamalısınız?",
+    "parts": [
+      "Her şirkette fatura işleme, sipariş açma ve raporlama için harcanan süreyi ölçeriz. Yerel onay gerektiren işlemleri ayırırız. Ay kapanışları çakıştığında ortak ekibin iş yükünü ve şirketlerde kalacak görevleri hesaplarız.",
+      "Hizmet listesi her işlemin sorumlusunu, beklenen tamamlama süresini ve gecikmede başvurulacak kişiyi gösterir. Geçiş bütçesinde eski ve yeni ekiplerin birlikte çalışacağı dönemi görebilirsiniz.",
+      "Merkeze taşınan her saat şirketlerde aynı miktarda maliyet düşüşü yaratmayabilir. Kalan görevler hâlâ tam zamanlı personel gerektirebilir."
+    ],
+    "order": 112
+  },
+  {
+    "id": "kurumlar-ozel-sermaye-ve-girisim-sermayesi",
+    "category": "kurumlar",
+    "service": "ozel-sermaye",
+    "slug": "ozel-sermaye-ve-girisim-sermayesi",
+    "title": "Özel sermaye ve girişim sermayesi yatırımcıları",
+    "lead": "Hedef şirket satışlarını ikiye katlarsa yeni müşterilere zamanında hizmet verebilir mi?",
+    "parts": [
+      "İmzalanan sözleşmelerle fiilen hizmet almaya başlayan müşterileri ayırırız. Kurulum sürelerini, ekip başına tamamlanan işleri ve ilk aylardaki iptalleri inceleriz. Yeni çalışanların ne zaman kendi başına kurulum yapabileceğini büyüme hesabına ekleriz.",
+      "Yatırım komitesi için büyüme varsayımlarını dayandıkları kayıtlarla eşleştiririz. Kapasite tablosunda işe alımlar gecikirse hangi ayda teslimat sırasının uzayacağını görürsünüz.",
+      "Kurucunun bizzat yönettiği ilk kurulumların hızını yeni ekiplerin tamamından beklemek, gelir başlangıcını erkene çekebilir."
+    ],
+    "order": 113
+  },
+  {
+    "id": "kurumlar-finansal-kuruluslar-ve-varlik-yonetimi",
+    "category": "kurumlar",
+    "service": "teknoloji-veri-ve-yapay-zeka",
+    "slug": "finansal-kuruluslar-ve-varlik-yonetimi",
+    "title": "Finansal kuruluşlar ve varlık yönetimi şirketleri",
+    "lead": "Müşteri raporlarının gecikmesini önlemek için önce hangi veri akışını düzeltmelisiniz?",
+    "parts": [
+      "Raporlardaki tutarları kaynak dosyalara kadar izleriz. Verinin geliş saatini, elle yapılan düzeltmeleri ve onay bekleme sürelerini karşılaştırırız. Tek bir kaynaktaki gecikmenin kaç raporu etkilediğini hesaplarız.",
+      "Veri akış şeması her alanın kaynağını ve kontrol sorumlusunu gösterir. Tutarlar uyuşmazsa hangi raporların bekleyeceğini ve farkı kimin araştıracağını ekibinizle belirleriz.",
+      "Son dosyadaki rakamı elle düzeltmek, aynı veriyi kullanan diğer raporlardaki tutarsızlığı gidermeyebilir."
+    ],
+    "order": 114
+  },
+  {
+    "id": "kurumlar-kamu-ve-duzenleyiciler",
+    "category": "kurumlar",
+    "service": "operasyon-ve-tedarik",
+    "slug": "kamu-ve-duzenleyiciler",
+    "title": "Kamu kurumları ve düzenleyici kuruluşlar",
+    "lead": "Başvuru kuyruğunu kısaltmak için hangi aşamaya ek uzman ayırmalısınız?",
+    "parts": [
+      "Başvuruları türlerine göre ayırırız. Her aşamada incelemeye ayrılan süreyi ve dosyanın beklediği süreyi ölçeriz. Eksik belge nedeniyle geri dönen dosyaları izleriz. Kurumun belirlediği zorunlu kontrolleri koruyarak farklı görev dağılımlarını karşılaştırırız.",
+      "İş yükü tablosunda bir uzmanın yerini değiştirdiğinizde her birimde kaç dosyanın bekleyeceğini görürsünüz. Başvuru sahiplerinin en sık unuttuğu belgeler için açıklama taslakları hazırlarız.",
+      "Sadece kapanan başvuruların süresini ölçmek, aylardır sonuç bekleyen dosyaları hesaba katmaz."
+    ],
+    "order": 115
+  },
+  {
+    "id": "kurumlar-kriz-ve-uyusmazlik",
+    "category": "kurumlar",
+    "service": "yeniden-yapilandirma",
+    "slug": "kriz-ve-uyusmazlik",
+    "title": "Kriz veya uyuşmazlık yaşayan şirketler, kredi verenler ve hukuk büroları",
+    "lead": "Teslimat kesintisi hangi siparişleri etkiledi ve faaliyet ne zaman normale döndü?",
+    "parts": [
+      "Yetkiniz kapsamındaki siparişleri, sevk belgelerini, üretim kayıtlarını ve iptalleri tarih sırasına koyarız. Sonradan teslim edilen siparişlerle kalıcı kayıpları ayırırız. Kesintiden önce başlayan müşteri kayıplarını ayrıca gösteririz.",
+      "Olay çizelgesinde her tutarın hangi belgeye dayandığını ve hangi bilgilerin eksik kaldığını görürsünüz. Faaliyet hesabında varsayımları ayrı gösteririz. Hukuki değerlendirmeyi dosyayı yürüten avukat yapar.",
+      "Geciken siparişin tamamını kayıp saymak, sonraki ay gerçekleşen teslimatları gözden kaçırmanıza yol açabilir."
+    ],
+    "order": 116
+  },
+  {
+    "id": "kurumlar-aile-sirketleri",
+    "category": "kurumlar",
+    "service": "organizasyon-ve-liderlik",
+    "slug": "aile-sirketleri",
+    "title": "Aile şirketleri",
+    "lead": "Kurucu günlük yönetimden çekildiğinde fiyat, işe alım ve yatırım kararlarını kim verecek?",
+    "parts": [
+      "Son dönemde kurucuya taşınan kararları tutar, konu ve bekleme süresine göre gruplarız. Yazılı yetkilerle günlük uygulamayı karşılaştırırız. Aile üyeleri ve profesyonel yöneticilerle örnek bir yatırım talebini baştan sona ele alırız.",
+      "Yetki tablosu hangi kararın genel müdürde kalacağını, hangisinin kurula gideceğini gösterir. Devir takviminde ilk bağımsız kararları ve sonuçların birlikte gözden geçirileceği toplantıları planlarız.",
+      "Yeni yöneticiye imza yetkisi verip her kararda kurucudan sözlü onay beklemek, ekibin kime başvuracağını belirsiz bırakır."
+    ],
+    "order": 117
+  }
+]

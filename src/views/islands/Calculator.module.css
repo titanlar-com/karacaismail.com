@@ -1,0 +1,115 @@
+.calculator {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-3);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: max(1rem, var(--fs-0));
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.fields {
+  display: grid;
+  gap: var(--space-2);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16em), 1fr));
+}
+
+.calculator .field {
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: span 3;
+  row-gap: var(--space-1);
+  min-width: 0;
+}
+
+.calculator .label,
+.calculator .error,
+.calculator .input,
+.calculator .reset {
+  font: inherit;
+  color: inherit;
+}
+
+.calculator .label {
+  align-self: end;
+}
+
+.calculator .error {
+  margin: 0;
+  color: var(--accent);
+}
+
+.calculator .input {
+  width: 100%;
+  min-width: 0;
+  min-height: var(--target);
+  height: auto;
+  padding: var(--space-1) var(--space-2);
+  background: var(--paper);
+  border: none;
+  border-bottom: var(--focus-w) solid var(--accent);
+  border-radius: 0;
+  font-size: max(1rem, var(--fs-1));
+}
+
+.panel {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  background: var(--panel);
+  color: var(--paper);
+}
+
+.result {
+  font-size: max(1rem, var(--fs-2));
+  font-weight: var(--major);
+}
+
+.caption {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-1);
+  flex-wrap: wrap;
+}
+
+.track {
+  margin-top: var(--space-1);
+  background: color-mix(in srgb, var(--paper) 15%, transparent);
+}
+
+.bar {
+  height: var(--space-1);
+  background: var(--paper);
+}
+
+.panel > :last-child .bar {
+  background: var(--branch);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .bar {
+    transition: width var(--motion), margin-inline-start var(--motion);
+  }
+}
+
+.calculator .reset {
+  justify-self: start;
+  min-height: var(--target);
+  height: auto;
+  padding: var(--space-1) var(--space-2);
+  background: var(--paper);
+  border: var(--focus-w) solid var(--accent);
+  border-radius: 0;
+  max-width: 100%;
+}
+
+.calculator .reset:hover {
+  background: var(--panel);
+  color: var(--paper);
+}
+
+.reset :global(.mantine-Button-label) {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}

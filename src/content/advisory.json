@@ -2,19 +2,22 @@
   "main": {
     "name": "İsmail Karaca",
     "company": "Karaca Consultant A.Ş.",
-    "headline": "Stratejik yönetim danışmanlığı",
-    "intro": "Çalışan sayısı 200 ile 2.000 arasında olan şirketlerin sahipleri, yönetim kurulları ve genel müdürleriyle çalışıyoruz.",
+    "headline": "Strateji, sermaye ve kurumsal dönüşüm.",
+    "intro": "İsmail Karaca ve ekibi, şirket sahiplerine ve yönetim kurullarına büyüme, sermaye tahsisi ve kurumsal dönüşüm konularında danışmanlık sunar.",
     "example": {
       "title": "Örnek yönetim kararı",
       "decision": "Talep arttı. Kapasiteyi nasıl artıralım?",
-      "options": ["Yeni üretim hattı", "Ek vardiya"],
+      "options": [
+        "Yeni üretim hattı",
+        "Ek vardiya"
+      ],
       "measure": "İki seçeneğin birim maliyetini ve teslim süresini farklı sipariş miktarlarında karşılaştırırız."
     },
-    "lead": "İsmail Karaca çalışmaya liderlik eder. Ekibimizle yatırım seçeneklerinizi karşılaştırır, uygulama planını sizinle hazırlarız.",
-    "servicesTitle": "Hangi kararı vermeniz gerekiyor?",
+    "lead": "200 ile 2.000 çalışanı olan şirketlerin yönetim ekipleriyle çalışıyoruz.",
+    "servicesTitle": "Yönetim gündemi",
     "teamTitle": "İsmail Karaca ve ekibi",
-    "team": "İsmail Karaca danışmanlık çalışmalarına liderlik eder. Karaca Consultant A.Ş. ekibi, karar için gereken verileri yöneticilerinizle birlikte inceler. Kararı siz verirsiniz. Uygulamayı kimin yöneteceğini ve ilerlemeyi nasıl izleyeceğinizi birlikte belirleriz.",
-    "processTitle": "Nasıl çalışıyoruz?",
+    "team": "İsmail Karaca, Karaca Consultant A.Ş. bünyesinde strateji çalışmalarına liderlik eder. Teknoloji yöneticiliğinden gelen bakış açısını, yatırım kararlarının işletme içinde nasıl uygulanacağı sorusuna taşır.",
+    "processTitle": "Karardan uygulamaya",
     "steps": [
       {
         "title": "Kapsam ve takvim",
@@ -30,7 +33,7 @@
       }
     ],
     "contactTitle": "Ön görüşme isteyin",
-    "contact": "Adınızı, şirketinizi, kurumsal e-posta adresinizi ve görüşmek istediğiniz konuyu yazın. Gizli bilgi veya belge paylaşmayın.",
+    "contact": "Görüşmede ele almak istediğiniz kararı ve zaman ufkunuzu paylaşın. İlk mesajınıza gizli belge eklemeyin.",
     "groups": [
       {
         "title": "Büyüme ve değer",
@@ -143,6 +146,8 @@
         ]
       }
     ],
-    "drafts": ["Vergi, sigorta ve adli inceleme"]
+    "drafts": [
+      "Vergi, sigorta ve adli inceleme"
+    ]
   }
 }
