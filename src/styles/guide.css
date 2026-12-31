@@ -1,5 +1,6 @@
 .guide {
   --surface: #fff;
+  --guide-focus-mark: linear-gradient(currentColor, currentColor) center bottom var(--guide-space-1) / 65% var(--guide-focus) no-repeat;
   --paper: #fbfaf6;
   --ink: #122344;
   --muted: #465774;
@@ -82,13 +83,18 @@
 .guide a:hover { color: var(--ink); }
 [data-klavye] .guide :is(a,button,input,summary):focus-visible {
   outline: none;
-  box-shadow: inset 0 calc(-1 * var(--guide-focus)) currentColor;
+  background: var(--guide-focus-mark), var(--guide-focus-bg, var(--surface)) !important;
 }
 @media (scripting: none) {
   .guide :is(a,button,input,summary):focus-visible {
     outline: none;
-    box-shadow: inset 0 calc(-1 * var(--guide-focus)) currentColor;
+    background: var(--guide-focus-mark), var(--guide-focus-bg, var(--surface)) !important;
   }
+}
+.guide a.action { --guide-focus-bg: var(--accent); }
+[data-klavye] .guide label:has(input:is([type=checkbox],[type=radio]):focus-visible) {
+  text-decoration: underline var(--guide-focus);
+  text-underline-offset: var(--guide-offset);
 }
 @media (forced-colors: active) {
   [data-klavye] .guide :is(a,button,input,summary):focus-visible { box-shadow: none; outline: var(--guide-contrast-focus) solid CanvasText; outline-offset: var(--guide-focus); }
