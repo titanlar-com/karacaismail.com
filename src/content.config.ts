@@ -21,7 +21,20 @@ const service = z.object({
   decision: text, scope:text, work: text, owner: text, measure: text,
 })
 
+const references = z.array(z.object({ label: text, href: z.url().startsWith('https://') }))
 export const collections = {
+  guide: defineCollection({
+    loader: json('guide'),
+    schema: z.object({
+      title: text, lead: text, date: text,
+      sections: z.array(z.object({ title: text, items: z.array(text).min(1), links: references })),
+      steps: z.array(text).min(1),
+      platforms: z.array(z.object({
+        name: text, group: text, status: z.enum(['Uygun', 'Koşullu', 'Dağıtım', 'Uygun değil', 'Belirsiz']),
+        account: text, payout: text, fee: text, pack: text, links: references.min(1),
+      })).min(40),
+    }),
+  }),
   desks: defineCollection({ loader:json('desks'),schema:z.object({ title:text, intro:text,labels:z.array(text).length(3) }) }),
   journal: defineCollection({ loader:json('journal'),schema:z.object({
     ...ordered, category:text, service:z.string(), slug:text.regex(/^[a-z0-9-]+$/), title:text, lead:text,parts:z.array(text).length(3),

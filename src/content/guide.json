@@ -1,0 +1,1066 @@
+[
+  {
+    "id": "guide",
+    "title": "Türkiye’den bireysel yazılım ve oyun satışı",
+    "lead": "İlk ürününüzü nerede satabilirsiniz? Reklamsız satış için hesap açma, paketleme ve Türkiye’ye ödeme koşullarını karşılaştırın.",
+    "date": "31 Aralık 2026 Perşembe günü",
+    "sections": [
+      {
+        "title": "İlk ürününüz için nereden başlamalı?",
+        "items": [
+          "Android uygulaması veya mobil oyun için Google Play’i inceleyin. Kişisel hesapla satış mümkün. İlk sürümden önce kapalı test süresini planlayın.",
+          "Bilgisayar oyunu için önce itch.io’da ücretsiz demo deneyin. Talep görürseniz Steam’in ürün ücretini değerlendirin.",
+          "Masaüstü aracı veya indirilebilir yazılım için Shopier’de dijital teslimatı inceleyin. Abonelik gerekiyorsa Lemon Squeezy’nin mağaza onayını araştırın.",
+          "Önce vergi ve banka koşullarını kontrol edin. Bireysel hesap açabilmek kendiliğinden vergi muafiyeti sağlamaz."
+        ],
+        "links": []
+      },
+      {
+        "title": "Kısa sözlük",
+        "links": [],
+        "items": [
+          "IBAN banka hesabınızın uluslararası numarasıdır. SWIFT, yurt dışı para transferlerinde kullanılan banka iletişim ağıdır.",
+          "Lisans, ürünü kullanma iznidir. Abonelikte erişim belirli aralıklarla yenilenir. SaaS, internet üzerinden sunulan yazılım hizmetidir.",
+          "Dışa aktarma, projeden çalıştırılabilir sürüm üretmektir. Paketleme, kurulum dosyalarını birleştirir. Dijital imza paketin kaynağını doğrular.",
+          "Sandbox, uygulamanın erişebildiği kaynakları sınırlayan ortamdır. TestFlight, Apple’ın deneme sürümü dağıtım aracıdır.",
+          "MSIX ve MSI Windows kurulum paketleridir. EXE çalıştırılabilir dosyadır. APK Android’e kurulur. AAB’den Google Play cihaza uygun APK üretir.",
+          "ZIP sıkıştırılmış arşivdir. Manifest, paketin kimliğini ve gereksinimlerini açıklar. YAML ve JSON bu bilgileri yazma biçimleridir.",
+          "SDK ve GDK geliştirme araçlarıdır. API, yazılımların haberleşme kurallarını belirtir. CLI, komut yazarak kullanılan araçtır.",
+          "OAuth, parolayı paylaşmadan erişim izni verir. HTTPS, ağ bağlantısını şifreler. IAP, uygulama içindeki satın alma işlemidir.",
+          "PWA, cihazınıza ekleyebildiğiniz web uygulamasıdır. HTML5 tarayıcı içeriği için kullanılır. WebAssembly derlenmiş kodu tarayıcıda çalıştırabilir."
+        ]
+      },
+      {
+        "title": "Vergi ve banka",
+        "items": [
+          "Türkiye’de herkes için geçerli bir şirketleşme eşiği yoktur. Düzenli satışa başlamadan faaliyet türünü ve mükellefiyeti vergi dairesiyle netleştirin.",
+          "Gelir Vergisi Kanunu’nun mükerrer 20/B maddesi, mobil cihaz uygulamalarının elektronik uygulama platformlarından elde ettiği uygun gelirleri kapsayabilir.",
+          "İlgili mükellefiyetiniz yoksa önce vergi dairesi mükellefiyeti tesis eder. Ardından istisna belgesini alın ve Türkiye’deki bankanıza sunun.",
+          "Kapsamdaki tüm hasılatı bu amaçla tanımlanan hesap üzerinden tahsil edin. Hesabı bir ay içinde vergi dairesine bildirin. Banka %15 gelir vergisi keser.",
+          "2026 takvim yılında ilgili kazanç sınırı 5.300.000 TL’dir. Sınır aşılırsa o yıl istisna uygulanmaz. Yıllık beyanda kesilen vergiler mahsup edilir. Yeni yılın tarifesini ayrıca kontrol edin.",
+          "Steam’de bilgisayar oyunu, masaüstü lisansı, eklenti ve internetten yazılım hizmeti (SaaS) ayrı incelenmelidir. Mobil mağaza istisnasını otomatik uygulamayın.",
+          "Aynı oyunun mobil ve masaüstü gelirlerini ayrı kaydedin. Kapsam belirsizse sözleşmenizle birlikte GİB’den yazılı görüş isteyin.",
+          "Serbest muhasebeci mali müşavirle belge düzenini, KDV’yi ve yabancı vergi kesintilerini görüşün. SGK’dan 4/b durumunuzu doğrulayın."
+        ],
+        "links": [
+          {
+            "label": "GİB uygulama tebliği",
+            "href": "https://gib.gov.tr/api/gibportal/mevzuat/kanun/433/teblig/6672/pdf"
+          },
+          {
+            "label": "GİB kazanç rehberi",
+            "href": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=DUYURU%2FUNIVERSAL%2F2026%2FTicariKazanc2026.pdf#page=22"
+          },
+          {
+            "label": "2026 gelir vergisi tarifesi",
+            "href": "https://gib.gov.tr/yardim-ve-kaynaklar/yararli-bilgiler/gelir-vergisi-tarifesi"
+          },
+          {
+            "label": "SGK statüleri",
+            "href": "https://sgk.gov.tr/Content/Post/2b83482b-82a7-43b1-8163-115232e08756/Sigortalilik-Statuleri-2022-05-15-05-48-30"
+          }
+        ]
+      },
+      {
+        "title": "Bütçe ve ilk ödeme",
+        "items": [
+          "Mağaza bütçesi 0 USD ise ücretsiz demo ile talebi ölçün. Mevcut bilgisayar, internet ve emeğin maliyetini ayrıca izleyin.",
+          "Android ile ilk kayıt 25 USD. Tek Steam ürünüyle toplam 125 USD. Apple üyeliği eklenirse ilk yıl 224 USD eder. Yerel fiyat ve vergiler değişebilir.",
+          "Aynı ürünlerle sonraki yıl için bu üç kalemde Apple yenilemesi 99 USD tutar. Yeni Steam ürünü ayrı ücretlidir.",
+          "Örnek hesapta 100 TL’den 10 satış, %15 komisyon ve 50 TL gider girin. Vergi öncesi 800 TL kalır. Gerçek vergi matrahını bu örnekten çıkarmayın.",
+          "Steam’de bireysel hak sahibi için Sole Proprietorship seçeneğini inceleyin. ABD dışındaki bireylerden vergi görüşmesinde W-8BEN istenebilir. Bilgileri kendi durumunuza göre girin.",
+          "Steam ödemesi genellikle satış ayını izleyen ayın sonunda gönderilir. Alt limit, aracı banka masrafı ve kur farkını kontrol edin.",
+          "Satış raporu, banka dekontu ve varsa yabancı vergi belgesini saklayın. Ödeme gecikirse önce asgari tutarı ve kimlik onayını inceleyin."
+        ],
+        "links": [
+          {
+            "label": "Steam ödemeleri",
+            "href": "https://partner.steamgames.com/doc/finance/payments_salesreporting/faq"
+          },
+          {
+            "label": "Steam vergi bilgileri",
+            "href": "https://partner.steamgames.com/doc/finance/taxfaq"
+          },
+          {
+            "label": "Apple üyeliği",
+            "href": "https://developer.apple.com/help/account/membership/program-enrollment"
+          },
+          {
+            "label": "Play Console kaydı",
+            "href": "https://support.google.com/googleplay/android-developer/answer/6112435?hl=en"
+          }
+        ]
+      },
+      {
+        "title": "Geliştirme ve paketleme",
+        "items": [
+          "Mobil araç için Flutter veya React Native kullanabilirsiniz. Android’de imzalı AAB mağazaya gider. APK ile cihaz testi yapabilirsiniz. iOS dağıtımında macOS ve Xcode planlayın.",
+          "Masaüstünde Tauri veya Electron ile işletim sistemi başına paket üretin. Windows kurucusunu imzalayın. Mac mağazası dışına dağıtımda Developer ID ve noter onayını kontrol edin.",
+          "Oyun için Godot, Unity veya Unreal Engine seçmeden hedef cihazda küçük bir sahne çalıştırın. Motorun lisansını ve dışa aktarma desteğini kontrol edin.",
+          "Windows oyununda EXE ile veri klasörünü birlikte paketleyin. Web oyununda HTML, JavaScript ve WebAssembly dosyalarını birlikte sunun.",
+          "Tarayıcı eklentisinde yalnız gereken izinleri isteyin. SaaS için HTTPS adresi, deneme hesabı ve abonelik iptal akışı hazırlayın.",
+          "Tek cihaz aracı için kalıcı lisans, sürekli sunucu maliyeti için abonelik düşünün. Oyunda ücretli tam sürüm veya ek bölüm satabilirsiniz."
+        ],
+        "links": [
+          {
+            "label": "Flutter dağıtımı",
+            "href": "https://docs.flutter.dev/deployment/android"
+          },
+          {
+            "label": "Godot dışa aktarma",
+            "href": "https://docs.godotengine.org/en/stable/tutorials/export/exporting_projects.html"
+          },
+          {
+            "label": "Tauri paketleme",
+            "href": "https://v2.tauri.app/distribute/"
+          },
+          {
+            "label": "Apple noter onayı",
+            "href": "https://developer.apple.com/documentation/security/notarizing-macos-software-before-distribution"
+          }
+        ]
+      },
+      {
+        "title": "İlk 90 gün",
+        "items": [
+          "İlk 30 gün içinde tek ürün ve tek kanal seçin. Vergi yolunu netleştirin. Prototipi hedef kullanıcılarla deneyin.",
+          "31–60. günlerde fiyatı ve teslimatı test edin. Gerekli kapalı testi bitirin. Mağaza sayfasını ve ilk sürümü gönderin.",
+          "61–90. günlerde satış, iade, destek süresi ve net geliri karşılaştırın. Ödeme yolunu doğruladıktan sonra ikinci platformu değerlendirin.",
+          "Kurumsal sözleşme, ortaklık veya ekip ihtiyacı doğarsa şirketleşme maliyetini hesaplatın. Mağazadan ürün ve abonelik taşıma koşullarını önceden alın."
+        ],
+        "links": []
+      },
+      {
+        "title": "Riskler ve belirsizlikler",
+        "items": [
+          "Uygun, bireysel satış ve Türkiye’ye ödeme yolu bulunan kanalı gösterir. Hesap onayı ve satış garantisi vermez.",
+          "Koşullu, ek kabul veya ödeme adımı gerektiğini gösterir. Belirsiz, kritik bir koşulun açık kaynakta doğrulanamadığı anlamına gelir.",
+          "Dağıtım kanalı ürünü ulaştırır. Tahsilatı ayrıca çözmeniz gerekir. Uygun değil etiketi mevcut bireysel ve reklamsız satış hedefi içindir.",
+          "Bireysel mağaza sayfasında adınız veya iletişim bilgileriniz görünebilir. Yayımdan önce satıcı önizlemesini kontrol edin.",
+          "Ödeme ortağının müşteri vergilerini yönetmesi Türkiye’deki yükümlülüklerinizi kendiliğinden kaldırmaz. Platform dışı tahsilatı mağaza izin veriyorsa kullanın.",
+          "Müzik, font, çizim ve açık kaynak lisanslarını arşivleyin. Yapay zekâ kullanılan içeriği mağazanın istediği biçimde beyan edin.",
+          "İadede erişimi geri alın. İmzalama anahtarını, kaynak kodunu ve sipariş kayıtlarını yedekleyin. Hesap askıya alınırsa itiraz belgelerini hazırlayın.",
+          "Liste 40 ana kanal ve 14 ek seçenek içerir. Ücret yazmaması ücretsiz olduğu anlamına gelmez. Satın almadan önce bağlantılardaki güncel koşulları kontrol edin."
+        ],
+        "links": []
+      }
+    ],
+    "steps": [
+      "Ürün türünü ve alıcıyı seçin. Tek seferlik satışla başlayabilir veya sürekli hizmet için abonelik sunabilirsiniz.",
+      "Faaliyete başlamadan vergi dairesiyle kayıt ve istisna koşullarını netleştirin. Gerekli belgeyi ve uygun banka hesabını hazırlayın.",
+      "Kimlik, adres, vergi bilgileri ve hesap sahibinin adını eşleştirin. Bankadan uluslararası hesap numaranızı (IBAN), banka kodunu (SWIFT) ve kesintileri öğrenin.",
+      "Ücret ödemeden ülke listesini ve satıcı şartlarını okuyun. Panel kapalıysa destekten yazılı doğrulama alın.",
+      "Bireysel hesap açın. İki adımlı doğrulamayı etkinleştirin. Yedek kodları güvenli yerde saklayın.",
+      "Ücretli satış sözleşmesini, vergi formunu ve banka profilini tamamlayın. Onay durumunu kontrol edin.",
+      "Küçük bir deneme sürümü geliştirin. Ürün kimliğini sabitleyin. İmzalama anahtarını ve kurtarma bilgilerini yedekleyin.",
+      "Platformun istediği paketi üretin. Temiz cihazda kurun. Güncelleme, ödeme, iade ve erişim geri yüklemeyi sınayın.",
+      "Başlık, açıklama, simge, ekran görüntüleri, yaş derecesi ve destek adresini ekleyin. Veri kullanımını açıklayın.",
+      "Fiyatı ve satış ülkelerini seçin. Test hesabıyla birlikte incelemeye gönderin. Ret gerekçesini düzeltip yeniden gönderin.",
+      "İlk gerçek satıştan sonra rapordaki brüt tutarı, iadeleri ve kesintileri kaydedin. Bankaya yatan tutarla karşılaştırın."
+    ],
+    "platforms": [
+      {
+        "name": "Mac App Store",
+        "group": "Masaüstü",
+        "status": "Koşullu",
+        "account": "Kendi adınızla Apple Developer üyeliği açın. Mağazada yasal adınız görünür.",
+        "payout": "Ücretli uygulama sözleşmesini imzalayın. App Store Connect’te Türk bankanızı, para birimini ve vergi formlarını doğrulayın.",
+        "fee": "Yıllık 99 USD veya yerel karşılığı. Küçük işletme programına kabulde uygun satışlarda %15.",
+        "pack": "Xcode’da macOS hedefini arşivleyin. Sandbox ve imzayı doğrulayın. Organizer ile App Store Connect’e yükleyin.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://developer.apple.com/help/account/membership/program-enrollment"
+          },
+          {
+            "label": "Banka",
+            "href": "https://developer.apple.com/help/app-store-connect/manage-banking-information/enter-banking-information"
+          },
+          {
+            "label": "Komisyon",
+            "href": "https://developer.apple.com/app-store/small-business-program/"
+          }
+        ]
+      },
+      {
+        "name": "Microsoft Store",
+        "group": "Masaüstü",
+        "status": "Koşullu",
+        "account": "Partner Center’da faaliyetinizin bireysel hesap tanımına uyduğunu kontrol edin. Ticari işletmeler için şirket hesabı gerekir.",
+        "payout": "Ödeme ve vergi profilinde Türkiye için sunulan banka yöntemini etkinleştirin. Oyun ve uygulama sözleşmeleri farklıdır.",
+        "fee": "Bireysel kayıtta güncel tutarı kayıt ekranında kontrol edin. Satış kesintisi ürün ve tahsilat türüne bağlıdır.",
+        "pack": "Windows sürümünü MSIX olarak paketleyin. Mağaza kimliğini eşleştirin. Temiz cihazda yüklemeyi sınayın ve sertifikasyona gönderin.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://learn.microsoft.com/en-us/windows/uwp/publish/account-types-locations-and-fees"
+          }
+        ]
+      },
+      {
+        "name": "Flathub",
+        "group": "Masaüstü",
+        "status": "Dağıtım",
+        "account": "GitHub üzerinden uygulama gönderin. Alan adı veya depo sahipliğini doğrulayın.",
+        "payout": "Standart paket yayını banka ödemesi sağlamaz. Harici lisans satışını dağıtım kurallarıyla karşılaştırın.",
+        "fee": "Mağaza satış komisyonu üzerinden bütçe kurmayın.",
+        "pack": "Flatpak manifestini YAML veya JSON hazırlayın. flatpak-builder ile sınayın. AppStream bilgilerini ekleyip incelemeye gönderin.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://docs.flathub.org/docs/for-app-authors/submission"
+          }
+        ]
+      },
+      {
+        "name": "Snapcraft",
+        "group": "Masaüstü",
+        "status": "Dağıtım",
+        "account": "Ubuntu One hesabıyla paket adı ayırın.",
+        "payout": "Dağıtım kanalını ücretli mağaza olarak varsaymayın. Kendi hizmet aboneliğiniz için ayrıca tahsilat kurun.",
+        "fee": "Harici ödeme hizmetini ayrı fiyatlandırın.",
+        "pack": "snapcraft.yaml hazırlayın. Snapcraft ile .snap üretin. Önce edge kanalında, ardından stable kanalında yayımlayın.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://snapcraft.io/docs/releasing-your-app/"
+          }
+        ]
+      },
+      {
+        "name": "Homebrew",
+        "group": "Masaüstü",
+        "status": "Dağıtım",
+        "account": "GitHub’da kendi paket deponuzu açabilirsiniz. Ana dizin için kabul ölçütleri bulunur.",
+        "payout": "Homebrew ücret toplamaz. Lisansı kendi sitenizde yönetin.",
+        "fee": "İndirme barındırma ve imzalama giderlerini ekleyin.",
+        "pack": "Komut satırı için Formula, macOS grafik uygulaması için Cask yazın. Sürüm adresini ve SHA-256 değerini doğrulayın.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://docs.brew.sh/Acceptable-Casks"
+          }
+        ]
+      },
+      {
+        "name": "Winget",
+        "group": "Masaüstü",
+        "status": "Dağıtım",
+        "account": "GitHub hesabıyla manifest gönderebilirsiniz.",
+        "payout": "Microsoft bu kanalda lisans bedeli tahsil etmez. Ücretli özellikleri uygulamada yönetin.",
+        "fee": "Kurucu dosya barındırma giderini hesaplayın.",
+        "pack": "EXE, MSI veya MSIX dosyasını yayımlayın. YAML manifestini winget validate ile denetleyip değişiklik isteği açın.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://learn.microsoft.com/en-us/windows/package-manager/package/"
+          }
+        ]
+      },
+      {
+        "name": "Chocolatey",
+        "group": "Masaüstü",
+        "status": "Dağıtım",
+        "account": "Topluluk deposunda kişisel paket bakımcısı olabilirsiniz.",
+        "payout": "Paket yöneticisi gelir aktarmaz. Yazılımın yeniden dağıtım iznini kontrol edin.",
+        "fee": "Sunucu, sertifika ve lisans altyapısı size aittir.",
+        "pack": "Nuspec ve kurulum betiklerini hazırlayın. choco pack ile NUPKG üretin. Kurulum ve kaldırmayı sınayın.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://docs.chocolatey.org/docs/create-packages/"
+          }
+        ]
+      },
+      {
+        "name": "Setapp",
+        "group": "Masaüstü",
+        "status": "Belirsiz",
+        "account": "Mac uygulamanızı ekibe sunun. Kataloğa kabul seçicidir.",
+        "payout": "Abonelik havuzundan pay alınabilir. Türkiye’de gerçek kişi sözleşmesi ve banka ödemesi için yazılı teyit alın.",
+        "fee": "Sabit satış fiyatı yerine gelir paylaşımı sözleşmesini inceleyin.",
+        "pack": "İmzalanmış macOS sürümünü hazırlayın. Kabulden sonra Setapp SDK ile lisans kontrolünü entegre edin.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://setapp.com/developers"
+          }
+        ]
+      },
+      {
+        "name": "Apple App Store",
+        "group": "Mobil ve web",
+        "status": "Koşullu",
+        "account": "Bireysel Apple üyeliği macOS ve iOS için ortaktır. Aynı hesabı tekrar satın almayın.",
+        "payout": "Paid Apps Agreement sonrasında kendi adınıza banka ve vergi bilgilerini girin. Ödeme eşiğini ülke ve döviz tablosundan okuyun.",
+        "fee": "Yıllık 99 USD veya yerel karşılığı. Uygun küçük işletmelerde %15. Diğer oranları sözleşmeden kontrol edin.",
+        "pack": "Xcode’da iOS arşivi oluşturun. İmzalı sürümü App Store Connect’e aktarın. TestFlight testinden sonra incelemeye gönderin.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://developer.apple.com/help/glossary/paid-apps-agreement/"
+          },
+          {
+            "label": "Üyelik",
+            "href": "https://developer.apple.com/help/account/membership/program-enrollment"
+          },
+          {
+            "label": "Ödeme eşiği",
+            "href": "https://developer.apple.com/help/app-store-connect/reference/reporting/minimum-payment-threshold"
+          },
+          {
+            "label": "Komisyon",
+            "href": "https://developer.apple.com/app-store/small-business-program/"
+          },
+          {
+            "label": "Banka",
+            "href": "https://developer.apple.com/help/app-store-connect/manage-banking-information/enter-banking-information"
+          }
+        ]
+      },
+      {
+        "name": "Google Play Store",
+        "group": "Mobil ve web",
+        "status": "Uygun",
+        "account": "Kişisel Play Console hesabı ücretli satışa izin verir. Türkiye hem geliştirici hem satıcı kaydını destekler.",
+        "payout": "Türkiye ödeme profiline kendi banka hesabınızı ekleyin. Satıcı para birimi TRY. Ödeme eşiğini seçilen transfer yönteminden kontrol edin.",
+        "fee": "Bir defa 25 USD. %15 programında yıllık ilk 1 milyon USD için %15. Abonelik koşulları ayrıdır.",
+        "pack": "İmzalı AAB yükleyin. 13 Kasım 2023 Pazartesi gününden sonra açılan kişisel hesaplarda en az 12 katılımcı 14 gün kesintisiz kapalı teste katılsın. Sonra üretim erişimine başvurun.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://support.google.com/googleplay/android-developer/answer/6112435?hl=en"
+          },
+          {
+            "label": "Ülkeler",
+            "href": "https://support.google.com/googleplay/android-developer/answer/9306917?hl=tr"
+          },
+          {
+            "label": "Test koşulları",
+            "href": "https://support.google.com/googleplay/android-developer/answer/14151465"
+          },
+          {
+            "label": "Kesintiler",
+            "href": "https://support.google.com/paymentscenter/answer/112622?hl=en"
+          },
+          {
+            "label": "Hesap türleri",
+            "href": "https://support.google.com/googleplay/android-developer/answer/13634885?hl=En"
+          }
+        ]
+      },
+      {
+        "name": "Huawei AppGallery",
+        "group": "Mobil ve web",
+        "status": "Belirsiz",
+        "account": "Bireysel geliştirici doğrulaması ile ücretli satıcı yetkisini ayrı kontrol edin.",
+        "payout": "Huawei Merchant Service üzerinden Türkiye’de kişisel sözleşme ve banka desteğini sorun.",
+        "fee": "Komisyonu hizmet ve ülke sözleşmesinden alın.",
+        "pack": "AppGallery Connect’te hedef cihazı seçin. Android APK ile HarmonyOS paketini karıştırmayın. Gerekli Huawei servislerini cihazda test edin.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://developer.huawei.com/consumer/en/doc/start/merchant-service-0000001053025967/"
+          }
+        ]
+      },
+      {
+        "name": "Samsung Galaxy Store",
+        "group": "Mobil ve web",
+        "status": "Belirsiz",
+        "account": "Seller Portal’da ticari satıcı onayı gerekir. Türkiye’den bireysel başvurunun kabulünü önceden sorun.",
+        "payout": "Satıcı onayından önce Türk banka hesabına transferi yazılı doğrulatın.",
+        "fee": "Kesintiyi satıcı türü ve ürün sözleşmesinden doğrulayın.",
+        "pack": "Android APK veya desteklenen AAB sürümünü yükleyin. Samsung IAP kullanıyorsanız mağaza testini tamamlayın.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://developer.samsung.com/galaxy-store/prepare.html"
+          }
+        ]
+      },
+      {
+        "name": "Amazon Appstore",
+        "group": "Mobil ve web",
+        "status": "Koşullu",
+        "account": "Genel Android telefon dağıtımı sona erdi. Fire cihazları için geliştirici konsolunu kontrol edin.",
+        "payout": "Ücretli ürünlerde vergi görüşmesini ve Türkiye banka seçimini tamamlamadan satış planlamayın.",
+        "fee": "Cihaz ve programa göre gelir paylaşımı değişir.",
+        "pack": "Fire OS için APK hazırlayın. Google hizmetlerine bağımlılıkları giderin. Fire TV’de kumandayla sınayın.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://developer.amazon.com/apps-and-games/blogs/2025/02/upcoming-changes-to-amazon-appstore-for-android-devices-and-coins-program"
+          }
+        ]
+      },
+      {
+        "name": "F-Droid",
+        "group": "Mobil ve web",
+        "status": "Dağıtım",
+        "account": "Özgür lisanslı ve kaynaktan derlenebilen Android uygulamaları içindir.",
+        "payout": "Standart dizin ücretli indirme geliri sağlamaz. Destek bağlantısı satış değildir.",
+        "fee": "Ücretli dağıtım bütçesine katmayın.",
+        "pack": "Kaynak deposunu, sürüm etiketini ve derleme tarifini sunun. Kapalı bağımlılıkları denetleyin.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://f-droid.org/docs/Inclusion_Policy/?title=Inclusion_Policy"
+          }
+        ]
+      },
+      {
+        "name": "AltStore PAL",
+        "group": "Mobil ve web",
+        "status": "Belirsiz",
+        "account": "Alternatif iOS dağıtımında alıcının bölgesi ve geliştiricinin uygunluğu ayrıdır.",
+        "payout": "Kendi kaynağınızı eklemek ödeme garantisi vermez. Desteklenen ödeme ortağını ve Türkiye’ye aktarımı teyit edin.",
+        "fee": "Apple sözleşmesi ve seçilen ödeme hizmetini kontrol edin.",
+        "pack": "Uygulamayı Apple doğrulamasından geçirin. Alternatif dağıtım paketini ve kaynak JSON dosyasını yönergeye göre yayımlayın.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://faq.altstore.io/developers/distribute-with-altstore-pal"
+          }
+        ]
+      },
+      {
+        "name": "Setapp Mobile",
+        "group": "Mobil ve web",
+        "status": "Uygun değil",
+        "account": "Mobil hizmet kapandı. Mac kataloğu ayrı bir kanaldır.",
+        "payout": "Yeni gelir planlamayın.",
+        "fee": "Üyelik için bütçe ayırmayın.",
+        "pack": "Yeni paket göndermeyin. iOS sürümü için App Store yolunu izleyin.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://support.setapp.com/hc/en-us/articles/25494771202716-Setapp-Mobile-sunset"
+          }
+        ]
+      },
+      {
+        "name": "Telegram Mini Apps",
+        "group": "Mobil ve web",
+        "status": "Koşullu",
+        "account": "BotFather üzerinden bot ve mini uygulama oluşturun.",
+        "payout": "Telegram içindeki dijital satışlarda Stars kullanılır. Ödülü Türk banka hesabına doğrudan aktarım saymayın. Çekim uygunluğunu önceden sınayın.",
+        "fee": "Yıldızın alış fiyatını elinize geçecek tutar olarak kullanmayın.",
+        "pack": "HTTPS üzerinde web uygulaması yayımlayın. Sunucuda oturum verisini doğrulayın. Başarılı ödeme olayından sonra erişim açın.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://core.telegram.org/api/stars"
+          },
+          {
+            "label": "Dijital satış",
+            "href": "https://core.telegram.org/bots/payments-stars"
+          }
+        ]
+      },
+      {
+        "name": "Chrome Web Store",
+        "group": "Tarayıcı",
+        "status": "Dağıtım",
+        "account": "Kişisel geliştirici kaydı açılabilir. İki adımlı doğrulamayı etkinleştirin.",
+        "payout": "Harici ödeme sayfası ve lisans sunucusu kullanın. Ücretli özellikleri mağazada açıklayın.",
+        "fee": "Bir defalık geliştirici kayıt ücretini panelde kontrol edin.",
+        "pack": "Manifest V3 ile uzantıyı hazırlayın. manifest.json kökte olacak şekilde ZIP oluşturun. İzin gerekçelerini ekleyin.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://developer.chrome.com/docs/webstore/register"
+          }
+        ]
+      },
+      {
+        "name": "Microsoft Edge Add-ons",
+        "group": "Tarayıcı",
+        "status": "Dağıtım",
+        "account": "Partner Center’da bireysel uzantı hesabını seçin.",
+        "payout": "Mağaza dışı lisans için Türkiye’de çalışan ödeme hizmeti gerekir.",
+        "fee": "Uzantı kaydı ücretsizdir. Ödeme sağlayıcısı ayrıca ücret alabilir.",
+        "pack": "Chromium uzantısını Edge üzerinde sınayın. ZIP dosyasını gönderin ve gizlilik beyanını ekleyin.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://learn.microsoft.com/microsoft-edge/extensions-chromium/publish/create-dev-account?form=MA13DE"
+          }
+        ]
+      },
+      {
+        "name": "Mozilla Add-ons (AMO)",
+        "group": "Tarayıcı",
+        "status": "Dağıtım",
+        "account": "Mozilla hesabı ile eklenti gönderin.",
+        "payout": "Ücretli hizmetiniz varsa üyelik koşulunu açıklayın. AMO üzerinden satış ödemesi beklemeyin.",
+        "fee": "Lisans ve ödeme giderleri size aittir.",
+        "pack": "Firefox izinlerini kontrol edin. ZIP veya XPI yükleyin. Derlenmiş kod için kaynak ve yeniden derleme talimatı sağlayın.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://www.extensionworkshop.com/documentation/publish/submitting-an-add-on/"
+          }
+        ]
+      },
+      {
+        "name": "Safari Web Extensions (App Store)",
+        "group": "Tarayıcı",
+        "status": "Koşullu",
+        "account": "Apple bireysel üyeliği kullanılabilir.",
+        "payout": "Ücretli kapsayıcı uygulama için Apple banka profilini tamamlayın. Dijital özelliklerde satın alma kurallarını inceleyin.",
+        "fee": "Mevcut Apple üyeliği geçerlidir. Ayrı bir uzantı üyeliği almayın.",
+        "pack": "Safari Web Extension’ı Xcode uygulamasına ekleyin. macOS veya iOS hedefini imzalayın ve App Store Connect’e aktarın.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://developer.apple.com/documentation/safariservices/distributing-your-safari-web-extension"
+          },
+          {
+            "label": "Üyelik",
+            "href": "https://developer.apple.com/help/account/membership/program-enrollment"
+          }
+        ]
+      },
+      {
+        "name": "Opera Add-ons",
+        "group": "Tarayıcı",
+        "status": "Dağıtım",
+        "account": "Opera hesabı ile uzantıyı incelemeye sunun.",
+        "payout": "Ücretli hizmet için harici tahsilat koşullarını doğrulayın.",
+        "fee": "Dağıtım için güncel portal koşullarını inceleyin.",
+        "pack": "Chromium uzantısını Opera’da test edin. ZIP paketini açıklama ve ekran görüntüleriyle gönderin.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://addons.opera.com/developer/"
+          }
+        ]
+      },
+      {
+        "name": "AWS Marketplace",
+        "group": "SaaS",
+        "status": "Uygun değil",
+        "account": "Türkiye, ücretli satıcıların desteklenen yerleşim listesinde görünmüyor. AWS hesabı yeterli olmaz.",
+        "payout": "Uygun yargı bölgesinde satıcı ve USD kabul eden banka şartlarını birlikte inceleyin.",
+        "fee": "Uygunluk sağlanmadan altyapı giderine girmeyin.",
+        "pack": "SaaS için kayıt adresi, müşteri yetkisi ve kullanım ölçümünü bağlayın. Ücretli başvuruyu uygunluk sonrasına bırakın.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://docs.aws.amazon.com/marketplace/latest/userguide/seller-eligibility.html"
+          }
+        ]
+      },
+      {
+        "name": "Microsoft Azure Marketplace",
+        "group": "SaaS",
+        "status": "Uygun değil",
+        "account": "Partner Center ticari pazar kaydı yasal işletme bilgileri ister.",
+        "payout": "Bireysel Windows yayıncısı hesabını ticari pazar ödeme profiliyle karıştırmayın.",
+        "fee": "İşlem yapılan standart tekliflerde hizmet bedeli %3. Özel koşullar değişebilir.",
+        "pack": "SaaS açılış sayfasını ve abonelik API’lerini hazırlayın. Önizleme planını sınayın.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://learn.microsoft.com/en-us/partner-center/marketplace/marketplace-commercial-transaction-capabilities-and-considerations"
+          },
+          {
+            "label": "Hesap açılışı",
+            "href": "https://learn.microsoft.com/azure/marketplace/create-account"
+          }
+        ]
+      },
+      {
+        "name": "Google Cloud Marketplace",
+        "group": "SaaS",
+        "status": "Uygun değil",
+        "account": "Satıcı sözleşmesi ve iş ortağı doğrulaması gerektirir. Mevcut bireysel profil için öncelikli değil.",
+        "payout": "Kuruluş ve ödeme profili onaylanmadan gelir beklemeyin.",
+        "fee": "Bulut kaynak maliyetini gelir paylaşımından ayrı hesaplayın.",
+        "pack": "Producer Portal içinde SaaS ürününü tanımlayın. Hesap eşleme ve yetkilendirme akışını test edin.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://cloud.google.com/terms/marketplace-vendor-agreement?hl=en"
+          }
+        ]
+      },
+      {
+        "name": "Google Workspace Marketplace",
+        "group": "SaaS",
+        "status": "Dağıtım",
+        "account": "Google Cloud projesi üzerinden herkese açık eklenti başvurusu yapın.",
+        "payout": "Listeleme tek başına tahsilat sağlamaz. Harici aboneliği ve fiyatı açıklayın.",
+        "fee": "OAuth kapsamlarına göre ek güvenlik incelemesi gerekebilir.",
+        "pack": "Apps Script veya HTTP eklentisini dağıtın. Marketplace SDK listelemesi ve erişim izinlerini incelemeye gönderin.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://developers.google.com/workspace/marketplace/overview?hl=en"
+          }
+        ]
+      },
+      {
+        "name": "Microsoft AppSource",
+        "group": "SaaS",
+        "status": "Uygun değil",
+        "account": "Microsoft ticari yayıncı doğrulaması gerekir. Azure ile aynı pazar altyapısını kontrol edin.",
+        "payout": "Partner Center satıcı hesabı ve banka profili gerekir.",
+        "fee": "İşlemli tekliflerde standart %3 hizmet bedelini ve istisnaları kontrol edin.",
+        "pack": "Office eklentisi için manifest ve HTTPS uygulaması hazırlayın. Teams paketine manifest ve simgeleri ekleyin.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://learn.microsoft.com/en-gb/legal/marketplace/mpa-faq"
+          },
+          {
+            "label": "Kayıt",
+            "href": "https://learn.microsoft.com/azure/marketplace/create-account"
+          },
+          {
+            "label": "Kesintiler",
+            "href": "https://learn.microsoft.com/en-us/partner-center/marketplace/marketplace-commercial-transaction-capabilities-and-considerations"
+          }
+        ]
+      },
+      {
+        "name": "Slack App Directory",
+        "group": "SaaS",
+        "status": "Dağıtım",
+        "account": "Slack uygulamasını geliştirme alanında kurun. Genel dizin için inceleme gerekir.",
+        "payout": "Ücretli SaaS aboneliği için ayrı tahsilat kurun.",
+        "fee": "Barındırma ve ödeme hizmeti giderlerini ekleyin.",
+        "pack": "Uygulama manifestini oluşturun. OAuth kurulumunu, olay adreslerini ve kaldırma işlemini sınayın.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://docs.slack.dev/app-management/distribution/"
+          }
+        ]
+      },
+      {
+        "name": "Atlassian Marketplace",
+        "group": "SaaS",
+        "status": "Belirsiz",
+        "account": "Marketplace Partner profili açın. Ücretli uygulama şartlarını ayrıca doğrulayın.",
+        "payout": "Paid via Atlassian için Türkiye’de gerçek kişi ödeme kabulünü yazılı sorun.",
+        "fee": "Forge gelir paylaşımını ve teşvik koşullarını satış tarihine göre kontrol edin.",
+        "pack": "Forge manifestini hazırlayın. Üretime dağıtın. Kurulum bağlantısını ve lisans durumlarını test edin.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://developer.atlassian.com/platform/marketplace/become-a-partner/"
+          }
+        ]
+      },
+      {
+        "name": "Shopify App Store",
+        "group": "SaaS",
+        "status": "Koşullu",
+        "account": "Partner hesabı ve App Store kaydı gerekir. Ödeme profili onayını kontrol edin.",
+        "payout": "Türkiye için panelde sunulan ödeme yöntemini ve hesap sahibi eşleşmesini doğrulayın.",
+        "fee": "Hesap başına bir defa 19 USD. Uygun geliştiricilerde toplam ilk 1 milyon USD üzerindeki pay %15. İşlem masrafı ayrıdır.",
+        "pack": "Shopify CLI ile test mağazasına kurun. Yetkileri ve aboneliği sınayın. Dağıtım sürümünü incelemeye gönderin.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://shopify.dev/docs/apps/launch/distribution/revenue-share"
+          }
+        ]
+      },
+      {
+        "name": "Steam",
+        "group": "Oyun",
+        "status": "Koşullu",
+        "account": "İçerik sizin ise Sole Proprietorship seçeneğiyle kendi adınıza başvurun. Sözleşme, banka ve vergi bilgileriniz eşleşmelidir.",
+        "payout": "ABD dışına USD SWIFT ödemesi yapılır. Bankanızın gelen transfer ücretini sorun. 100 USD altında ödeme bekletilebilir.",
+        "fee": "Ürün başına 100 USD. Düzeltilmiş brüt gelir 1.000 USD olduğunda ücret geri kazanılabilir. Satış payı sözleşmededir.",
+        "pack": "Steamworks’te işletim sistemi başına dosya deposu tanımlayın. SteamPipe ile yükleyin. Sayfa ve oynanabilir sürümü incelemeye gönderin. İlk oyunda ücret ödemesi ile yayın arasına en az 30 gün koyun. Yakında sayfasını en az iki hafta açık tutun.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://partner.steamgames.com/doc/gettingstarted/onboarding"
+          },
+          {
+            "label": "Ürün bedeli",
+            "href": "https://partner.steamgames.com/doc/gettingstarted/appfee?l=english&language=english"
+          },
+          {
+            "label": "Ödeme",
+            "href": "https://partner.steamgames.com/doc/finance/payments_salesreporting/faq"
+          },
+          {
+            "label": "Yayın takvimi",
+            "href": "https://partner.steamgames.com/steamdirect"
+          }
+        ]
+      },
+      {
+        "name": "Epic Games Store",
+        "group": "Oyun",
+        "status": "Koşullu",
+        "account": "Developer Portal’da yayıncı, vergi ve ödeme doğrulamasını bitirin.",
+        "payout": "Ödeme sağlayıcısının Türkiye’de kişisel hesabı kabul ettiğini doğrulayın.",
+        "fee": "Ürün başına 100 USD gönderim ücreti. Gelir paylaşımında takvim yılı ve ürün koşullarını kontrol edin.",
+        "pack": "BuildPatchTool ile dosyaları gönderin. Başlatma komutunu, yaş derecesini ve varsa mağazalar arası çok oyunculu desteği sınayın.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://dev.epicgames.com/docs/epic-games-store/get-started/get-started-steps/onboarding?lang=en-US"
+          }
+        ]
+      },
+      {
+        "name": "Itch.io",
+        "group": "Oyun",
+        "status": "Koşullu",
+        "account": "Bireysel üretici sayfası açıp fiyat belirleyebilirsiniz.",
+        "payout": "itch.io tahsilatı seçildiğinde Payoneer seçeneğini inceleyin. Türkiye’de hesabınıza çekimi ve masrafı doğrulayın.",
+        "fee": "Platform payını siz belirlersiniz. Ödeme işleme ve vergi kesintileri ayrıca uygulanabilir.",
+        "pack": "Sistem başına ZIP yükleyin veya butler kullanın. Tarayıcı oyunu için index.html arşivin kökünde olsun.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://itch.io/docs/creators/payments"
+          }
+        ]
+      },
+      {
+        "name": "GOG",
+        "group": "Oyun",
+        "status": "Belirsiz",
+        "account": "Önce oyun önerisi gönderin. Kabul seçicidir.",
+        "payout": "Kişisel sözleşme, Türk banka hesabı ve vade için yazılı teklif isteyin.",
+        "fee": "Gelir paylaşımını kabul sözleşmesinden alın.",
+        "pack": "Çevrimdışı çalışan, kopya korumasız sürüm ve oynanış videosu hazırlayın. Kabul sonrası yükleme talimatını izleyin.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://lp.gog.com/submit-your-game/en"
+          }
+        ]
+      },
+      {
+        "name": "Poki",
+        "group": "Oyun",
+        "status": "Uygun değil",
+        "account": "Standart web oyunu modelinin ana geliri reklamdır.",
+        "payout": "Reklamsız ücretli satış için standart yolu kullanmayın.",
+        "fee": "Özel teklif olmadan bütçeye gelir yazmayın.",
+        "pack": "Başvuru için tarayıcı demosu hazırlanabilir. Web münhasırlığını imzalamadan önce kontrol edin.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://developers.poki.com/guide/how-monetization-works"
+          }
+        ]
+      },
+      {
+        "name": "CrazyGames",
+        "group": "Oyun",
+        "status": "Koşullu",
+        "account": "Ana model reklamdır. Yalnız seçili oyunlarda uygulama içi satışa izin verilir.",
+        "payout": "Xsolla ile satış ve reklamsız yayın için yazılı kabul alın. Türkiye ödeme desteğini ayrıca doğrulayın.",
+        "fee": "Özel anlaşma olmadan gelir tahmini yapmayın.",
+        "pack": "HTML5 oyunu SDK ile bütünleştirin. Tam entegrasyon ve test satın alımı gerekir.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://docs.crazygames.com/requirements/intro/"
+          }
+        ]
+      },
+      {
+        "name": "Discord Activities",
+        "group": "Oyun",
+        "status": "Belirsiz",
+        "account": "Developer Portal hesabı ücretli uygulama yetkisi vermez.",
+        "payout": "Premium Apps ülke listesinde Türkiye ve ödeme sağlayıcısı uygunluğunu doğrulamadan satış planlamayın.",
+        "fee": "İlk 1 milyon USD için belirtilen %15 platform bedeline işlem giderleri eklenebilir.",
+        "pack": "HTTPS uygulamasını Embedded App SDK ile bağlayın. Yetkilendirme ve satın alma haklarını sınayın.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://support-dev.discord.com/hc/en-us/articles/17299902720919-Premium-Apps-Payout"
+          }
+        ]
+      },
+      {
+        "name": "Nintendo eShop",
+        "group": "Oyun",
+        "status": "Koşullu",
+        "account": "Bireysel kayıt mümkündür. Konsol geliştirme erişimi ayrıca onaylanır.",
+        "payout": "Satıcı sözleşmesi ve Türkiye’ye ödeme koşullarını onaydan önce sorun.",
+        "fee": "Geliştirme cihazı ve lisans bedellerini portal teklifinden alın.",
+        "pack": "Proje teklifini gönderin. Kabul sonrası yetkili SDK ile derleyin ve cihaz testini geçin.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://developer.nintendo.com/register/create"
+          }
+        ]
+      },
+      {
+        "name": "PlayStation Store",
+        "group": "Oyun",
+        "status": "Belirsiz",
+        "account": "PlayStation Partners üzerinden proje ve ortaklık başvurusu gerekir.",
+        "payout": "Türkiye’de bireysel yayın ve banka koşullarını başvuru ekibinden doğrulayın.",
+        "fee": "Açık fiyat varsaymayın. Cihaz ve sözleşme koşullarını sorun.",
+        "pack": "Oynanabilir demo ve proje dosyası sunun. Kabul sonrası resmi SDK ve sertifikasyon sürecini kullanın.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://partners.playstation.net/"
+          }
+        ]
+      },
+      {
+        "name": "Xbox Store (ID@Xbox)",
+        "group": "Oyun",
+        "status": "Belirsiz",
+        "account": "ID@Xbox programına oyun önerisi gönderin. Windows mağaza kaydı konsol onayı sağlamaz.",
+        "payout": "Türkiye’de gerçek kişi sözleşmesi ve ödeme yolunu program ekibine sorun.",
+        "fee": "Geliştirme donanımı ve ticari koşulları yazılı alın.",
+        "pack": "Kabulden sonra GDK ile konsol paketi oluşturun. Xbox hizmetlerini ve sertifikasyon testlerini tamamlayın.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://developer.microsoft.com/en-us/games/articles/2023/11/publishing-pathways-id-at-xbox/"
+          }
+        ]
+      },
+      {
+        "name": "Paddle",
+        "group": "Doğrudan satış",
+        "status": "Koşullu",
+        "account": "Gerçek kişi kimlik doğrulaması vardır. Yazılım ve site onayı ayrıca gerekir.",
+        "payout": "Yeniden satıcı olarak müşteri vergilerini yönetebilir. Türkiye’ye ödeme ve para birimini kabul öncesinde doğrulayın.",
+        "fee": "İşlem oranını, sabit bedeli ve döviz maliyetini yazılı alın.",
+        "pack": "Fiyat ve ürün oluşturun. Test ödemesini tamamlayın. İmzalı ödeme bildiriminden sonra lisans üretin.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://www.paddle.com/help/start/account-verification/what-is-identity-verification"
+          }
+        ]
+      },
+      {
+        "name": "Lemon Squeezy",
+        "group": "Doğrudan satış",
+        "status": "Koşullu",
+        "account": "Mağaza açılışı ürün ve kimlik incelemesine bağlıdır.",
+        "payout": "Türkiye banka ödemeleri listesinde yer alır. Kendi IBAN’ınızı doğrulayın.",
+        "fee": "Temel işlem bedeli %5 ve 0,50 USD. Uluslararası kart ve abonelik ek ücretlerini kontrol edin.",
+        "pack": "Dijital dosyayı veya lisans anahtarını tanımlayın. Test modunda ödeme ve iptal akışını deneyin.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://docs.lemonsqueezy.com/help/getting-started/supported-countries"
+          },
+          {
+            "label": "İşlem bedeli",
+            "href": "https://docs.lemonsqueezy.com/help/getting-started/fees"
+          }
+        ]
+      },
+      {
+        "name": "Gumroad",
+        "group": "Doğrudan satış",
+        "status": "Koşullu",
+        "account": "Bireysel üretici olarak kimlik ve vergi formunu tamamlayın.",
+        "payout": "Türkiye için banka transferini seçin. Para birimi ve bekleme süresini ödeme panelinden doğrulayın.",
+        "fee": "Doğrudan satışta %10 ve 0,50 USD. Discover satışlarında %30. Ödeme işleme bedellerini ayrıca kontrol edin.",
+        "pack": "Dosya, lisans ve güncelleme bağlantısını ekleyin. Test alımıyla indirmeyi doğrulayın.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://gumroad.com/help/article/13-getting-paid"
+          },
+          {
+            "label": "Fiyatlar",
+            "href": "https://gumroad.com/pricing"
+          }
+        ]
+      },
+      {
+        "name": "FastSpring",
+        "group": "Doğrudan satış",
+        "status": "Belirsiz",
+        "account": "Yazılım satıcısı başvurusu gerekir. Türkiye’den kişisel kabulü sorun.",
+        "payout": "Ödeme portalında yerel bankaya aktarımı ve masrafları önceden doğrulayın.",
+        "fee": "Teklif alın. Sabit ve yüzdesel kesintileri birlikte sorun.",
+        "pack": "Web mağazası ürününü tanımlayın. Test siparişi, lisans teslimi ve iade bildirimini bağlayın.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://developer.fastspring.com/docs/receive-payouts"
+          }
+        ]
+      },
+      {
+        "name": "JetBrains Marketplace",
+        "group": "Eklenti ve varlık",
+        "status": "Koşullu",
+        "account": "Ücretli eklenti için geliştirici sözleşmesini tamamlayın.",
+        "payout": "Kişisel banka kabulünü ve ödeme eşiğini sözleşmeden doğrulayın.",
+        "fee": "Satıcı payını güncel ücretli eklenti planından alın.",
+        "pack": "Gradle ile ZIP oluşturun. Plugin Verifier çalıştırın. Lisans deneme süresini ve uyumluluğu sınayın.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://plugins.jetbrains.com/docs/marketplace/about-marketplace.html"
+          }
+        ]
+      },
+      {
+        "name": "Visual Studio Marketplace",
+        "group": "Eklenti ve varlık",
+        "status": "Dağıtım",
+        "account": "VS Code için yayıncı profili oluşturun.",
+        "payout": "Ücretli hizmeti açıklayın. Harici lisans satışını ve kullanıcı hesabını ayrıca yönetin.",
+        "fee": "Harici ödeme hizmetini bütçeye ekleyin.",
+        "pack": "vsce package ile VSIX oluşturun. Temiz profilde kurun ve yayıncı hesabından gönderin.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://code.visualstudio.com/api/working-with-extensions/publishing-extension"
+          }
+        ]
+      },
+      {
+        "name": "Unity Asset Store",
+        "group": "Eklenti ve varlık",
+        "status": "Koşullu",
+        "account": "Yayıncı profili açın. Varlıkları satma hakkınızı belgeleyin.",
+        "payout": "Türkiye’de banka yöntemi ve ödeme eşiğini ödeme profilinde doğrulayın.",
+        "fee": "Standart gelir paylaşımında yayıncıya %70 kalır. İadeleri ayrıca izleyin.",
+        "pack": "Asset Store Tools ile örnek sahne, belgeler ve bağımlılıkları paketleyin. Temiz projede deneyin.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://unity.com/legal/provider"
+          }
+        ]
+      },
+      {
+        "name": "Fab",
+        "group": "Eklenti ve varlık",
+        "status": "Koşullu",
+        "account": "Yayıncı ve satıcı kimliği doğrulanır.",
+        "payout": "Ödeme ortağında Türkiye desteğini kontrol edin. Genel eşik 100 USD. Ödeme ay sonundan yaklaşık 30 gün sonradır.",
+        "fee": "Satış gelirinin %88’i yayıncıya ayrılır.",
+        "pack": "Ürün türüne uygun kaynak dosyaları, önizlemeleri ve lisans bilgisini ekleyin. İncelemeye gönderin.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://dev.epicgames.com/documentation/fab/publisher-get-started-in-fab?lang=en-US"
+          }
+        ]
+      },
+      {
+        "name": "Godot Asset Library",
+        "group": "Eklenti ve varlık",
+        "status": "Dağıtım",
+        "account": "Topluluk kütüphanesine açık lisanslı araç gönderebilirsiniz.",
+        "payout": "Ücretsiz varlık dizini doğrudan gelir sağlamaz.",
+        "fee": "Satış komisyonu uygulanacak ücretli işlem yoktur.",
+        "pack": "Eklentiyi addons dizinine yerleştirin. Depo sürümünü, uyumlu Godot sürümünü ve lisansı belirtin.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://docs.godotengine.org/en/stable/community/asset_library/what_is_assetlib.html"
+          }
+        ]
+      },
+      {
+        "name": "CodeCanyon",
+        "group": "Eklenti ve varlık",
+        "status": "Belirsiz",
+        "account": "Envato’nun kod kategorisinde yeni yazar başvurusu aldığını kontrol edin.",
+        "payout": "Kabulden sonra Türkiye için banka yöntemini ve vergi profilini doğrulayın.",
+        "fee": "Yazar ücreti münhasırlığa ve satış hacmine bağlıdır.",
+        "pack": "Kod, kurulum rehberi, lisanslar ve çalışan demo hazırlayın. ZIP dosyasını kategoriye göre düzenleyin.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://help.author.envato.com/hc/en-us/articles/900005349363-Beginner-s-Guide-to-Selling-on-Envato"
+          }
+        ]
+      },
+      {
+        "name": "ThemeForest",
+        "group": "Eklenti ve varlık",
+        "status": "Belirsiz",
+        "account": "Envato tema kategorisinin başvuru durumunu doğrulayın.",
+        "payout": "Yazar hesabında Türkiye ödeme koşullarını kontrol edin.",
+        "fee": "Satış payını ve münhasırlık koşullarını birlikte inceleyin.",
+        "pack": "Kurulabilir tema arşivini belgelerden ayırın. Canlı demoyu ve farklı ekranları test edin.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://help.author.envato.com/hc/en-us/articles/360041052771-Becoming-an-Envato-Author-FAQs"
+          }
+        ]
+      },
+      {
+        "name": "Creative Market",
+        "group": "Eklenti ve varlık",
+        "status": "Belirsiz",
+        "account": "Portföy ile mağaza başvurusu gerekir.",
+        "payout": "Türkiye için banka transferi ve alt limiti destek ekibinden doğrulayın.",
+        "fee": "Mağazaya sunulan komisyon oranını kontrol edin.",
+        "pack": "Tasarım şablonlarını ZIP olarak hazırlayın. Kullanılan yazı tipi ve görsel lisanslarını ekleyin.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://support.creativemarket.com/hc/en-us/articles/201251700-Open-a-Shop-on-Creative-Market"
+          }
+        ]
+      },
+      {
+        "name": "Shopier",
+        "group": "Doğrudan satış",
+        "status": "Uygun",
+        "account": "Bireysel ücretsiz üyelik açılabilir. Ürün kategorisinin satışa uygunluğunu kontrol edin.",
+        "payout": "Kendi banka hesabınızı tanımlayın. Kapatılan siparişler için haftalık çarşamba aktarım takvimini izleyin.",
+        "fee": "Üyelik ücretsizdir. Satış hizmet bedelini ve otomatik teslimat maliyetini panelden kontrol edin.",
+        "pack": "Dijital ürün kaydı oluşturun. Dosya veya lisans teslimini bağlayın. Alıcı bağlantısını deneyin.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://help.shopier.com/help/shopier-nedir"
+          },
+          {
+            "label": "Aktarım",
+            "href": "https://www.shopier.com/index"
+          },
+          {
+            "label": "Teslimat",
+            "href": "https://help.shopier.com/help/dijital-urunleri-musterilerime-otomatik-olarak-nasil-gonderirim"
+          }
+        ]
+      },
+      {
+        "name": "iyzico Link",
+        "group": "Doğrudan satış",
+        "status": "Koşullu",
+        "account": "Bireysel ödeme bağlantısı başvurusu yapın. Yazılım kategorisi için onay isteyin.",
+        "payout": "Kimlik ve IBAN doğrulamasından sonra ödeme vadesini sözleşmeden okuyun.",
+        "fee": "Teklifte işlem komisyonunu ve bloke süresini karşılaştırın.",
+        "pack": "Ödeme bağlantısını ürün sayfasına ekleyin. Ödemeyi panelden doğrulayıp lisansı güvenli biçimde teslim edin.",
+        "links": [
+          {
+            "label": "Resmî kaynak",
+            "href": "https://www.iyzico.com/destek/yardim-merkezi"
+          },
+          {
+            "label": "Bağlantı oluşturma",
+            "href": "https://www.iyzico.com/blog/iyzilink-api-gelistirmesiyle-iyzilinklerin-yonetimi-artik-cok-kolay"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,168 @@
+---
+import KeyboardMode from './KeyboardMode.astro';
+import '@fontsource-variable/outfit';
+import '../../styles/tokens.css';
+import '../../styles/guide.css';
+import type { GuideViewModel } from '../../viewmodels/GuideViewModel';
+
+type Props = Awaited<ReturnType<typeof GuideViewModel.load>>;
+const { title, lead, date, intro, sections, steps, platforms, statuses, groups } = Astro.props;
+const canonical = new URL('/bireysel-yazilim-rehberi/', Astro.site ?? 'https://karacaismail.com');
+---
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={lead} />
+    <link rel="canonical" href={canonical} />
+  </head>
+  <body class="guide">
+    <KeyboardMode />
+    <a class="skip" href="#icerik">İçeriğe geçin</a>
+    <header>
+      <div class="wrap mast">
+        <a href="/" class="home">
+          <svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="13" cy="13" r="12" />
+            <path d="M18 7 15 15 8 19 11 11Z" />
+          </svg>
+          karacaismail.com
+        </a>
+        <span>Güncelleme · {date}</span>
+      </div>
+    </header>
+    <main id="icerik" class="wrap">
+      <div class="hero">
+        <h1>{title}</h1>
+        <p>{lead}</p>
+        <nav aria-label="Rehber bölümleri">
+          <a href="#platformlar">Platformları karşılaştırın</a>
+          <a href="#adimlar">Adımları izleyin</a>
+          <a href="#hesap">Gelirinizi hesaplayın</a>
+          {sections.map((section, index) => <a href={'#konu-' + index}>{section.title}</a>)}
+        </nav>
+      </div>
+      {intro && <section class="intro">
+        <h2>{intro.title}</h2>
+        <ul>{intro.items.map(item => <li>{item}</li>)}</ul>
+        {intro.links.length > 0 && <div class="links">{intro.links.map(link => <a href={link.href}>{link.label}</a>)}</div>}
+      </section>}
+      <section id="adimlar">
+        <h2>Adım adım yayına hazırlık</h2>
+        <p>Bu sayfada tamamladığınız adımları işaretleyebilirsiniz. İşaretler cihazınıza kaydedilmez.</p>
+        <ol class="steps">
+          {steps.map(step => <li><label><input type="checkbox" autocomplete="off" /><span>{step}</span></label></li>)}
+        </ol>
+      </section>
+      <section id="platformlar">
+        <h2>Platformları karşılaştırın</h2>
+        <a class="back" href="#konu-0">Teknik terimleri öğrenin</a>
+        <p>{platforms.length} platformda bireysel hesap, ödeme ve paketleme koşulları</p>
+        <form id="filters" hidden role="search" aria-label="Platform filtreleri">
+          <label>Platform ara<input type="search" id="query" /></label>
+          <fieldset><legend>Durum</legend>
+            <label><input type="radio" name="status" value="" checked />Tümü</label>
+            {statuses.map(s => <label><input type="radio" name="status" value={s} />{s}</label>)}
+          </fieldset>
+          <fieldset><legend>Kategori</legend>
+            <label><input type="radio" name="group" value="" checked />Tümü</label>
+            {groups.map(g => <label><input type="radio" name="group" value={g} />{g}</label>)}
+          </fieldset>
+          <button type="reset">Filtreleri temizle</button>
+          <output id="count" aria-live="polite"></output>
+        </form>
+        <div class="list">
+          {platforms.map(item =>
+            <article data-platform={item.name} data-status={item.status} data-group={item.group}>
+              <div class="identity">
+                <span>{item.group}</span>
+                <h3>{item.name}</h3>
+                <strong class="status">{item.status}</strong>
+              </div>
+              <div>
+                <dl>
+                  <dt>Bireysel hesap</dt><dd>{item.account}</dd>
+                  <dt>Ödeme</dt><dd>{item.payout}</dd>
+                  <dt>Ücret</dt><dd>{item.fee}</dd>
+                  <dt>Paketleme</dt><dd>{item.pack}</dd>
+                </dl>
+                {item.links.length > 0 && <div class="links">{item.links.map(link => <a href={link.href}>{link.label}</a>)}</div>}
+              </div>
+            </article>
+          )}
+        </div>
+        <a class="back" href="#platformlar">Platformların başına dönün</a>
+      </section>
+      <section id="hesap">
+        <h2>Tahmini net gelir</h2>
+        <p>Tüm tutarlar için aynı para birimini ve dönemi kullanın. Vergi ve kur farkı hesaba katılmaz.</p>
+        <p>Satış tutarından komisyonu ve diğer giderleri çıkarın. Giderlere kayıt, araç ve banka ücretlerini ekleyin.</p>
+        <form hidden id="income">
+          <label>Birim fiyat<input id="price" type="number" step="0.01" min="0" required /></label>
+          <label>Satış adedi<input id="units" type="number" min="0" step="1" required /></label>
+          <label>Komisyon (%)<input id="rate" type="number" min="0" max="100" step="0.01" required /></label>
+          <label>Diğer giderler<input id="cost" type="number" step="0.01" min="0" required /></label>
+          <output id="net" for="price units rate cost" aria-live="polite"></output>
+        </form>
+      </section>
+      {sections.map((section, index) =>
+        <section id={'konu-' + index}>
+          <h2>{section.title}</h2>
+          <ul>{section.items.map(item => <li>{item}</li>)}</ul>
+          {section.links.length > 0 && <div class="links">{section.links.map(link => <a href={link.href}>{link.label}</a>)}</div>}
+        </section>
+      )}
+    </main>
+    <footer class="wrap"><a href="#icerik">Başa dönün</a></footer>
+    <script>
+      const filters = document.querySelector<HTMLFormElement>('#filters')!;
+      const cards = Array.from(document.querySelectorAll<HTMLElement>('[data-platform]'));
+      const query = document.querySelector<HTMLInputElement>('#query')!;
+      const count = document.querySelector<HTMLOutputElement>('#count')!;
+      const normalize = (value: string) => value.trim().toLocaleLowerCase('tr').replaceAll('ı', 'i');
+      function filter() {
+        let visible = 0;
+        const term = normalize(query.value);
+        const values = new FormData(filters);
+        const status = values.get('status');
+        const group = values.get('group');
+        for (const card of cards) {
+          const data = card.dataset;
+          card.hidden = !normalize(data.platform ?? '').includes(term) ||
+            (!!group && data.group !== group) ||
+            (!!status && data.status !== status);
+          if (!card.hidden) visible++;
+        }
+        count.value = visible ? visible + ' platform gösteriliyor.' : 'Eşleşme bulunamadı. Filtreleri temizleyin veya aramayı değiştirin.';
+      }
+      filters.addEventListener('input', filter);
+      filters.addEventListener('reset', () => requestAnimationFrame(filter));
+      filters.addEventListener('submit', event => event.preventDefault());
+      filter();
+      filters.hidden = false;
+
+      const form = document.querySelector<HTMLFormElement>('#income')!;
+      const result = document.querySelector<HTMLOutputElement>('#net')!;
+      const fields = Array.from(form.querySelectorAll('input'));
+      const money = new Intl.NumberFormat('tr-TR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      function calculate() {
+        const [price, units, rate, cost] = fields.map(field => field.valueAsNumber);
+        const sales = price * units;
+        const fees = sales * (rate / 100) + cost;
+        if (rate > 100 || rate < 0) result.value = 'Komisyonu 0 ile 100 arasında girin.';
+        else if (fields.some(field => field.validity.badInput)) result.value = 'Geçerli bir sayı girin.';
+        else if (fields.some(field => field.validity.rangeUnderflow)) result.value = 'Negatif değer girmeyin.';
+        else if (fields.some(field => field.validity.stepMismatch)) result.value = 'Satış adedini tam sayı, diğer değerleri en fazla iki ondalık basamakla girin.';
+        else if (fields.some(field => !field.value)) result.value = 'Tüm alanları doldurun. Gideriniz yoksa 0 girin.';
+        else if (!Number.isFinite(sales - fees)) result.value = 'Daha küçük değerler girin.';
+        else result.value = 'Satış ' + money.format(sales) + ' · Toplam maliyet ' + money.format(fees) + ' · Vergi öncesi net gelir ' + money.format(sales - fees);
+      }
+      form.addEventListener('input', calculate);
+      form.addEventListener('submit', event => event.preventDefault());
+      calculate();
+      form.hidden = false;
+    </script>
+  </body>
+</html>

@@ -1,0 +1,7 @@
+---
+import Guide from '../views/components/Guide.astro';
+import { GuideViewModel } from '../viewmodels/GuideViewModel';
+
+const guide = await GuideViewModel.load();
+---
+<Guide {...guide} />

@@ -1,0 +1,146 @@
+.guide {
+  --surface: #11171d;
+  --edge: #36434a;
+  --space: clamp(1rem, 3vw, 2rem);
+  --guide-contrast-focus: 2px;
+  --guide-text: 1.125rem;
+  --guide-small: 1rem;
+  --guide-lead: 1.25rem;
+  --guide-title: clamp(2rem, 5vw, 3.75rem);
+  --guide-heading: clamp(1.5rem, 3vw, 2.25rem);
+  --guide-subheading: 1.4rem;
+  --guide-title-width: 29ch;
+  --guide-measure: 75ch;
+  --guide-container: 68rem;
+  --guide-line: 1.58;
+  --guide-tight: 1.14;
+  --guide-tracking: -.025em;
+  --guide-regular: 400;
+  --guide-semibold: 600;
+  --guide-bold: 650;
+  --guide-space-1: .25rem;
+  --guide-space-2: .5rem;
+  --guide-space-3: .75rem;
+  --guide-space-4: 1rem;
+  --guide-space-5: 1.25rem;
+  --guide-space-6: 1.5rem;
+  --guide-space-7: 1.75rem;
+  --guide-space-8: 2rem;
+  --guide-section: clamp(2rem, 5vw, 3.5rem);
+  --guide-opening: clamp(2rem, 6vw, 4.5rem);
+  --guide-radius: .5rem;
+  --guide-control-radius: .3rem;
+  --guide-rule: 1px solid var(--edge);
+  --guide-control-border: 1px solid var(--c-bone-dim);
+  --guide-focus: 3px;
+  --guide-offset: .25em;
+  --guide-target: 2.75rem;
+  --guide-check: 1.2rem;
+  --guide-field: 13rem;
+  --guide-term: 8rem;
+  margin: 0;
+  background: var(--c-ink);
+  color: var(--c-bone);
+  color-scheme: dark;
+  font: var(--guide-regular) var(--guide-text)/var(--guide-line) var(--font-body);
+  overflow-wrap: anywhere;
+  accent-color: var(--c-tide);
+}
+.guide *, .guide *::before, .guide *::after { box-sizing: border-box; min-inline-size: 0; }
+.guide [hidden] { display: none; }
+.guide .wrap { inline-size: min(var(--guide-container), 100% - 2 * var(--space)); margin-inline: auto; }
+.guide :is(h1,h2,h3,p,dl,dd,ul,ol,fieldset) { margin: 0; }
+.guide :is(h1,h2,h3) { line-height: var(--guide-tight); letter-spacing: var(--guide-tracking); text-wrap: balance; }
+.guide h1 { font-size: var(--guide-title); max-width: var(--guide-title-width); font-weight: var(--guide-bold); }
+.guide h2 { font-size: var(--guide-heading); }
+.guide h3 { font-size: var(--guide-subheading); margin-block: var(--guide-space-1) var(--guide-space-3); }
+.guide p, .guide li { max-width: var(--guide-measure); }
+.guide a { color: var(--c-tide); text-decoration: underline; text-underline-offset: var(--guide-offset); }
+.guide a:hover { color: var(--c-bone); }
+[data-klavye] .guide :is(a,button,input):focus-visible {
+  outline: none;
+  box-shadow: inset 0 calc(-1 * var(--guide-focus)) var(--c-ember);
+}
+@media (scripting: enabled) {
+  html:not([data-klavye]) .guide :is(a,button,input):focus { outline: none; }
+}
+@media (scripting: none) {
+  .guide :is(a,button,input):focus-visible {
+    outline: none;
+    box-shadow: inset 0 calc(-1 * var(--guide-focus)) var(--c-ember);
+  }
+}
+@media (forced-colors: active) {
+  [data-klavye] .guide :is(a,button,input):focus-visible { box-shadow: none; outline: var(--guide-contrast-focus) solid CanvasText; outline-offset: var(--guide-focus); }
+}
+@media (scripting: none) and (forced-colors: active) {
+  .guide :is(a,button,input):focus-visible { box-shadow: none; outline: var(--guide-contrast-focus) solid CanvasText; }
+}
+.guide .skip { position: absolute; inset: var(--guide-space-2) auto auto var(--guide-space-2); transform: translateY(-160%); background: var(--surface); padding: var(--guide-space-4); }
+.guide .skip:focus-visible { transform: none; }
+.guide header, .guide article, .guide .steps li { border-block-end: var(--guide-rule); }
+.guide .mast, .guide .home, .guide nav, .guide .links {
+  display: flex; flex-wrap: wrap; align-items: center; gap: var(--guide-space-2) var(--guide-space-5);
+}
+.guide .mast { justify-content: space-between; padding-block: var(--guide-space-4); color: var(--c-bone-dim); font-size: var(--guide-small); }
+.guide .home { color: var(--c-bone); gap: var(--guide-space-2); font-weight: var(--guide-semibold); }
+.guide .home svg { color: var(--c-ember); }
+.guide .hero { padding-block: var(--guide-opening) var(--guide-space-8); }
+.guide .hero p { margin-block: var(--guide-space-5); color: var(--c-bone-dim); font-size: var(--guide-lead); }
+.guide :is(nav,.links) a, .guide .home, .guide .back, .guide footer a { display: inline-flex; align-items: center; min-height: var(--guide-target); max-width: 100%; }
+.guide section[id], .guide main[id] { scroll-margin-block-start: var(--guide-space-4); }
+.guide section, .guide footer { padding-block: var(--guide-section); border-block-start: var(--guide-rule); }
+.guide section > * + * { margin-block-start: var(--guide-space-4); }
+.guide .intro, .guide form { padding: var(--space); background: var(--surface); border-radius: var(--guide-radius); }
+.guide .intro, .guide form { border: 0; }
+.guide .intro + section { border: 0; }
+.guide ul, .guide ol { padding-inline-start: var(--guide-space-6); }
+.guide li::marker { color: var(--c-ember); font-weight: var(--guide-bold); }
+.guide ul li + li { margin-block-start: var(--guide-space-3); }
+.guide .steps label, .guide fieldset label { display: flex; align-items: baseline; gap: var(--guide-space-3); padding: var(--guide-space-3) var(--guide-space-1); cursor: pointer; }
+.guide input:is([type=checkbox],[type=radio]) { flex: 0 0 auto; margin: 0; width: var(--guide-check); height: var(--guide-check); cursor: pointer; }
+.guide input:checked + span { color: var(--c-bone-dim); text-decoration: line-through; }
+.guide form { display: grid; gap: var(--guide-space-4); font-size: var(--guide-small); }
+.guide fieldset { display: flex; flex-wrap: wrap; gap: 0 var(--guide-space-4); padding: 0; border: 0; }
+.guide fieldset label { align-items: center; min-height: var(--guide-target); padding-block: var(--guide-space-2); }
+.guide legend, .guide form > label { font-weight: var(--guide-semibold); padding: 0; }
+.guide input:is([type=number],[type=search]), .guide button {
+  display: block; min-height: var(--guide-target); width: 100%; margin-top: var(--guide-space-1);
+  padding: var(--guide-space-2) var(--guide-space-3); border: var(--guide-control-border);
+  border-radius: var(--guide-control-radius); font: inherit; background: var(--c-ink); color: var(--c-bone);
+}
+.guide button { cursor: pointer; color: var(--c-tide); border-color: currentColor; margin: 0; width: fit-content; max-width: 100%; white-space: normal; }
+.guide button:hover { color: var(--c-bone); }
+.guide output { grid-column: 1/-1; color: var(--c-tide); font-size: var(--guide-text); }
+.guide article { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,3fr); gap: var(--space); padding-block: var(--guide-space-7); }
+.guide .identity span, .guide dt { color: var(--c-bone-dim); font-size: var(--guide-small); }
+.guide .status { color: var(--c-bone); font-weight: var(--guide-semibold); font-size: var(--guide-small); }
+.guide [data-status="Uygun"] .status { color: var(--c-tide); }
+.guide :is([data-status="Koşullu"],[data-status="Belirsiz"]) .status { color: var(--c-ember); }
+.guide dl { display: grid; grid-template-columns: var(--guide-term) 1fr; gap: var(--guide-space-3) var(--guide-space-4); align-items: baseline; }
+.guide article .links { margin-top: var(--guide-space-2); font-size: var(--guide-small); }
+.guide #income { grid-template-columns: repeat(auto-fit,minmax(min(100%,var(--guide-field)),1fr)); }
+@media (max-width: 46rem) {
+  .guide article, .guide dl { grid-template-columns: 1fr; }
+  .guide dl { gap: var(--guide-space-1); }
+  .guide dd + dt { margin-top: var(--guide-space-2); }
+  .guide nav { flex-direction: column; align-items: flex-start; }
+}
+@media print {
+  .guide {
+    --c-ink: white; --c-bone: black; --surface: white; --c-bone-dim: #333;
+    --edge: #888; --c-tide: #064455; --c-ember: #762f09;
+    color-scheme: light; font-size: var(--guide-small);
+  }
+  .guide .wrap { width: 100%; }
+  .guide nav, .guide .back, .guide footer, .guide #filters, @media (scripting: none) and (forced-colors: active) {
+  .guide :is(a,button,input):focus-visible { box-shadow: none; outline: var(--guide-contrast-focus) solid CanvasText; }
+}
+.guide .skip { display: none; }
+  .guide article[hidden] { display: grid; }
+  .guide article, .guide li, .guide form { break-inside: avoid; }
+  .guide :is(h1,h2,h3) { break-after: avoid; }
+  .guide section, .guide article, .guide .hero { padding-block: var(--guide-space-4); }
+  .guide .links a { display: inline; }
+  .guide .links a::after { content: " (" attr(href) ")"; }
+}
