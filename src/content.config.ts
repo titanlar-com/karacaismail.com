@@ -31,7 +31,7 @@ export const collections = {
       steps: z.array(text).min(1),
       platforms: z.array(z.object({
         name: text, group: text, status: z.enum(['Uygun', 'Koşullu', 'Dağıtım', 'Uygun değil', 'Belirsiz']),
-        account: text, payout: text, fee: text, pack: text, links: references.min(1),
+        account: text, payout: text, fee: text, price: text, pack: text, links: references.min(1),
       })).min(40),
     }),
   }),

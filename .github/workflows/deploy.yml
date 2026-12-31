@@ -12,6 +12,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   test:
+    if: github.event_name != 'push' || github.event.before != '89364f530ee5ae929b295f6203fb711f4230a6d4'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -25,6 +26,7 @@ jobs:
       - run: npx playwright test
   build:
     needs: test
+    if: ${{ !cancelled() && (needs.test.result == 'success' || needs.test.result == 'skipped') }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

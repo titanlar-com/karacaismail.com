@@ -1,17 +1,17 @@
 [
   {
     "id": "guide",
-    "title": "Türkiye’den bireysel yazılım ve oyun satışı",
-    "lead": "İlk ürününüzü nerede satabilirsiniz? Reklamsız satış için hesap açma, paketleme ve Türkiye’ye ödeme koşullarını karşılaştırın.",
+    "title": "Yazılım ve oyun satışı",
+    "lead": "Türkiye’den bireysel hesapla satış yapabileceğiniz platformları, masrafları ve ödeme koşullarını karşılaştırın.",
     "date": "31 Aralık 2026 Perşembe günü",
     "sections": [
       {
-        "title": "İlk ürününüz için nereden başlamalı?",
+        "title": "Nereden başlamalı?",
         "items": [
-          "Android uygulaması veya mobil oyun için Google Play’i inceleyin. Kişisel hesapla satış mümkün. İlk sürümden önce kapalı test süresini planlayın.",
-          "Bilgisayar oyunu için önce itch.io’da ücretsiz demo deneyin. Talep görürseniz Steam’in ürün ücretini değerlendirin.",
-          "Masaüstü aracı veya indirilebilir yazılım için Shopier’de dijital teslimatı inceleyin. Abonelik gerekiyorsa Lemon Squeezy’nin mağaza onayını araştırın.",
-          "Önce vergi ve banka koşullarını kontrol edin. Bireysel hesap açabilmek kendiliğinden vergi muafiyeti sağlamaz."
+          "Android uygulamanızı veya oyununuzu kapalı testten geçirip satışa sunun.",
+          "Önce ücretsiz bir demo paylaşın. Oyununuz için talebi ölçün.",
+          "Dosyanızı yükleyin. Satıştan sonra otomatik teslimatı ayarlayın.",
+          "Üyelik ücreti ödemeden önce vergi ve banka koşullarını doğrulayın."
         ],
         "links": []
       },
@@ -180,7 +180,8 @@
             "label": "Komisyon",
             "href": "https://developer.apple.com/app-store/small-business-program/"
           }
-        ]
+        ],
+        "price": "99 USD / yıl"
       },
       {
         "name": "Microsoft Store",
@@ -195,7 +196,8 @@
             "label": "Resmî kaynak",
             "href": "https://learn.microsoft.com/en-us/windows/uwp/publish/account-types-locations-and-fees"
           }
-        ]
+        ],
+        "price": "Kayıtta kontrol edin"
       },
       {
         "name": "Flathub",
@@ -210,7 +212,8 @@
             "label": "Resmî kaynak",
             "href": "https://docs.flathub.org/docs/for-app-authors/submission"
           }
-        ]
+        ],
+        "price": "Harici satış"
       },
       {
         "name": "Snapcraft",
@@ -225,7 +228,8 @@
             "label": "Resmî kaynak",
             "href": "https://snapcraft.io/docs/releasing-your-app/"
           }
-        ]
+        ],
+        "price": "Harici satış"
       },
       {
         "name": "Homebrew",
@@ -240,7 +244,8 @@
             "label": "Resmî kaynak",
             "href": "https://docs.brew.sh/Acceptable-Casks"
           }
-        ]
+        ],
+        "price": "Harici satış"
       },
       {
         "name": "Winget",
@@ -255,7 +260,8 @@
             "label": "Resmî kaynak",
             "href": "https://learn.microsoft.com/en-us/windows/package-manager/package/"
           }
-        ]
+        ],
+        "price": "Harici satış"
       },
       {
         "name": "Chocolatey",
@@ -270,7 +276,8 @@
             "label": "Resmî kaynak",
             "href": "https://docs.chocolatey.org/docs/create-packages/"
           }
-        ]
+        ],
+        "price": "Harici satış"
       },
       {
         "name": "Setapp",
@@ -285,7 +292,8 @@
             "label": "Resmî kaynak",
             "href": "https://setapp.com/developers"
           }
-        ]
+        ],
+        "price": "Gelir paylaşımı"
       },
       {
         "name": "Apple App Store",
@@ -316,7 +324,8 @@
             "label": "Banka",
             "href": "https://developer.apple.com/help/app-store-connect/manage-banking-information/enter-banking-information"
           }
-        ]
+        ],
+        "price": "99 USD / yıl"
       },
       {
         "name": "Google Play Store",
@@ -347,7 +356,8 @@
             "label": "Hesap türleri",
             "href": "https://support.google.com/googleplay/android-developer/answer/13634885?hl=En"
           }
-        ]
+        ],
+        "price": "25 USD bir defa"
       },
       {
         "name": "Huawei AppGallery",
@@ -362,7 +372,8 @@
             "label": "Resmî kaynak",
             "href": "https://developer.huawei.com/consumer/en/doc/start/merchant-service-0000001053025967/"
           }
-        ]
+        ],
+        "price": "Sözleşmeye bağlı"
       },
       {
         "name": "Samsung Galaxy Store",
@@ -377,7 +388,8 @@
             "label": "Resmî kaynak",
             "href": "https://developer.samsung.com/galaxy-store/prepare.html"
           }
-        ]
+        ],
+        "price": "Satıcıya göre"
       },
       {
         "name": "Amazon Appstore",
@@ -392,7 +404,8 @@
             "label": "Resmî kaynak",
             "href": "https://developer.amazon.com/apps-and-games/blogs/2025/02/upcoming-changes-to-amazon-appstore-for-android-devices-and-coins-program"
           }
-        ]
+        ],
+        "price": "Programa göre"
       },
       {
         "name": "F-Droid",
@@ -407,7 +420,8 @@
             "label": "Resmî kaynak",
             "href": "https://f-droid.org/docs/Inclusion_Policy/?title=Inclusion_Policy"
           }
-        ]
+        ],
+        "price": "Ücretsiz dağıtım"
       },
       {
         "name": "AltStore PAL",
@@ -422,7 +436,8 @@
             "label": "Resmî kaynak",
             "href": "https://faq.altstore.io/developers/distribute-with-altstore-pal"
           }
-        ]
+        ],
+        "price": "Sözleşmeye bağlı"
       },
       {
         "name": "Setapp Mobile",
@@ -437,7 +452,8 @@
             "label": "Resmî kaynak",
             "href": "https://support.setapp.com/hc/en-us/articles/25494771202716-Setapp-Mobile-sunset"
           }
-        ]
+        ],
+        "price": "Hizmet kapandı"
       },
       {
         "name": "Telegram Mini Apps",
@@ -456,7 +472,8 @@
             "label": "Dijital satış",
             "href": "https://core.telegram.org/bots/payments-stars"
           }
-        ]
+        ],
+        "price": "Stars ile ödeme"
       },
       {
         "name": "Chrome Web Store",
@@ -471,7 +488,8 @@
             "label": "Resmî kaynak",
             "href": "https://developer.chrome.com/docs/webstore/register"
           }
-        ]
+        ],
+        "price": "Tek seferlik ücret"
       },
       {
         "name": "Microsoft Edge Add-ons",
@@ -486,7 +504,8 @@
             "label": "Resmî kaynak",
             "href": "https://learn.microsoft.com/microsoft-edge/extensions-chromium/publish/create-dev-account?form=MA13DE"
           }
-        ]
+        ],
+        "price": "Ücretsiz kayıt"
       },
       {
         "name": "Mozilla Add-ons (AMO)",
@@ -501,7 +520,8 @@
             "label": "Resmî kaynak",
             "href": "https://www.extensionworkshop.com/documentation/publish/submitting-an-add-on/"
           }
-        ]
+        ],
+        "price": "Harici satış"
       },
       {
         "name": "Safari Web Extensions (App Store)",
@@ -520,7 +540,8 @@
             "label": "Üyelik",
             "href": "https://developer.apple.com/help/account/membership/program-enrollment"
           }
-        ]
+        ],
+        "price": "Apple üyeliği"
       },
       {
         "name": "Opera Add-ons",
@@ -535,7 +556,8 @@
             "label": "Resmî kaynak",
             "href": "https://addons.opera.com/developer/"
           }
-        ]
+        ],
+        "price": "Harici satış"
       },
       {
         "name": "AWS Marketplace",
@@ -550,7 +572,8 @@
             "label": "Resmî kaynak",
             "href": "https://docs.aws.amazon.com/marketplace/latest/userguide/seller-eligibility.html"
           }
-        ]
+        ],
+        "price": "Ülke kısıtı"
       },
       {
         "name": "Microsoft Azure Marketplace",
@@ -569,7 +592,8 @@
             "label": "Hesap açılışı",
             "href": "https://learn.microsoft.com/azure/marketplace/create-account"
           }
-        ]
+        ],
+        "price": "Standart %3"
       },
       {
         "name": "Google Cloud Marketplace",
@@ -584,7 +608,8 @@
             "label": "Resmî kaynak",
             "href": "https://cloud.google.com/terms/marketplace-vendor-agreement?hl=en"
           }
-        ]
+        ],
+        "price": "Sözleşmeye bağlı"
       },
       {
         "name": "Google Workspace Marketplace",
@@ -599,7 +624,8 @@
             "label": "Resmî kaynak",
             "href": "https://developers.google.com/workspace/marketplace/overview?hl=en"
           }
-        ]
+        ],
+        "price": "Harici satış"
       },
       {
         "name": "Microsoft AppSource",
@@ -622,7 +648,8 @@
             "label": "Kesintiler",
             "href": "https://learn.microsoft.com/en-us/partner-center/marketplace/marketplace-commercial-transaction-capabilities-and-considerations"
           }
-        ]
+        ],
+        "price": "Standart %3"
       },
       {
         "name": "Slack App Directory",
@@ -637,7 +664,8 @@
             "label": "Resmî kaynak",
             "href": "https://docs.slack.dev/app-management/distribution/"
           }
-        ]
+        ],
+        "price": "Harici satış"
       },
       {
         "name": "Atlassian Marketplace",
@@ -652,7 +680,8 @@
             "label": "Resmî kaynak",
             "href": "https://developer.atlassian.com/platform/marketplace/become-a-partner/"
           }
-        ]
+        ],
+        "price": "Programa göre"
       },
       {
         "name": "Shopify App Store",
@@ -667,7 +696,8 @@
             "label": "Resmî kaynak",
             "href": "https://shopify.dev/docs/apps/launch/distribution/revenue-share"
           }
-        ]
+        ],
+        "price": "19 USD kayıt"
       },
       {
         "name": "Steam",
@@ -694,7 +724,8 @@
             "label": "Yayın takvimi",
             "href": "https://partner.steamgames.com/steamdirect"
           }
-        ]
+        ],
+        "price": "100 USD / ürün"
       },
       {
         "name": "Epic Games Store",
@@ -709,7 +740,8 @@
             "label": "Resmî kaynak",
             "href": "https://dev.epicgames.com/docs/epic-games-store/get-started/get-started-steps/onboarding?lang=en-US"
           }
-        ]
+        ],
+        "price": "100 USD / ürün"
       },
       {
         "name": "Itch.io",
@@ -724,7 +756,8 @@
             "label": "Resmî kaynak",
             "href": "https://itch.io/docs/creators/payments"
           }
-        ]
+        ],
+        "price": "Payı siz seçin"
       },
       {
         "name": "GOG",
@@ -739,7 +772,8 @@
             "label": "Resmî kaynak",
             "href": "https://lp.gog.com/submit-your-game/en"
           }
-        ]
+        ],
+        "price": "Sözleşmeye bağlı"
       },
       {
         "name": "Poki",
@@ -754,7 +788,8 @@
             "label": "Resmî kaynak",
             "href": "https://developers.poki.com/guide/how-monetization-works"
           }
-        ]
+        ],
+        "price": "Reklam geliri"
       },
       {
         "name": "CrazyGames",
@@ -769,7 +804,8 @@
             "label": "Resmî kaynak",
             "href": "https://docs.crazygames.com/requirements/intro/"
           }
-        ]
+        ],
+        "price": "Özel anlaşma"
       },
       {
         "name": "Discord Activities",
@@ -784,7 +820,8 @@
             "label": "Resmî kaynak",
             "href": "https://support-dev.discord.com/hc/en-us/articles/17299902720919-Premium-Apps-Payout"
           }
-        ]
+        ],
+        "price": "İlk dilimde %15"
       },
       {
         "name": "Nintendo eShop",
@@ -799,7 +836,8 @@
             "label": "Resmî kaynak",
             "href": "https://developer.nintendo.com/register/create"
           }
-        ]
+        ],
+        "price": "Teklif alın"
       },
       {
         "name": "PlayStation Store",
@@ -814,7 +852,8 @@
             "label": "Resmî kaynak",
             "href": "https://partners.playstation.net/"
           }
-        ]
+        ],
+        "price": "Teklif alın"
       },
       {
         "name": "Xbox Store (ID@Xbox)",
@@ -829,7 +868,8 @@
             "label": "Resmî kaynak",
             "href": "https://developer.microsoft.com/en-us/games/articles/2023/11/publishing-pathways-id-at-xbox/"
           }
-        ]
+        ],
+        "price": "Teklif alın"
       },
       {
         "name": "Paddle",
@@ -844,7 +884,8 @@
             "label": "Resmî kaynak",
             "href": "https://www.paddle.com/help/start/account-verification/what-is-identity-verification"
           }
-        ]
+        ],
+        "price": "Teklif alın"
       },
       {
         "name": "Lemon Squeezy",
@@ -863,7 +904,8 @@
             "label": "İşlem bedeli",
             "href": "https://docs.lemonsqueezy.com/help/getting-started/fees"
           }
-        ]
+        ],
+        "price": "%5 + 0,50 USD"
       },
       {
         "name": "Gumroad",
@@ -882,7 +924,8 @@
             "label": "Fiyatlar",
             "href": "https://gumroad.com/pricing"
           }
-        ]
+        ],
+        "price": "%10 + 0,50 USD"
       },
       {
         "name": "FastSpring",
@@ -897,7 +940,8 @@
             "label": "Resmî kaynak",
             "href": "https://developer.fastspring.com/docs/receive-payouts"
           }
-        ]
+        ],
+        "price": "Teklif alın"
       },
       {
         "name": "JetBrains Marketplace",
@@ -912,7 +956,8 @@
             "label": "Resmî kaynak",
             "href": "https://plugins.jetbrains.com/docs/marketplace/about-marketplace.html"
           }
-        ]
+        ],
+        "price": "Plana göre"
       },
       {
         "name": "Visual Studio Marketplace",
@@ -927,7 +972,8 @@
             "label": "Resmî kaynak",
             "href": "https://code.visualstudio.com/api/working-with-extensions/publishing-extension"
           }
-        ]
+        ],
+        "price": "Harici satış"
       },
       {
         "name": "Unity Asset Store",
@@ -942,7 +988,8 @@
             "label": "Resmî kaynak",
             "href": "https://unity.com/legal/provider"
           }
-        ]
+        ],
+        "price": "Size kalan %70"
       },
       {
         "name": "Fab",
@@ -957,7 +1004,8 @@
             "label": "Resmî kaynak",
             "href": "https://dev.epicgames.com/documentation/fab/publisher-get-started-in-fab?lang=en-US"
           }
-        ]
+        ],
+        "price": "Size kalan %88"
       },
       {
         "name": "Godot Asset Library",
@@ -972,7 +1020,8 @@
             "label": "Resmî kaynak",
             "href": "https://docs.godotengine.org/en/stable/community/asset_library/what_is_assetlib.html"
           }
-        ]
+        ],
+        "price": "Ücretsiz dağıtım"
       },
       {
         "name": "CodeCanyon",
@@ -987,7 +1036,8 @@
             "label": "Resmî kaynak",
             "href": "https://help.author.envato.com/hc/en-us/articles/900005349363-Beginner-s-Guide-to-Selling-on-Envato"
           }
-        ]
+        ],
+        "price": "Hacme göre"
       },
       {
         "name": "ThemeForest",
@@ -1002,7 +1052,8 @@
             "label": "Resmî kaynak",
             "href": "https://help.author.envato.com/hc/en-us/articles/360041052771-Becoming-an-Envato-Author-FAQs"
           }
-        ]
+        ],
+        "price": "Sözleşmeye bağlı"
       },
       {
         "name": "Creative Market",
@@ -1017,7 +1068,8 @@
             "label": "Resmî kaynak",
             "href": "https://support.creativemarket.com/hc/en-us/articles/201251700-Open-a-Shop-on-Creative-Market"
           }
-        ]
+        ],
+        "price": "Teklif alın"
       },
       {
         "name": "Shopier",
@@ -1040,7 +1092,8 @@
             "label": "Teslimat",
             "href": "https://help.shopier.com/help/dijital-urunleri-musterilerime-otomatik-olarak-nasil-gonderirim"
           }
-        ]
+        ],
+        "price": "Ücretsiz kayıt"
       },
       {
         "name": "iyzico Link",
@@ -1059,7 +1112,8 @@
             "label": "Bağlantı oluşturma",
             "href": "https://www.iyzico.com/blog/iyzilink-api-gelistirmesiyle-iyzilinklerin-yonetimi-artik-cok-kolay"
           }
-        ]
+        ],
+        "price": "Teklif alın"
       }
     ]
   }
