@@ -13,12 +13,26 @@ function display(value: number) {
   return value !== 0 && Math.abs(value) < 0.0001 ? small.format(value) : format.format(value)
 }
 
+// Keep discrete counts exact at decimal boundaries (4.2 / 0.7, 100 × 1.15).
+function fraction(value:number) {
+  const [digits, exponent='0'] = String(value).split('e')
+  const [whole, part=''] = digits.split('.')
+  const power = Number(exponent)-part.length
+  return [BigInt(whole+part)*10n**BigInt(Math.max(power,0)),10n**BigInt(Math.max(-power,0))]
+}
+
 function calculate(op: Calculation['op'], a: number, b: number) {
+  if(!Number.isFinite(a)||!Number.isFinite(b)||a<=0||b<=0) return NaN
   switch (op) {
     case 'multiply': return a * b
     case 'minus': return a - b
-    case 'ceil': return Math.ceil(a / b)
-    case 'floor': return Math.floor(a * b)
+    case 'ceil':
+    case 'floor': {
+      const [x,m]=fraction(a)
+      const [y,n]=fraction(b)
+      const count=op==='ceil' ? (x*n+m*y-1n)/(m*y) : (x*y)/(m*n)
+      return count>BigInt(Number.MAX_SAFE_INTEGER)?NaN:Number(count)
+    }
     case 'hours': return a * b / 60
     case 'months': return a * 12 / b
     case 'ratio': return a / b

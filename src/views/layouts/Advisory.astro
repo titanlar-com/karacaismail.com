@@ -55,7 +55,7 @@ const { data } = vm
        <section class="wrap cover">
         <div class="hero-copy">
           <p class="label">{data.company}</p>
-          <h1>{data.headline.split(' ve ')[0]}<br/>ve kurumsal<br/><em>dönüşüm.</em></h1>
+          <h1>{vm.headline[0]} <br/>{vm.headline[1]} <br/><em>{vm.headline[2]}</em></h1>
           <p class="intro">{data.intro}</p>
           <a class="action" href="#hizmetler">Hizmetleri keşfedin <span aria-hidden="true">↓</span></a>
         </div>

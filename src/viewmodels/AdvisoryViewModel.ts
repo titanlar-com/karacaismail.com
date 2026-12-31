@@ -15,6 +15,11 @@ export class AdvisoryViewModel {
     return new AdvisoryViewModel(advisory,profile,articles,desks,service,desk,article)
   }
   get data() { return this.advisory.content }
+  get headline(){
+    const [opening, end]=this.data.headline.split(' ve ')
+    const last=end.lastIndexOf(' ')
+    return [opening,'ve '+end.slice(0,last),end.slice(last+1)]
+  }
   get services() { return this.advisory.services }
   get subject(){return this.article?.row.title??this.desk?.title??this.service?.title}
   get home(){return !this.desk&&!this.service}

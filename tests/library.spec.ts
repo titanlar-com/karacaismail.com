@@ -42,3 +42,19 @@ test('dar ekranda menü klavyeyle açılır, Escape odağı geri verir',async({p
  await page.evaluate(()=>document.documentElement.style.fontSize='200%')
  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(320)
 })
+test('tam sayı sınırında ondalık yuvarlama bir adet sapmaz',async({page})=>{
+ for(const [slug,first,second,expected] of [
+   ['buyume-stratejisi','4.2','0.7','6 sipariş'],
+   ['operasyon-ve-tedarik','100','1.15','115 adet'],
+   ['operasyon-ve-tedarik','100','1.1499','114 adet'],
+   ['operasyon-ve-tedarik','100','1.1501','115 adet'],
+   ['buyume-stratejisi','4.1999','0.7','6 sipariş'],
+   ['fiyat-ve-satis','4.2001','0.7','7 adet']
+ ]){
+   await page.goto('/araclar/'+slug)
+   await page.locator('astro-island[component-export="Calculator"]:not([ssr])').waitFor()
+   await page.getByRole('spinbutton').first().fill(first)
+   await page.getByRole('spinbutton').last().fill(second)
+   await expect(page.locator('output')).toContainText('Sonuç · '+expected)
+ }
+})
