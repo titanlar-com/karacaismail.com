@@ -27,6 +27,9 @@ const row=article?.row
    <div class="columns"><dt>Kararın kapsamı</dt><dd>{service.scope}</dd></div>
    <div class="columns"><dt>İnceleme</dt><dd>{service.work}</dd></div>
    <div class="columns"><dt>Çalışma lideri</dt><dd><a href="/profil/ismail-karaca">{data.name} ↗</a></dd></div>
+   {vm.experience.length>0&&<div class="columns"><dt>İlgili mesleki deneyim</dt><dd>
+    {vm.experience.map(item=><p><a href={item.path}>{item.row.title} ↗</a></p>)}
+   </dd></div>}
    <div class="columns"><dt>Şirket içi sorumluluklar</dt><dd>{service.owner}</dd></div>
    <div class="columns"><dt>İzlenecek sonuç</dt><dd>{service.measure}</dd></div>
   </dl>
@@ -46,9 +49,14 @@ const row=article?.row
   </section>)}
  </div>
  {vm.isProfile&&<a class="back" href="/arsiv">Teknik çalışmalar arşivini inceleyin ↗</a>}
+ {vm.isExperience&&<a class="back" href="/profil/ismail-karaca">İsmail Karaca’nın profili ↗</a>}
  {vm.parent && <a class="back" href={'/hizmetler/'+vm.parent.slug}>{vm.parent.title} danışmanlığı ↗</a>}
 </article>}
-{vm.serviceKey&&<section class="ink"><div class="wrap block">
+{vm.isProfile&&<section class="wrap block">
+ <div class="headline"><h2>İsmail Karaca’nın mesleki deneyimi</h2><a class="back" href="/deneyim">Deneyim dizini →</a></div>
+ <Directory items={vm.experience}/>
+</section>}
+{vm.serviceKey&&!vm.isExperience&&<section class="ink"><div class="wrap block">
  <h2>Uygulama dosyası</h2>
  <div class="triptych">{['yontemler','ornekler','araclar'].map((key)=>{
   const item=vm.list(key,vm.serviceKey)[0]

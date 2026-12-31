@@ -20,7 +20,11 @@ test('hizmet bağlantıları, karar ölçütleri ve ön görüşme', async ({pag
   expect(new Set(links).size).toBe(10)
   for(const path of links) {
     expect((await page.goto(path))?.ok()).toBe(true)
-    await expect(page.locator('dl dd')).toHaveCount(5)
+    const experiences = ['/hizmetler/buyume-stratejisi', '/hizmetler/operasyon-ve-tedarik',
+      '/hizmetler/organizasyon-ve-liderlik', '/hizmetler/teknoloji-veri-ve-yapay-zeka']
+    const hasExperience = experiences.includes(path)
+    await expect(page.locator('dl dd')).toHaveCount(hasExperience ? 6 : 5)
+    await expect(page.locator('dl dt').getByText('İlgili mesleki deneyim')).toHaveCount(hasExperience ? 1 : 0)
     await expect(page.locator('dl')).toContainText('İsmail Karaca')
     await expect(page.locator('link[rel=canonical]')).toHaveAttribute('href','https://karacaismail.com'+path)
     await expect(page.getByLabel('Konu')).toHaveValue(await page.locator('h1').innerText())

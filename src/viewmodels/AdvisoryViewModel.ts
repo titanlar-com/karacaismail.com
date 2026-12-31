@@ -25,6 +25,10 @@ export class AdvisoryViewModel {
   get home(){return !this.desk&&!this.service}
   get category(){return this.desk?.id}
   get isProfile(){return this.article?.id==='profil-ismail-karaca'}
+  get isExperience(){return this.category==='deneyim'}
+  get experience(){
+    return this.isProfile||this.service ? this.list('deneyim',this.service?.slug) : []
+  }
   get serviceKey(){return this.service?.slug??this.article?.row.service}
   get parent(){return this.services.find(s=>s.slug===this.serviceKey)}
   list(category:string,service?:string){return this.articles.filter(a=>a.row.category===category&&(!service||a.row.service===service))}

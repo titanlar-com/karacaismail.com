@@ -2,13 +2,25 @@ import {test,expect} from '@playwright/test'
 test('yayın dizini her yönetim konusuna doğrudan ulaşır',async({page,request})=>{
  const xml=await (await request.get('/sitemap.xml')).text()
  const paths=[...xml.matchAll(/<loc>https:\/\/karacaismail.com(.*?)<\/loc>/g)].map(m=>m[1])
- for(const [slug,count] of Object.entries({uzmanliklar:40,sektorler:10,kurumlar:6,yoneticiler:6,perspektifler:20,ornekler:10,yontemler:10,araclar:10,profil:5})){
+ for(const [slug,count] of Object.entries({uzmanliklar:40,sektorler:10,kurumlar:6,yoneticiler:6,perspektifler:20,ornekler:10,yontemler:10,araclar:10,profil:5,deneyim:5})){
    expect(paths.filter(path=>path.startsWith('/'+slug+'/'))).toHaveLength(count)
    await page.goto('/'+slug)
    await expect(page.locator('main h1')).toHaveCount(1)
    await expect(page.locator('.directory a')).toHaveCount(count)
  }
  expect(new Set(paths).size).toEqual(paths.length)
+})
+test('profil ve hizmetler aynı deneyime bağlanır',async({page})=>{
+ await page.goto('/')
+ await expect(page.locator('#ekip a[href="/deneyim"]')).toBeVisible()
+ await page.goto('/profil/ismail-karaca')
+ await expect(page.locator('main a[href^="/deneyim/"]')).toHaveCount(5)
+ await page.goto('/hizmetler/teknoloji-veri-ve-yapay-zeka')
+ await page.locator('main a[href="/deneyim/hajans"]').click()
+ await expect(page.locator('main h1')).toContainText('Hajans')
+ await expect(page.locator('main .intro')).toContainText('2020')
+ await expect(page.locator('main a[href^="/ornekler/"]')).toHaveCount(0)
+ await expect(page.locator('main a[href="/profil/ismail-karaca"]')).toBeVisible()
 })
 test('hesaplama girdilerle güncellenir ve sıfırlanır',async({page})=>{
  await page.goto('/araclar/buyume-stratejisi')

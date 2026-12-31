@@ -5,10 +5,10 @@
     "service": "",
     "slug": "ismail-karaca",
     "title": "İsmail Karaca",
-    "lead": "Stratejik yönetim danışmanı ve Karaca Consultant A.Ş. ekibinin lideri.",
+    "lead": "İsmail Karaca’nın ajans kuruculuğundan yönetim danışmanlığına uzanan 15 yılı aşkın deneyimi var. Bugün Karaca Consultant A.Ş. bünyesinde strateji çalışmalarına liderlik ediyor.",
     "parts": [
-      "İsmail Karaca’nın çalışma alanı, şirket sahiplerinin sermaye kararlarıyla bu kararları uygulayacak ekiplerin günlük işlerinin kesiştiği yerdir. Yönetim görüşmelerinde hangi seçeneğin neden tercih edildiğini ve hangi koşulda yeniden ele alınacağını gündeme getirir.",
-      "Teknoloji yöneticiliği ve dijital strateji deneyimi, veri kalitesinden yazılım kapasitesine kadar uygulamayı sınırlayan unsurları değerlendirmesine olanak verir. Teknik çalışmalar arşivinde proje seçimi ve ürün kârlılığı üzerine geliştirdiği araçları inceleyebilirsiniz.",
+      "Karaca, şirket sahipleriyle büyüme ve teknoloji yatırımlarını değerlendirir. Nego-Global’de yurt dışına satış, HTH Group’ta üretim süreçlerinin dijitalleşmesi üzerine çalıştı. Hajans’ta ise e-ticaret yazılımı geliştiren teknik ekibi yönetti.",
+      "Yeni bir satış kanalını değerlendirirken ekibin ilk siparişi nasıl karşılayacağını sorar. Sipariş hangi sisteme düşecek? Stok bilgisini kim güncelleyecek? Bu sorular, yatırım bütçesine hangi işlerin girmesi gerektiğini belirlemeye yardımcı olur.",
       "Karaca, ilk görüşmede şirketin karar gündemini dinler. Ekip, seçeneklerin maliyetlerini ve dayandıkları varsayımları karşılaştırır. Yönetimle birlikte bir sonraki incelemenin kapsamını belirler."
     ],
     "order": 1
@@ -1716,5 +1716,75 @@
       "Yeni yöneticiye imza yetkisi verip her kararda kurucudan sözlü onay beklemek, ekibin kime başvuracağını belirsiz bırakır."
     ],
     "order": 117
+  },
+  {
+    "id": "deneyim-hajans",
+    "category": "deneyim",
+    "service": "teknoloji-veri-ve-yapay-zeka",
+    "slug": "hajans",
+    "title": "Hajans’ta e-ticaret platformu",
+    "lead": "2020 ile 2023 arasında İsmail Karaca, Hajans Ar-Ge Teknolojileri A.Ş.’de teknoloji direktörü olarak çalıştı.",
+    "parts": [
+      "Karaca, Zaim Teknopark’ta 30’dan fazla kişiden oluşan teknik ekibi yönetti. Aynı platformda farklı satış modellerini destekleyecek ürünlerin geliştirilmesine liderlik etti.",
+      "Platform, işletmeler arası satıştan üreticinin tüketiciye doğrudan satışına kadar farklı modeller arasında geçiş sağlıyordu. Çoğu mesleğinin başında olan geliştiriciler, ilk kullanılabilir sürümü bir yıldan kısa sürede hazırladı.",
+      "Yeni bir satış modeline geçerken hangi işlevleri yeniden geliştirmek gerekir? Örneğin bayi siparişiyle tüketici siparişi aynı stoktan karşılanabilir. Fiyatı belirleyen kurallar ise her kanalda farklı olabilir."
+    ],
+    "order": 118
+  },
+  {
+    "id": "deneyim-hth-group",
+    "category": "deneyim",
+    "service": "operasyon-ve-tedarik",
+    "slug": "hth-group",
+    "title": "HTH Group’ta dijital dönüşüm",
+    "lead": "2019 ile 2020 arasında İsmail Karaca, talaşlı imalat alanında çalışan HTH Group A.Ş.’nin dijital dönüşüm müdürüydü.",
+    "parts": [
+      "Karaca, grup şirketlerinde iş süreçlerinin dijital ortama taşınmasını yönetti. Kurumsal kaynak planlama sistemlerinin kurulumundan ve grubun dijital dönüşüm stratejisinden sorumluydu.",
+      "Şirket içindeki çay ve kahve siparişleri bile bu sistem üzerinden mutfağa iletiliyordu. Böylece çalışanlar, gündelik bir talebi iletmek için de şirketin ortak yazılımını kullanıyordu.",
+      "Yeni sistem devreye girdikten sonra çalışanlar hangi işleri hâlâ telefonla takip ediyor? O işlerden birini talebin açıldığı andan tamamlandığı ana kadar izlemek, eksik adımı gösterebilir."
+    ],
+    "order": 119
+  },
+  {
+    "id": "deneyim-nego-global",
+    "category": "deneyim",
+    "service": "buyume-stratejisi",
+    "slug": "nego-global",
+    "title": "Nego-Global’de e-ihracat",
+    "lead": "2018 ile 2019 arasında İsmail Karaca, Nego-Global Ltd. Şti.’de dijital pazarlama müdürü olarak çalıştı.",
+    "parts": [
+      "Karaca, özel tasarım ayakkabıların yurt dışına satışı için 20’den fazla kişiyi bir araya getirdi. Aynı anda farklı işler yürüten ekipleri kurdu ve yönetti.",
+      "Hangi tasarımların üretileceği ve yurt dışında nasıl satılacağı üzerine çalıştı. Karaca’nın görev döneminde Nego-Global’in sıfırdan başlayan e-ihracat cirosu 90 günde 90 bin ABD dolarını aştı.",
+      "Yeni bir pazara hangi ürünlerle girmeli? Bir ayakkabı modeline ilgi yüksek olabilir. Beklenen numara dağılımını üretim planıyla karşılaştırmak, hangi siparişlerin zamanında teslim edilebileceğini gösterir."
+    ],
+    "order": 120
+  },
+  {
+    "id": "deneyim-danismanlik",
+    "category": "deneyim",
+    "service": "teknoloji-veri-ve-yapay-zeka",
+    "slug": "danismanlik",
+    "title": "Dijital dönüşüm danışmanlığı",
+    "lead": "2016 ile 2018 arasında İsmail Karaca, e-ihracat ve kurumsal yazılım projelerinde danışmanlık yaptı.",
+    "parts": [
+      "Karaca, işletmelerin iş süreçlerini dijital ortama taşıdığı projelerde danışman olarak görev aldı. Çalışmaları, farklı yazılımlar arasında bilgi aktarımını ve kurumsal kaynak planlamasını kapsadı.",
+      "E-ihracat projelerinin yanı sıra bulut altyapısı üzerine çalıştı. Bu çalışmalar arasında yazılım ekiplerinin uygulama geliştirip çalıştırabildiği çevrim içi platformlar da yer aldı.",
+      "İki yazılım aynı sipariş için farklı teslim tarihleri gösterirse ekip hangi kaydı esas alacak? Sistemleri birbirine bağlamadan önce her bilginin nerede güncelleneceğini belirlemek gerekir."
+    ],
+    "order": 121
+  },
+  {
+    "id": "deneyim-aveneva360",
+    "category": "deneyim",
+    "service": "organizasyon-ve-liderlik",
+    "slug": "aveneva360",
+    "title": "Aveneva360’ın kuruluşu ve devri",
+    "lead": "2010 ile 2016 arasında İsmail Karaca, kurucusu olduğu Aveneva360 ajansını yönetti.",
+    "parts": [
+      "Karaca, matbaa ve dijital iletişim hizmetlerini aynı çatı altında sunan bir ajans kurdu. Ajansın genel yönetimini üstlendi ve 36 kişilik bir ekiple çalıştı.",
+      "Ekip, basılı malzemeler hazırladı, internet siteleri geliştirdi ve sosyal medya çalışmaları yürüttü. Sitelerin arama sonuçlarında bulunmasını kolaylaştıracak düzenlemeler yaptı. Karaca bu dönemin sonunda ajansı devretti.",
+      "Kurucu ayrıldığında hangi kararlar ekibin içinde alınabilecek? Bir müşteri teslim tarihini öne çektiğinde kimin yeni bir tarih verebildiğine bakın. Bu karar, yetkinin nerede toplandığını gösterir."
+    ],
+    "order": 122
   }
 ]
