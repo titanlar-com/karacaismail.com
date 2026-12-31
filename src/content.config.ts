@@ -14,7 +14,7 @@ const json = (name: string) => file(`src/content/${name}.json`)
 const text = z.string().trim().min(1)
 const service = z.object({
   slug: text.regex(/^[a-z0-9-]+$/), title: text, symptom: text,
-  decision: text, work: text, owner: text, measure: text,
+  decision: text, scope:text, work: text, owner: text, measure: text,
 })
 
 export const collections = {
