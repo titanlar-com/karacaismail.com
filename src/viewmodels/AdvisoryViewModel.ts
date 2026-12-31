@@ -20,6 +20,9 @@ export class AdvisoryViewModel {
     const last=end.lastIndexOf(' ')
     return [opening,'ve '+end.slice(0,last),end.slice(last+1)]
   }
+  get jobTitle() { return this.profile.jobTitle }
+  /** Üç iş grubu. Başlık kimlik kaydındaki unvanla aynı kaynaktan gelir. */
+  get identity() { return {title:this.jobTitle+'.', ...this.data.identity} }
   get services() { return this.advisory.services }
   get subject(){return this.article?.row.title??this.desk?.title??this.service?.title}
   get home(){return !this.desk&&!this.service}
@@ -51,7 +54,7 @@ export class AdvisoryViewModel {
   }
   get jsonLd() {
     const company = {'@type':'Organization', name:this.data.company}
-    const person = {'@type':'Person', name:this.data.name, jobTitle:'Stratejik yönetim danışmanı', worksFor:company}
+    const person = {'@type':'Person', name:this.data.name, jobTitle:this.jobTitle, worksFor:company, sameAs:this.profile.sameAs}
     const page = this.desk ? {'@type':this.article?'Article':'CollectionPage',name:this.subject,url:this.canonical,publisher:company} : this.service ? {'@type':'Service', name:this.service.title, provider:company, url:this.canonical} : {...person,url:this.canonical}
     return JSON.stringify({'@context':'https://schema.org',...page}).replaceAll('<','\\u003c')
   }

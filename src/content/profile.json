@@ -2,18 +2,23 @@
   {
     "id": "main",
     "name": "İsmail Karaca",
-    "role": "CTO · Dijital Zekâ Stratejisti · Danışman",
-    "org": "titanlar.com",
-    "orgUrl": "https://titanlar.com",
+    "role": "Yönetici, danışman ve kurucu",
+    "org": "Karaca Consultant A.Ş.",
+    "orgUrl": "https://karacaismail.com",
     "city": "İstanbul",
     "github": "https://github.com/karacaismail",
     "githubOrg": "https://github.com/titanlar-com",
     "email": "merhaba@karacaismail.com",
     "siteUrl": "https://karacaismail.com",
     "seo": {
-      "title": "İsmail Karaca — CTO, Dijital Zekâ Stratejisti ve Danışman",
-      "description": "İsmail Karaca: CTO, dijital zekâ stratejisti ve danışman. Çizimden arayüze, koddan yapay zekâ ajanlarına uçtan uca danışmanlık. İstanbul."
+      "title": "İsmail Karaca: yönetici, danışman ve kurucu",
+      "description": "İsmail Karaca: yönetici, danışman ve kurucu. Çizimden arayüze, koddan yapay zekâ ajanlarına uzanan teknik çalışmalar arşivi. İstanbul."
     },
-    "jobTitle": "CTO ve Dijital Zekâ Stratejisti"
+    "jobTitle": "Yönetici, danışman ve kurucu",
+    "sameAs": [
+      "https://github.com/karacaismail",
+      "https://www.linkedin.com/in/karacaismailofficial/",
+      "https://www.behance.net/karacaismail"
+    ]
   }
 ]

@@ -158,6 +158,74 @@
     ],
     "drafts": [
       "Vergi, sigorta ve adli inceleme"
-    ]
+    ],
+    "identity": {
+      "text": "B2B e-ticaret, SaaS ve dijital dönüşüm alanlarında çalışıyorum.",
+      "groups": [
+        {
+          "title": "Yönetim ve güncel çalışmalar",
+          "lead": "Bugün yürüttüğüm görevler.",
+          "items": [
+            {
+              "name": "Turksab Group",
+              "detail": "Chief Philosophy Officer"
+            },
+            {
+              "name": "CronBI",
+              "detail": "CEO"
+            },
+            {
+              "name": "istoc.com",
+              "detail": "CTO"
+            },
+            {
+              "name": "thoptan.com",
+              "detail": "Genel koordinatör"
+            },
+            {
+              "name": "Titanlar",
+              "detail": "Eğitmen ve danışman"
+            }
+          ],
+          "link": {
+            "label": "Mesleki deneyimi inceleyin",
+            "href": "/deneyim"
+          }
+        },
+        {
+          "title": "Danışmanlık",
+          "lead": "Yönetim ekiplerine danışmanlık veriyorum.",
+          "items": [
+            {
+              "name": "Karaca Consultant A.Ş.",
+              "detail": "Strateji çalışmalarına liderlik ediyorum. Büyüme, sermaye tahsisi ve kurumsal dönüşüm kararlarında çalışıyoruz."
+            }
+          ],
+          "link": {
+            "label": "Şirket profilini okuyun",
+            "href": "/profil/karaca-consultant"
+          }
+        },
+        {
+          "title": "Ürünlerim",
+          "lead": "Bu ürünlerin sahibi ve kurucusuyum.",
+          "items": [
+            {
+              "name": "AtonotA"
+            },
+            {
+              "name": "corecore"
+            },
+            {
+              "name": "idpass"
+            }
+          ],
+          "link": {
+            "label": "Profili okuyun",
+            "href": "/profil/ismail-karaca"
+          }
+        }
+      ]
+    }
   }
 }

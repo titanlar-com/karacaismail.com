@@ -1,6 +1,7 @@
 ---
 import CompactNav from '../components/CompactNav.astro'
 import Directory from '../components/Directory.astro'
+import Identity from '../components/Identity.astro'
 import JournalPage from '../components/JournalPage.astro'
 import KeyboardMode from '../components/KeyboardMode.astro'
 import '@fontsource-variable/outfit'
@@ -70,6 +71,7 @@ const { data } = vm
         <a href="/ornekler"><span>03</span> Örnek çalışmalar ↗</a>
        </nav>
       </div>
+      <Identity vm={vm} label={data.name}/>
       <section class="wrap block">
        <div class="headline"><div><p class="label">Perspektifler</p><h2>Yönetim için notlar</h2></div><a class="back" href="/perspektifler">Tüm yazılar →</a></div>
        <Directory items={vm.featured} preview/>
@@ -77,7 +79,7 @@ const { data } = vm
       <section id="ekip" class="ink">
        <div class="wrap biography block">
         <img class="portrait" src="/ismail-karaca.jpg" alt="İsmail Karaca" width="460" height="460" loading="lazy"/>
-        <div><p class="label">Stratejik yönetim danışmanı</p><h2>{data.teamTitle}</h2>
+        <div><p class="label">{vm.jobTitle}</p><h2>{data.teamTitle}</h2>
          <p class="intro">{data.team}</p><p>{data.lead}</p>
          <a class="back" href="/profil/ismail-karaca">İsmail Karaca’nın profili ↗</a>
          <a class="back" href="/deneyim">Mesleki deneyim ↗</a>
