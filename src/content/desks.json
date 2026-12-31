@@ -1,0 +1,11 @@
+{
+ "profil":{"title":"İsmail Karaca ve ekibi","intro":"Danışmanlık çalışmalarına kim liderlik ediyor, hangi sorumlulukları üstleniyoruz ve şirketinizle nasıl çalışıyoruz?","labels":["Çalışma alanı","Yaklaşım","Sorumluluk"]},
+ "uzmanliklar":{"title":"Uzmanlıklar","intro":"Pazar seçiminden yetki devrine kadar yönetim kurulunun gündemindeki kararları, gereken verileri ve beklenen çıktıları inceleyin.","labels":["İnceleme","Karar dosyası","Dikkat edilmesi gereken nokta"]},
+ "sektorler":{"title":"Sektörler","intro":"Aynı büyüme hedefi bir fabrikada kapasite, bir bankada müşteri erişimi sorusu doğurur. Sektörünüze özgü kararları inceleyin.","labels":["Sektörün dinamiği","Yönetim için çıktı","Değerlendirme sınırı"]},
+ "kurumlar":{"title":"Kurumlar","intro":"Sermaye yapısı ve karar yetkisi, bir çalışmanın kapsamını belirler. Kurumunuzun önceliklerine göre inceleme biçimini seçin.","labels":["Karar çerçevesi","Çalışmanın çıktısı","Sınırlar"]},
+ "yoneticiler":{"title":"Yönetici gündemi","intro":"Yönetim kurulunun ortak gündemine her işlev farklı bir veriyle katılır. Görevinize göre karar konularını ve sorumlulukları inceleyin.","labels":["Karar sorumluluğu","Yönetim toplantısı için","Gözden kaçabilen etki"]},
+ "perspektifler":{"title":"Perspektifler","intro":"İşletme kararlarına ilişkin kısa incelemeler. Yazılardaki örnekler bir görüşü sınamak için kurgulanmıştır.","labels":["İlk gözlem","Kararı değiştiren ayrıntı","Yönetim için çıkarım"]},
+ "yontemler":{"title":"Yöntemler","intro":"Bir yönetim sorusunu somut bir incelemeye dönüştürmek için kullandığımız çalışma adımları.","labels":["Karşılaştırma","Karar ölçütü","Örnek başlangıç koşulu"]},
+ "ornekler":{"title":"Örnek çalışmalar","intro":"Yönetim kararlarını sayılarla inceleyen kurgusal çalışmalar. Tutarlar ve işletme koşulları yalnızca örneği açıklamak içindir.","labels":["Varsayımlar","Hesap ve yorum","Sonraki adım"]},
+ "araclar":{"title":"Karar araçları","intro":"Varsayımları değiştirin ve sonucun nasıl etkilendiğini karşılaştırın. Hesaplamalar tarayıcınızda kalır.","labels":["Örnek koşullar","Örnek değerlerin yorumu","Karardan önce"]}
+}

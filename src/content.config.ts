@@ -18,6 +18,11 @@ const service = z.object({
 })
 
 export const collections = {
+  desks: defineCollection({ loader:json('desks'),schema:z.object({ title:text, intro:text,labels:z.array(text).length(3) }) }),
+  journal: defineCollection({ loader:json('journal'),schema:z.object({
+    ...ordered, category:text, service:z.string(), slug:text.regex(/^[a-z0-9-]+$/), title:text, lead:text,parts:z.array(text).length(3),
+    calc:z.object({ first:text, second:text,a:z.number().positive(),b:z.number().positive(),unit:text,op:z.enum(['ratio','multiply','minus','ceil','floor','hours','months']) }).optional()
+  }) }),
   advisory: defineCollection({
     loader: json('advisory'),
     schema: z.object({

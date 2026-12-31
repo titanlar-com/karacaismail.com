@@ -1,0 +1,24 @@
+<button type="button" class="nav-open" aria-controls="primary" aria-expanded="false" hidden>Menü <span aria-hidden="true">☰</span></button>
+<script>
+ const button=document.querySelector<HTMLButtonElement>('.nav-open')!
+ const nav=document.getElementById('primary')!
+ const narrow=matchMedia('(max-width:56.99rem)')
+ function setOpen(open:boolean) {
+   button.setAttribute('aria-expanded',String(open))
+   button.querySelector('span')!.textContent=open?'×':'☰'
+   nav.hidden=narrow.matches&&!open
+ }
+ function change(){
+   const focused=button===document.activeElement
+   button.hidden=!narrow.matches
+   setOpen(narrow.matches&&nav.contains(document.activeElement))
+   if(focused&&!narrow.matches)nav.querySelector('a')?.focus()
+ }
+ button.addEventListener('click',()=>setOpen(Boolean(nav.hidden)))
+ document.addEventListener('keydown',e=>{
+   if(narrow.matches&&!nav.hidden&&e.key==='Escape'){setOpen(false);button.focus()}
+ })
+ nav.addEventListener('click',()=>setOpen(false))
+ narrow.addEventListener('change',change)
+ change()
+</script>

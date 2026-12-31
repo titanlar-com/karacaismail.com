@@ -1,4 +1,7 @@
 ---
+import CompactNav from '../components/CompactNav.astro'
+import Directory from '../components/Directory.astro'
+import JournalPage from '../components/JournalPage.astro'
 import KeyboardMode from '../components/KeyboardMode.astro'
 import '@fontsource-variable/outfit'
 import { Meeting } from '../islands/Meeting'
@@ -8,13 +11,14 @@ import type { AdvisoryViewModel } from '../../viewmodels/AdvisoryViewModel'
 
 interface Props { vm: AdvisoryViewModel }
 const { vm } = Astro.props
-const { data, service } = vm
+const { data } = vm
 ---
 <!doctype html>
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="/favicon.svg" />
     <title>{vm.title}</title>
     <meta name="description" content={vm.description} />
     <link rel="canonical" href={vm.canonical} />
@@ -28,99 +32,98 @@ const { data, service } = vm
     <script type="application/ld+json" is:inline set:html={vm.jsonLd} />
     <KeyboardMode />
   </head>
-  <body>
+  <body data-advisory>
     <a class="skip" href="#icerik">İçeriğe geç</a>
-    <header class="wrap masthead">
-      <a class="identity" href="/">{data.name}</a>
-      <nav aria-label="Ana menü">
-        <a href="/#hizmetler">Hizmetler</a>
-        <a href="/#ekip">Ekibimiz</a>
-        <a href="/#yontem">Çalışma biçimimiz</a>
-        <a class="action" href="#iletisim">Ön görüşme isteyin</a>
-      </nav>
+    <header class="ink">
+      <div class="wrap masthead">
+       <a class="identity" href="/">
+        <svg viewBox="0 0 42 46" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3"><path d="M4 13v29M14 4v38m24-38L16 23l22 19M23 17l-3 3"/><circle cx="4" cy="5" r="2"/></svg>
+        {data.name}
+       </a>
+       <CompactNav/>
+       <nav id="primary" aria-label="Ana menü">
+        <a href="/#hizmetler">Hizmetler</a><a href="/sektorler">Sektörler</a>
+        <a href="/perspektifler">Perspektifler</a><a href="/araclar">Araçlar</a><a href="/profil">Profil</a>
+        <a class="mobile-contact" href="#iletisim">Ön görüşme ↗</a>
+       </nav>
+       <a class="action" href="#iletisim">Ön görüşme <span aria-hidden="true">↗</span></a>
+      </div>
     </header>
     <main id="icerik">
-      {service ? (
-        <article class="wrap block">
-          <a class="back" href="/#hizmetler">← Tüm hizmetler</a>
-          <h1>{service.title}</h1>
-          <p class="intro">{service.symptom}</p>
-          <dl>
-            <div class="columns"><dt>Verilecek karar</dt><dd>{service.decision}</dd></div>
-            <div class="columns"><dt>Yapılacak iş</dt><dd>{service.work}</dd></div>
-            <div class="columns"><dt>Danışmanlık ekibinin lideri</dt><dd>{data.name}, {data.company}</dd></div>
-            <div class="columns"><dt>Şirketinizdeki sorumluluklar</dt><dd>{service.owner}</dd></div>
-            <div class="columns"><dt>Ölçülecek sonuç</dt><dd>{service.measure}</dd></div>
-          </dl>
-          <p>{data.team}</p>
-        </article>
-      ) : (
-        <>
-          <section class="wrap hero block">
-            <div>
-              <p class="label">{data.company}</p>
-              <h1>{data.headline}</h1>
-              <p class="intro">{data.intro}</p>
-              <p>{data.lead}</p>
-              <a class="back" href="#hizmetler">Yönetim sorunlarını inceleyin ↓</a>
-            </div>
-            <figure>
-              <figcaption class="label">{data.example.title}</figcaption>
-              <p class="question">{data.example.decision}</p>
-              <svg viewBox="0 0 300 44" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M150 5V21 M73 39V21H227V39" />
-                <g fill="currentColor"><circle cx="150" cy="5" r="4"/><circle cx="73" cy="39" r="3"/><circle cx="227" cy="39" r="3"/></g>
-              </svg>
-              <ul>{data.example.options.map(option => <li>{option}</li>)}</ul>
-              <p>{data.example.measure}</p>
-            </figure>
-          </section>
-          <section id="hizmetler" class="wrap block">
-            <p class="label">Hizmetler</p>
-            <h2>{data.servicesTitle}</h2>
-            {data.groups.map(group => (
-              <section class="service-group columns">
-                <h3>{group.title}</h3>
-                <ul>
-                  {group.services.map(item => (
-                    <li>
-                      <a href={`/hizmetler/${item.slug}`}>
-                        <span>{item.decision}<small>{item.title}</small></span>
-                        <span aria-hidden="true">→</span>
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </section>
-            ))}
-          </section>
-          <section id="ekip" class="wrap block columns">
-            <h2>{data.teamTitle}</h2>
-            <p class="intro">{data.team}</p>
-          </section>
-          <section id="yontem" class="wrap block">
-            <h2>{data.processTitle}</h2>
-            <ol>
-              {data.steps.map(step => <li><h3>{step.title}</h3><p>{step.text}</p></li>)}
-            </ol>
-          </section>
-        </>
-      )}
-      <section id="iletisim" class="wrap block columns">
-        <h2>{data.contactTitle}</h2>
-        <div>
-          <p>{data.contact}</p>
-          <Meeting client:only="react" email={vm.email} topic={service?.title ?? ''}>
-            <a slot="fallback" class="action" href={vm.mailto}>E-posta taslağını açın</a>
-          </Meeting>
-          <p>İletiyi siz gönderirsiniz. Taslak açılmazsa <strong>{vm.email}</strong> adresine yazın.</p>
+     {vm.home ? <>
+      <div class="ink">
+       <section class="wrap cover">
+        <div class="hero-copy">
+          <p class="label">{data.company}</p>
+          <h1>{data.headline.split(' ve ')[0]}<br/>ve kurumsal<br/><em>dönüşüm.</em></h1>
+          <p class="intro">{data.intro}</p>
+          <a class="action" href="#hizmetler">Hizmetleri keşfedin <span aria-hidden="true">↓</span></a>
         </div>
+        <div class="cosmos" data-effect="constellation">
+         <div aria-hidden="true" inert class="sky"><img src="/desen/0.svg" width="540" height="520" alt=""/><canvas width="1080" height="1080"></canvas></div>
+         <button hidden type="button">Hareketi durdur</button>
+        </div>
+       </section>
+       <nav class="wrap shortcuts" aria-label="Danışmanlık dizini">
+        <a href="/yoneticiler"><span>01</span> Yönetici gündemi ↗</a>
+        <a href="/kurumlar"><span>02</span> Kurumlar ↗</a>
+        <a href="/ornekler"><span>03</span> Örnek çalışmalar ↗</a>
+       </nav>
+      </div>
+      <section class="wrap block">
+       <div class="headline"><div><p class="label">Perspektifler</p><h2>Yönetim için notlar</h2></div><a class="back" href="/perspektifler">Tüm yazılar →</a></div>
+       <Directory items={vm.featured} preview/>
       </section>
+      <section id="ekip" class="ink">
+       <div class="wrap biography block">
+        <img class="portrait" src="/ismail-karaca.jpg" alt="İsmail Karaca" width="460" height="460" loading="lazy"/>
+        <div><p class="label">Stratejik yönetim danışmanı</p><h2>{data.teamTitle}</h2>
+         <p class="intro">{data.team}</p><p>{data.lead}</p>
+         <a class="back" href="/profil/ismail-karaca">İsmail Karaca’nın profili ↗</a>
+         <a class="back" href="/profil/karaca-consultant">Karaca Consultant A.Ş. ↗</a>
+        </div>
+       </div>
+      </section>
+      <section id="hizmetler" class="wrap block">
+       <div class="headline"><div><p class="label">Hizmetler</p><h2>{data.servicesTitle}</h2></div><a class="back" href="/uzmanliklar">Tüm uzmanlıklar →</a></div>
+       {data.groups.map((group,i)=><section class="service-group columns">
+        <h3><span class="label">0{i+1}</span> {group.title}</h3>
+        <ul>{group.services.map(item=><li><a href={'/hizmetler/'+item.slug}><span>{item.title}<small>{item.decision}</small></span><span aria-hidden="true">↗</span></a></li>)}</ul>
+       </section>)}
+      </section>
+      <section class="ink">
+       <div class="wrap block">
+        <p class="label">Kurgusal örnek</p>
+        <h2>{vm.list('ornekler','fiyat-ve-satis')[0].row.title}</h2>
+        <div class="columns sample">
+         <div><p>{vm.list('ornekler','fiyat-ve-satis')[0].row.lead}</p><a class="back" href="/ornekler/fiyat-ve-satis">Hesabı inceleyin →</a></div>
+         <div><div>İndirim öncesi <strong>900 adet</strong></div><div class="meter"><i></i></div><div>Aynı katkı için <strong>1.200 adet</strong></div><div class="meter"><i></i></div></div>
+        </div>
+        <a class="action" href="/araclar/fiyat-ve-satis">Kendi değerlerinizle hesaplayın ↗</a>
+       </div>
+      </section>
+      <section id="yontem" class="wrap block">
+        <div class="headline"><h2>{data.processTitle}</h2><a class="back" href="/yontemler">Yöntemleri inceleyin →</a></div>
+        <ol>{data.steps.map(step=><li><h3>{step.title}</h3><p>{step.text}</p></li>)}</ol>
+      </section>
+     </> : <JournalPage vm={vm}/>}
+     <section id="iletisim" class="wrap block columns">
+       <div><p class="label">{data.company}</p><h2>{data.contactTitle}</h2><p>{data.contact}</p></div>
+       <div>
+        <Meeting client:only="react" email={vm.email} topic={vm.subject??''}>
+          <a slot="fallback" class="action" href={vm.mailto}>E-posta taslağını açın</a>
+        </Meeting>
+        <p>İletiyi siz gönderirsiniz. Taslak açılmazsa <strong>{vm.email}</strong> adresine yazın.</p>
+       </div>
+     </section>
     </main>
-    <footer class="wrap">
+    <footer class="ink"><div class="wrap block">
       <a class="identity" href="/">{data.name}</a>
-      <span>{data.company}</span>
-      <a href="/arsiv">Teknik çalışmalar arşivi</a>
-    </footer>
+      <nav aria-label="Site dizini">{vm.desks.map(d=><a href={'/'+d.id}>{d.title}</a>)}<a href="/arsiv">Teknik çalışmalar arşivi</a></nav>
+      <p>{data.company}</p>
+    </div></footer>
+    <script>
+      if(document.querySelector('[data-effect]')) void import('../../motion/boot')
+    </script>
   </body>
 </html>
