@@ -14,7 +14,6 @@
       "measure": "İki seçeneğin birim maliyetini ve teslim süresini farklı sipariş miktarlarında karşılaştırırız."
     },
     "lead": "200 ile 2.000 çalışanı olan şirketlerin yönetim ekipleriyle çalışıyoruz.",
-    "servicesTitle": "Yönetim gündemi",
     "teamTitle": "İsmail Karaca ve ekibi",
     "team": "İsmail Karaca, Karaca Consultant A.Ş. bünyesinde strateji çalışmalarına liderlik eder. Üretimde dijital dönüşümü, e-ticarette ürün geliştirme ekiplerini yönetti. Bugün yatırım kararlarını, uygulamayı üstlenecek ekibin kapasitesiyle birlikte ele alır.",
     "processTitle": "Karardan uygulamaya",
@@ -160,6 +159,8 @@
       "Vergi, sigorta ve adli inceleme"
     ],
     "identity": {
+      "heading": "Yönetim, danışmanlık ve ürünler",
+      "description": "İsmail Karaca yönetici, danışman ve kurucudur. B2B e-ticaret, SaaS ve dijital dönüşüm alanlarında çalışır. Yönetim görevleri, danışmanlığı ve ürünleri bu sitededir.",
       "text": "B2B e-ticaret, SaaS ve dijital dönüşüm alanlarında çalışıyorum.",
       "groups": [
         {
@@ -202,8 +203,8 @@
             }
           ],
           "link": {
-            "label": "Şirket profilini okuyun",
-            "href": "/profil/karaca-consultant"
+            "label": "Hizmetleri inceleyin",
+            "href": "/#hizmetler"
           }
         },
         {

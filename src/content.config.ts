@@ -30,10 +30,14 @@ export const collections = {
   advisory: defineCollection({
     loader: json('advisory'),
     schema: z.object({
-      name: text, company: text, headline: text, intro: text, lead: text, servicesTitle: text,
+      name: text, company: text, headline: text, intro: text, lead: text,
       teamTitle: text, team: text, processTitle: text, contactTitle: text, contact: text,
-      /** Ana sayfa ve profil: yöneticilik, danışmanlık ve ürünler eşit ağırlıkta üç grup. Başlık profile.jobTitle alanından gelir. */
-      identity: z.object({ text, groups: z.array(identityGroup).length(3) }),
+      /**
+       * Yöneticilik, danışmanlık ve ürünler eşit ağırlıkta üç grup. Unvan profile.jobTitle alanından gelir.
+       * Ana sayfada kapak unvanı ve `text` cümlesini taşır, bölüm `heading` başlığını kullanır.
+       * Profil sayfasında bölüm unvanı ve `text` cümlesini taşır. `description` ana sayfanın arama açıklamasıdır.
+       */
+      identity: z.object({ heading: text, description: text.max(170), text, groups: z.array(identityGroup).length(3) }),
       example: z.object({title:text, decision:text, options:z.array(text).length(2), measure:text}),
       steps: z.array(z.object({title:text, text})).min(1),
       groups: z.array(z.object({title:text, services:z.array(service).min(1)})).min(1),
@@ -45,7 +49,7 @@ export const collections = {
   profile: defineCollection({
     loader: json('profile'),
     schema: z.object({
-      name: z.string(), role: z.string(), jobTitle: z.string(), org: z.string(), orgUrl: z.url(), city: z.string(),
+      name: z.string(), jobTitle: z.string(), org: z.string(), orgUrl: z.url(), city: z.string(),
       github: z.url(), githubOrg: z.url(), email: z.email(), siteUrl: z.url(),
       /** Yalnız kişisel profiller. Kuruluş hesabı buraya girmez. */
       sameAs: z.array(z.url()).min(1),

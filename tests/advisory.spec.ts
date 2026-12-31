@@ -3,8 +3,9 @@ import {test, expect} from '@playwright/test'
 test('stratejik danışmanlığın muhatabı ve lideri JS olmadan görünür',async({browser})=>{
   const page=await browser.newPage({javaScriptEnabled:false})
   await page.goto('/')
-  await expect(page).toHaveTitle(/strateji/i)
+  await expect(page).toHaveTitle(/İsmail Karaca/)
   const main=page.locator('main')
+  await expect(main).toContainText('Strateji, sermaye ve kurumsal dönüşüm.')
   await expect(main).toContainText('İsmail Karaca')
   await expect(main).toContainText('Karaca Consultant')
   await expect(main).toContainText(/200.{1,14}2\.?000/)

@@ -1,6 +1,21 @@
 import {test, expect, type APIRequestContext} from '@playwright/test'
 
 const JOB_TITLE='Yönetici, danışman ve kurucu'
+const SENTENCE='B2B e-ticaret, SaaS ve dijital dönüşüm alanlarında çalışıyorum.'
+const CONSULTING='Strateji, sermaye ve kurumsal dönüşüm.'
+const lower=(value:string)=>value.toLocaleLowerCase('tr')
+
+/** Sayfa başındaki başlık ve açıklama alanlarını ham HTML'den okur. */
+async function head(request:APIRequestContext,path:string){
+ const html=await (await request.get(path)).text()
+ const pick=(pattern:RegExp)=>(html.match(pattern)?.[1]??'').replaceAll('&#39;','’').replaceAll('&amp;','&')
+ return {
+  title:pick(/<title>(.*?)<\/title>/s),
+  description:pick(/<meta name="description" content="(.*?)"/s),
+  ogTitle:pick(/<meta property="og:title" content="(.*?)"/s),
+  ogDescription:pick(/<meta property="og:description" content="(.*?)"/s),
+ }
+}
 const SAME_AS=['https://github.com/karacaismail','https://www.linkedin.com/in/karacaismailofficial/','https://www.behance.net/karacaismail']
 const GROUPS:Record<string,string[]>={
  'Yönetim ve güncel çalışmalar':['Turksab Group','Chief Philosophy Officer','CronBI','CEO','istoc.com','CTO','thoptan.com','Genel koordinatör','Titanlar','Eğitmen ve danışman'],
@@ -18,8 +33,6 @@ test('ana sayfa üç işi adlarıyla ve eşit ağırlıkta gösterir',async({pag
  await page.setViewportSize({width:1366,height:900})
  await page.goto('/')
  const identity=page.locator('#kimlik')
- await expect(identity.locator('h2')).toHaveText(JOB_TITLE+'.')
- await expect(identity).toContainText('B2B e-ticaret, SaaS ve dijital dönüşüm alanlarında çalışıyorum.')
  const groups=identity.locator('.trio > section')
  await expect(groups).toHaveCount(3)
  for(const [i,[title,names]] of Object.entries(GROUPS).entries()){
@@ -51,11 +64,11 @@ for(const width of [320,360,390]) test('ana sayfa '+width+' pikselde yatay taşm
  for(const size of [100,200]){
   await page.evaluate(size=>document.documentElement.style.fontSize=size+'%',size)
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width)
-  const wide=await page.locator('#kimlik *').evaluateAll((nodes,width)=>nodes.filter(node=>node.getBoundingClientRect().right>width+1).length,width)
+  const wide=await page.locator('.hero-copy *, #kimlik *, #hizmetler *').evaluateAll((nodes,width)=>nodes.filter(node=>node.getBoundingClientRect().right>width+1).length,width)
   expect(wide).toBe(0)
  }
  await page.evaluate(()=>document.documentElement.style.fontSize='')
- const small=await page.locator('#kimlik *').evaluateAll(nodes=>nodes.filter(node=>node.textContent?.trim()&&parseFloat(getComputedStyle(node).fontSize)<15.99).length)
+ const small=await page.locator('.hero-copy *, #kimlik *, #hizmetler *').evaluateAll(nodes=>nodes.filter(node=>node.textContent?.trim()&&parseFloat(getComputedStyle(node).fontSize)<15.99).length)
  expect(small).toBe(0)
 })
 
@@ -174,4 +187,106 @@ test('Turksab Group deneyim sayfası sahiplik iddiası ve bitiş tarihi taşıma
  await expect(main).toContainText('Görev sürüyor')
  // 'karar sahibi' genel bir yönetim sözüdür, mülkiyet iddiası değildir
  await expect(main).not.toContainText(/ortak|hissedar|kurucu|girişimim|sahibi ve|sahibiyim/i)
+})
+
+test('ana sayfanın başlığı ve açıklaması kimliği taşır, yalnız danışmanlığı anlatmaz',async({request})=>{
+ const meta=await head(request,'/')
+ for(const value of Object.values(meta)){
+  expect(lower(value)).toContain(lower(JOB_TITLE))
+  expect(lower(value)).not.toContain('stratejik yönetim danışmanlığı')
+  expect(value).not.toMatch(/[;—–]/)
+ }
+ expect(meta.title).toContain('İsmail Karaca')
+ expect(meta.ogTitle).toBe(meta.title)
+ expect(meta.ogDescription).toBe(meta.description)
+ expect(lower(meta.description)).not.toContain('danışmanlık sunar')
+})
+
+test('hizmet sayfasının ve alt sayfaların başlığı değişmez',async({request})=>{
+ expect(await head(request,'/hizmetler/buyume-stratejisi')).toMatchObject({title:'Büyüme stratejisi | İsmail Karaca',description:'Hangi pazara önce yatırım yapmalıyız?'})
+ expect((await head(request,'/deneyim')).title).toBe('Mesleki deneyim | İsmail Karaca')
+ const profile=await head(request,'/profil/ismail-karaca')
+ expect(profile.title).toBe('İsmail Karaca | İsmail Karaca')
+ expect(profile.description).toContain('Ajans kuruculuğuyla başlayan')
+})
+
+test('ana sayfada tek ana başlık vardır ve kimliği taşır',async({page})=>{
+ await page.goto('/')
+ await expect(page.locator('h1')).toHaveCount(1)
+ await expect(page.locator('h1')).toHaveText(JOB_TITLE+'.')
+})
+
+for(const [width,height] of [[320,700],[1366,800]]) test('kapak '+width+' pikselde kimliği ve işleri kaydırmadan gösterir',async({page})=>{
+ await page.setViewportSize({width,height})
+ await page.goto('/')
+ await page.evaluate(()=>document.fonts.ready)
+ const cover=page.locator('.cover')
+ const names=Object.keys(GROUPS)
+ const parts=[cover.locator('h1'),cover.getByText(SENTENCE),...names.map(name=>cover.getByRole('link',{name}))]
+ for(const part of parts){
+  await expect(part).toBeVisible()
+  const box=(await part.boundingBox())!
+  expect(box.y).toBeGreaterThanOrEqual(0)
+  expect(box.y+box.height).toBeLessThanOrEqual(height)
+  expect(box.x+box.width).toBeLessThanOrEqual(width)
+ }
+ expect(await page.evaluate(()=>scrollY)).toBe(0)
+ const sizes=await cover.locator('.jobs a').evaluateAll(nodes=>nodes.map(node=>getComputedStyle(node).fontSize+' '+Math.round(node.getBoundingClientRect().width)))
+ expect(sizes).toHaveLength(3)
+ expect(new Set(sizes).size).toBe(1)
+})
+
+test('kimlik başlığı ve cümlesi ana sayfada yinelenmez',async({page})=>{
+ await page.goto('/')
+ const text=lower(await page.locator('main').innerText())
+ expect(text.split(lower(SENTENCE)).length-1).toBe(1)
+ const identity=page.locator('#kimlik')
+ await expect(identity).not.toContainText(SENTENCE)
+ const heading=await identity.locator('h2').innerText()
+ expect(lower(heading)).not.toContain(lower(JOB_TITLE))
+ expect(lower(heading).split(/[^\p{L}\d]+/u).filter(word=>/^\d+$/.test(word)||['bir','iki','üç','dört','beş','altı'].includes(word))).toEqual([])
+ expect(await page.locator('h1, h2').evaluateAll((nodes,title)=>nodes.filter(node=>node.textContent?.includes(title)).length,JOB_TITLE)).toBe(1)
+})
+
+test('kapaktaki iş bağlantıları ilgili sütuna götürür',async({page})=>{
+ await page.goto('/')
+ const names=Object.keys(GROUPS)
+ for(const [i,name] of names.entries()){
+  const link=page.locator('.cover').getByRole('link',{name})
+  const target=(await link.getAttribute('href'))!
+  expect(target).toMatch(/^#/)
+  await expect(page.locator(target)).toContainText(name)
+  await expect(page.locator('#kimlik .trio > section').nth(i).locator(target)).toHaveCount(1)
+ }
+ await page.locator('.cover').getByRole('link',{name:names[1]}).click()
+ await expect(page.locator('#kimlik .trio > section').nth(1).locator('h3')).toBeInViewport()
+})
+
+test('kapaktaki iş bağlantısında klavye odağı çevreyi sarmadan görünür',async({page})=>{
+ await page.goto('/')
+ const link=page.locator('.cover .jobs a').first()
+ await page.keyboard.press('Tab')
+ await link.focus()
+ const style=await link.evaluate(node=>{const s=getComputedStyle(node);return {outline:s.outlineStyle,shadow:s.boxShadow}})
+ expect(style.outline).toBe('none')
+ expect(style.shadow).toMatch(/0px -3px 0px 0px/)
+})
+
+test('danışmanlık başlığı, şirket adı ve ön görüşme yolu ana sayfada kalır',async({page})=>{
+ await page.goto('/')
+ const services=page.locator('#hizmetler')
+ await expect(services.locator('h2')).toHaveText(CONSULTING)
+ await expect(services.locator('.label').first()).toHaveText('Karaca Consultant A.Ş.')
+ await expect(services.locator('.service-group')).toHaveCount(4)
+ await expect(page.locator('#primary a[href="/#hizmetler"]')).toHaveCount(1)
+ await expect(page.locator('header a[href="#iletisim"]').first()).toContainText('Ön görüşme')
+ await expect(page.locator('#iletisim h2')).toBeVisible()
+})
+
+test('profil sayfasındaki kimlik bölümü başlığını ve cümlesini korur',async({page})=>{
+ await page.goto('/profil/ismail-karaca')
+ await expect(page.locator('h1')).toHaveCount(1)
+ await expect(page.locator('#kimlik h2')).toHaveText(JOB_TITLE+'.')
+ await expect(page.locator('#kimlik .intro')).toHaveText(SENTENCE)
+ await expect(page.locator('#kimlik h3 .label')).toHaveText(['01','02','03'])
 })
