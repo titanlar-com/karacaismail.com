@@ -12,6 +12,10 @@ const link = z.object({ label: z.string(), href: z.string() })
 const json = (name: string) => file(`src/content/${name}.json`)
 
 const text = z.string().trim().min(1)
+const identityGroup = z.object({
+  title: text, lead: text, link: z.object({ label: text, href: text.regex(/^\//) }),
+  items: z.array(z.object({ name: text, detail: text.optional() })).min(1),
+})
 const service = z.object({
   slug: text.regex(/^[a-z0-9-]+$/), title: text, symptom: text,
   decision: text, scope:text, work: text, owner: text, measure: text,
@@ -28,6 +32,8 @@ export const collections = {
     schema: z.object({
       name: text, company: text, headline: text, intro: text, lead: text, servicesTitle: text,
       teamTitle: text, team: text, processTitle: text, contactTitle: text, contact: text,
+      /** Ana sayfa ve profil: yöneticilik, danışmanlık ve ürünler eşit ağırlıkta üç grup. Başlık profile.jobTitle alanından gelir. */
+      identity: z.object({ text, groups: z.array(identityGroup).length(3) }),
       example: z.object({title:text, decision:text, options:z.array(text).length(2), measure:text}),
       steps: z.array(z.object({title:text, text})).min(1),
       groups: z.array(z.object({title:text, services:z.array(service).min(1)})).min(1),
@@ -41,6 +47,8 @@ export const collections = {
     schema: z.object({
       name: z.string(), role: z.string(), jobTitle: z.string(), org: z.string(), orgUrl: z.url(), city: z.string(),
       github: z.url(), githubOrg: z.url(), email: z.email(), siteUrl: z.url(),
+      /** Yalnız kişisel profiller. Kuruluş hesabı buraya girmez. */
+      sameAs: z.array(z.url()).min(1),
       seo: z.object({ title: z.string().max(70), description: z.string().max(170) }),
     }),
   }),

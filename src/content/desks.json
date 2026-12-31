@@ -1,5 +1,5 @@
 {
- "deneyim":{"title":"Mesleki deneyim","intro":"İsmail Karaca’nın 2010 ile 2023 arasında üstlendiği görevler. Burada adı geçen şirketler, Karaca’nın kurduğu veya yöneticilik yaptığı işletmelerdir.","labels":["Görev","Uygulama","Bugünün yönetim sorusu"]},
+ "deneyim":{"title":"Mesleki deneyim","intro":"İsmail Karaca’nın 2010’dan bugüne üstlendiği görevler. Süren görevler listenin başındadır. Her girdi, Karaca’nın o kuruluştaki görevini adıyla yazar.","labels":["Görev","Uygulama","Bugünün yönetim sorusu"]},
  "profil":{"title":"İsmail Karaca ve ekibi","intro":"Danışmanlık çalışmalarına kim liderlik ediyor, hangi sorumlulukları üstleniyoruz ve şirketinizle nasıl çalışıyoruz?","labels":["Çalışma alanı","Yaklaşım","Sorumluluk"]},
  "uzmanliklar":{"title":"Uzmanlıklar","intro":"Pazar seçiminden yetki devrine kadar yönetim kurulunun gündemindeki kararları, gereken verileri ve beklenen çıktıları inceleyin.","labels":["İnceleme","Karar dosyası","Dikkat edilmesi gereken nokta"]},
  "sektorler":{"title":"Sektörler","intro":"Aynı büyüme hedefi bir fabrikada kapasite, bir bankada müşteri erişimi sorusu doğurur. Sektörünüze özgü kararları inceleyin.","labels":["Sektörün dinamiği","Yönetim için çıktı","Değerlendirme sınırı"]},

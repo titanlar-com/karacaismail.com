@@ -92,6 +92,12 @@ small {font-size:var(--fs-0);display:block;font-weight:var(--regular);color:var(
 .service-group,dl div,.essay section {border-top:var(--rule);padding-block:var(--space-3);align-items:start;row-gap:var(--space-2)}
 .service-group a {width:100%;line-height:var(--leading);font-size:var(--fs-1);font-weight:var(--major);flex-wrap:nowrap}
 .service-group li+li {margin-top:var(--space-3)}
+.trio {display:grid;grid-template-columns:minmax(0,1fr);gap:var(--space-4) var(--gap);align-items:start;margin-top:var(--space-4)}
+.trio section {border-top:var(--rule);padding-top:var(--space-3)}
+.trio ul {margin-top:var(--space-3)}
+.trio li+li {margin-top:var(--space-2)}
+.trio strong {display:block;font-size:var(--fs-1);font-weight:var(--major);line-height:var(--leading)}
+.trio .back {margin-top:var(--space-3)}
 .service-group a>span:last-child {flex-shrink:0;color:var(--accent);font-size:var(--fs-2)}
 ol {counter-reset:stage}
 ol li:before {counter-increment:stage;content:counter(stage,decimal-leading-zero);display:block;color:var(--accent);margin-bottom:var(--space-2)}
@@ -118,6 +124,7 @@ footer .identity {width:fit-content}
  #iletisim {grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(min-width:57rem){
+ .trio {grid-template-columns:repeat(3,minmax(0,1fr))}
  .cover {grid-template-columns:minmax(0,1.04fr) minmax(0,1fr);gap:0;padding-block:var(--space-3)}
  .cosmos {width:105%;margin-left:-5%}
  .masthead nav {order:0}

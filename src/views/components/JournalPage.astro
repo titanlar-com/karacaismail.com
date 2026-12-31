@@ -1,6 +1,7 @@
 ---
 import type {AdvisoryViewModel} from '../../viewmodels/AdvisoryViewModel'
 import Directory from './Directory.astro'
+import Identity from './Identity.astro'
 import {Calculator} from '../islands/Calculator'
 interface Props {vm:AdvisoryViewModel}
 const {vm}=Astro.props
@@ -52,6 +53,7 @@ const row=article?.row
  {vm.isExperience&&<a class="back" href="/profil/ismail-karaca">İsmail Karaca’nın profili ↗</a>}
  {vm.parent && <a class="back" href={'/hizmetler/'+vm.parent.slug}>{vm.parent.title} danışmanlığı ↗</a>}
 </article>}
+{vm.isProfile&&<Identity vm={vm}/>}
 {vm.isProfile&&<section class="wrap block">
  <div class="headline"><h2>İsmail Karaca’nın mesleki deneyimi</h2><a class="back" href="/deneyim">Deneyim dizini →</a></div>
  <Directory items={vm.experience}/>

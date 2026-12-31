@@ -1,0 +1,20 @@
+---
+import type {AdvisoryViewModel} from '../../viewmodels/AdvisoryViewModel'
+interface Props {vm:AdvisoryViewModel; label?:string}
+const {vm,label}=Astro.props
+const {title,text,groups}=vm.identity
+const here=Astro.url.pathname.replace(/\/$/,'')
+---
+<section id="kimlik" class="wrap block" aria-labelledby="kimlik-baslik">
+ {label && <p class="label">{label}</p>}
+ <h2 id="kimlik-baslik">{title}</h2>
+ <p class="intro">{text}</p>
+ <div class="trio">
+  {groups.map((group,i)=><section aria-labelledby={'kimlik-'+i}>
+   <h3 id={'kimlik-'+i}><span class="label" aria-hidden="true">0{i+1}</span> {group.title}</h3>
+   <p>{group.lead}</p>
+   <ul>{group.items.map(item=><li><strong>{item.name}</strong>{item.detail&&<small>{item.detail}</small>}</li>)}</ul>
+   {group.link.href!==here&&<a class="back" href={group.link.href}>{group.link.label} <span aria-hidden="true">→</span></a>}
+  </section>)}
+ </div>
+</section>

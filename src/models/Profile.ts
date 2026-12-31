@@ -2,7 +2,7 @@ import { Entity } from './Entity'
 
 export interface ProfileData {
   id: string; name: string; role: string; jobTitle: string; org: string; orgUrl: string; city: string
-  github: string; githubOrg: string; email: string; siteUrl: string
+  github: string; githubOrg: string; email: string; siteUrl: string; sameAs: string[]
   seo: { title: string; description: string }
 }
 
@@ -11,6 +11,9 @@ export class Profile extends Entity<ProfileData> {
 
   get name() { return this.data.name }
   get role() { return this.data.role }
+  get jobTitle() { return this.data.jobTitle }
+  /** Arama motoruna bildirilen kişisel profiller. Kuruluş hesabı içermez. */
+  get sameAs() { return [...this.data.sameAs] }
   get org() { return this.data.org }
   get orgUrl() { return this.data.orgUrl }
   get city() { return this.data.city }
@@ -29,10 +32,10 @@ export class Profile extends Entity<ProfileData> {
       '@type': 'Person',
       name: this.name,
       url: this.siteUrl,
-      jobTitle: this.data.jobTitle,
+      jobTitle: this.jobTitle,
       worksFor: { '@type': 'Organization', name: this.org, url: this.orgUrl },
       address: { '@type': 'PostalAddress', addressLocality: this.city, addressCountry: 'TR' },
-      sameAs: [this.github, this.data.githubOrg],
+      sameAs: this.sameAs,
     }
   }
 }
