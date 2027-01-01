@@ -7,7 +7,7 @@
     "title": "İsmail Karaca",
     "lead": "İsmail Karaca yönetici, danışman ve kurucudur. B2B e-ticaret, SaaS ve dijital dönüşüm alanlarında çalışır. Ajans kuruculuğuyla başlayan 15 yılı aşkın deneyimi var.",
     "parts": [
-      "Karaca bugün üç işi birlikte yürütür. Turksab Group’ta Chief Philosophy Officer olarak görev yapar. Karaca Consultant A.Ş. bünyesinde strateji çalışmalarına liderlik eder. AtonotA, corecore ve idpass’in sahibi ve kurucusudur. Geçmişte Nego-Global’de yurt dışına satış, HTH Group’ta üretim süreçlerinin dijitalleşmesi üzerine çalıştı. Hajans’ta e-ticaret yazılımı geliştiren teknik ekibi yönetti.",
+      "Karaca, Karaca Consultant A.Ş. bünyesinde strateji çalışmalarına liderlik eder. 2023’ten beri Titanlar.com’un kurucusu ve sahibidir. Aralık 2025’ten beri AtonotA’da mentör ve yatırımcıdır. AtonotA, corecore ve idpass’in yatırımcısıdır. Karaca, 16 Temmuz 2025 ile 1 Ocak 2027 arasında Türksab Grup’ta strateji ve kararlardan sorumluydu. Aynı dönemde CronBI, istoc.com ve thoptan.com’da yöneticilik yaptı.",
       "Yeni bir satış kanalını değerlendirirken ekibin ilk siparişi nasıl karşılayacağını sorar. Sipariş hangi sisteme düşecek? Stok bilgisini kim güncelleyecek? Bu sorular, yatırım bütçesine hangi işlerin girmesi gerektiğini belirlemeye yardımcı olur.",
       "Karaca, ilk görüşmede şirketin karar gündemini dinler. Ekip, seçeneklerin maliyetlerini ve dayandıkları varsayımları karşılaştırır. Yönetimle birlikte bir sonraki incelemenin kapsamını belirler."
     ],
@@ -1718,32 +1718,74 @@
     "order": 117
   },
   {
-    "id": "deneyim-turksab-group",
+    "id": "deneyim-titanlar",
     "category": "deneyim",
-    "service": "",
-    "slug": "turksab-group",
-    "title": "Turksab Group’ta üst düzey yönetim",
-    "lead": "İsmail Karaca, 16 Temmuz 2025’ten beri Turksab Group’ta Chief Philosophy Officer olarak görev yapıyor. Görev sürüyor.",
+    "service": "organizasyon-ve-liderlik",
+    "slug": "titanlar",
+    "title": "Titanlar.com’da eğitim ve mentörlük",
+    "lead": "İsmail Karaca, 2023’ten beri Titanlar.com’un kurucusu ve sahibidir.",
     "parts": [
-      "Karaca, grubun en üst düzey yöneticisidir. Kararları verir ve stratejiyi kurar. Aynı tarihten beri CronBI şirketinde CEO görevini de yürütüyor.",
-      "Karaca, istoc.com girişiminde CTO, thoptan.com girişiminde genel koordinatördür. İki girişimin yazılım geliştirme çalışmalarını yönetir. Çalışmaların yürütülmesini sağlar.",
-      "Bir yönetici aynı anda birkaç işte görev aldığında hangi kararı kim verecek? Her iş için karar sahibini yazılı olarak belirlemek, bekleyen kararları görünür kılabilir."
+      "Karaca, Titanlar.com’da gençlere eğitim veriyor. İşletmelere de yol gösteriyor.",
+      "Karaca, eğitim çalışmalarının yanında mentörlük yapıyor. Eğitim sonrasında da işletmelere danışmanlık veriyor.",
+      "Bir eğitim bittiğinde katılımcı öğrendiğini hangi işte deneyecek? İlk uygulamayı eğitim sırasında seçmek, öğrenilenin işe dönüşmesini kolaylaştırabilir."
     ],
     "order": 118
   },
   {
-    "id": "deneyim-titanlar",
+    "id": "deneyim-turksab-group",
     "category": "deneyim",
-    "service": "",
-    "slug": "titanlar",
-    "title": "Titanlar’da eğitim ve danışmanlık",
-    "lead": "İsmail Karaca, 2023’ten beri Titanlar girişimi ve markası altında eğitmen ve danışman olarak çalışıyor. Görev sürüyor.",
+    "service": "buyume-stratejisi",
+    "slug": "turksab-group",
+    "title": "Türksab Grup’ta üst düzey yönetim",
+    "lead": "İsmail Karaca, 16 Temmuz 2025 ile 1 Ocak 2027 arasında Türksab Grup’ta Chief Philosophy Officer (CPO) olarak görev yaptı.",
     "parts": [
-      "Karaca, deneyimlerini eğitimlerle gençlere aktarıyor. Aynı eğitimlerle işletmelere de yol gösteriyor.",
-      "Eğitimlerin sonunda bazı iş fırsatları ortaya çıkıyor. Karaca bu fırsatları değerlendirir ve danışmanlık hizmeti verir.",
-      "Bir eğitim bittiğinde katılımcı öğrendiğini hangi işte deneyecek? İlk uygulamayı eğitim sırasında seçmek, öğrenilenin işe dönüşmesini kolaylaştırabilir."
+      "Karaca, grubun üst düzey strateji ve karar süreçlerinden sorumluydu.",
+      "Aynı dönemde CronBI’da genel müdür, istoc.com’da teknoloji direktörü ve thoptan.com’da genel koordinatördü. Karaca, istoc.com ve thoptan.com yazılımlarının geliştirilmesini yönetti.",
+      "Bir yönetici aynı anda birkaç işte görev aldığında hangi kararı kim verecek? Her iş için karar sahibini yazılı olarak belirlemek, bekleyen kararları görünür kılabilir."
     ],
     "order": 119
+  },
+  {
+    "id": "deneyim-cronbi",
+    "category": "deneyim",
+    "service": "organizasyon-ve-liderlik",
+    "slug": "cronbi",
+    "title": "CronBI’da şirket yönetimi",
+    "lead": "İsmail Karaca, 16 Temmuz 2025 ile 1 Ocak 2027 arasında CronBI’da genel müdür (CEO) olarak görev yaptı.",
+    "parts": [
+      "Karaca, CronBI’ın genel yönetimini üstlendi. Bu görevi Türksab Grup’taki strateji sorumluluğuyla aynı dönemde yürüttü.",
+      "Şirket yönetiminde bir kararın hangi aşamada genel müdüre geleceği önemlidir. Örneğin bir harcamanın tutarı kadar, şirketi ne kadar süreyle bağladığı da kararı etkileyebilir.",
+      "Bir yıllık hizmet sözleşmesini kim onaylayabilir? Aylık bedel ekibin harcama sınırının altında kalsa bile toplam tutar bu sınırı aşabilir."
+    ],
+    "order": 120
+  },
+  {
+    "id": "deneyim-istoc-com",
+    "category": "deneyim",
+    "service": "teknoloji-veri-ve-yapay-zeka",
+    "slug": "istoc-com",
+    "title": "istoc.com’da teknoloji yönetimi",
+    "lead": "İsmail Karaca, 16 Temmuz 2025 ile 1 Ocak 2027 arasında istoc.com’da teknoloji direktörü (CTO) olarak görev yaptı.",
+    "parts": [
+      "Karaca, istoc.com girişiminin yazılımının geliştirilmesini yönetti.",
+      "Bir yazılım ekibi ilk sürüme hangi işleri alacak? Örneğin sipariş ekranını hazırlarken stok bilgisinin nereden geleceğini de belirlemek gerekir.",
+      "Stok bilgisi güncel değilse müşteri sipariş verebilmeli mi? Bu kararı yazılım ekibine aktarmadan önce satış ve depo ekiplerinin yanıtlarını karşılaştırın."
+    ],
+    "order": 121
+  },
+  {
+    "id": "deneyim-thoptan-com",
+    "category": "deneyim",
+    "service": "teknoloji-veri-ve-yapay-zeka",
+    "slug": "thoptan-com",
+    "title": "thoptan.com’da genel koordinasyon",
+    "lead": "İsmail Karaca, 16 Temmuz 2025 ile 1 Ocak 2027 arasında thoptan.com’da Genel Koordinatör olarak görev yaptı.",
+    "parts": [
+      "Karaca, thoptan.com girişiminin yazılımının geliştirilmesini yönetti.",
+      "Bir satış ekibinin istediği değişiklik, yazılımda birden fazla ekranı etkileyebilir. Örneğin toplu siparişlerde fiyat değişiyorsa teklif ve ödeme ekranları aynı kuralı izlemelidir.",
+      "Sipariş miktarı değiştiğinde yeni fiyatı kim onaylar? Örnek bir siparişi tekliften ödemeye kadar izlemek, eksik adımları gösterebilir."
+    ],
+    "order": 122
   },
   {
     "id": "deneyim-hajans",
@@ -1754,10 +1796,10 @@
     "lead": "2019 ile 2023 arasında İsmail Karaca, Hajans Ar-Ge Teknolojileri A.Ş.’de teknoloji direktörü olarak çalıştı. Hajans’ın çatı şirketi HTH Group’tur.",
     "parts": [
       "Karaca, Zaim Teknopark’ta 30’dan fazla kişiden oluşan teknik ekibi yönetti. Aynı platformda farklı satış modellerini destekleyecek ürünlerin geliştirilmesine liderlik etti.",
-      "Platform, işletmeler arası satıştan üreticinin tüketiciye doğrudan satışına kadar farklı modeller arasında geçiş sağlıyordu. Çoğu mesleğinin başında olan geliştiriciler, ilk kullanılabilir sürümü bir yıldan kısa sürede hazırladı.",
+      "Platform, işletmeler arası satıştan üreticinin tüketiciye doğrudan satışına kadar farklı modeller arasında geçiş sağlıyordu. Çoğu mesleğinin başında olan geliştiriciler, ilk kullanılabilir sürümü bir yıldan kısa sürede hazırladı. Hajans’ın 2021 mali yılındaki yıllık cirosu 4,2 milyon avroydu. Şirketin faiz, amortisman ve vergi öncesi kâr marjı, yani EBITDA marjı %34’tü.",
       "Yeni bir satış modeline geçerken hangi işlevleri yeniden geliştirmek gerekir? Örneğin bayi siparişiyle tüketici siparişi aynı stoktan karşılanabilir. Fiyatı belirleyen kurallar ise her kanalda farklı olabilir."
     ],
-    "order": 120
+    "order": 123
   },
   {
     "id": "deneyim-hth-group",
@@ -1771,7 +1813,7 @@
       "Şirket içindeki çay ve kahve siparişleri bile bu sistem üzerinden mutfağa iletiliyordu. Böylece çalışanlar, gündelik bir talebi iletmek için de şirketin ortak yazılımını kullanıyordu.",
       "Yeni sistem devreye girdikten sonra çalışanlar hangi işleri hâlâ telefonla takip ediyor? O işlerden birini talebin açıldığı andan tamamlandığı ana kadar izlemek, eksik adımı gösterebilir."
     ],
-    "order": 121
+    "order": 124
   },
   {
     "id": "deneyim-nego-global",
@@ -1785,7 +1827,7 @@
       "Hangi tasarımların üretileceği ve yurt dışında nasıl satılacağı üzerine çalıştı. Karaca’nın görev döneminde Nego-Global’in sıfırdan başlayan e-ihracat cirosu 90 günde 90 bin ABD dolarını aştı.",
       "Yeni bir pazara hangi ürünlerle girmeli? Bir ayakkabı modeline ilgi yüksek olabilir. Beklenen numara dağılımını üretim planıyla karşılaştırmak, hangi siparişlerin zamanında teslim edilebileceğini gösterir."
     ],
-    "order": 122
+    "order": 125
   },
   {
     "id": "deneyim-danismanlik",
@@ -1799,7 +1841,7 @@
       "E-ihracat projelerinin yanı sıra bulut altyapısı üzerine çalıştı. Bu çalışmalar arasında yazılım ekiplerinin uygulama geliştirip çalıştırabildiği çevrim içi platformlar da yer aldı.",
       "İki yazılım aynı sipariş için farklı teslim tarihleri gösterirse ekip hangi kaydı esas alacak? Sistemleri birbirine bağlamadan önce her bilginin nerede güncelleneceğini belirlemek gerekir."
     ],
-    "order": 123
+    "order": 126
   },
   {
     "id": "deneyim-aveneva360",
@@ -1813,6 +1855,6 @@
       "Ekip, basılı malzemeler hazırladı, internet siteleri geliştirdi ve sosyal medya çalışmaları yürüttü. Sitelerin arama sonuçlarında bulunmasını kolaylaştıracak düzenlemeler yaptı. Karaca bu dönemin sonunda ajansı devretti.",
       "Kurucu ayrıldığında hangi kararlar ekibin içinde alınabilecek? Bir müşteri teslim tarihini öne çektiğinde kimin yeni bir tarih verebildiğine bakın. Bu karar, yetkinin nerede toplandığını gösterir."
     ],
-    "order": 124
+    "order": 127
   }
 ]

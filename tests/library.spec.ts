@@ -2,7 +2,7 @@ import {test,expect} from '@playwright/test'
 test('yayın dizini her yönetim konusuna doğrudan ulaşır',async({page,request})=>{
  const xml=await (await request.get('/sitemap.xml')).text()
  const paths=[...xml.matchAll(/<loc>https:\/\/karacaismail.com(.*?)<\/loc>/g)].map(m=>m[1])
- for(const [slug,count] of Object.entries({uzmanliklar:40,sektorler:10,kurumlar:6,yoneticiler:6,perspektifler:20,ornekler:10,yontemler:10,araclar:10,profil:5,deneyim:7})){
+ for(const [slug,count] of Object.entries({uzmanliklar:40,sektorler:10,kurumlar:6,yoneticiler:6,perspektifler:20,ornekler:10,yontemler:10,araclar:10,profil:5,deneyim:10})){
    expect(paths.filter(path=>path.startsWith('/'+slug+'/'))).toHaveLength(count)
    await page.goto('/'+slug)
    await expect(page.locator('main h1')).toHaveCount(1)
@@ -14,7 +14,7 @@ test('profil ve hizmetler aynı deneyime bağlanır',async({page})=>{
  await page.goto('/')
  await expect(page.locator('#ekip a[href="/deneyim"]')).toBeVisible()
  await page.goto('/profil/ismail-karaca')
- await expect(page.locator('main a[href^="/deneyim/"]')).toHaveCount(7)
+ await expect(page.locator('main a[href^="/deneyim/"]')).toHaveCount(10)
  await page.goto('/hizmetler/teknoloji-veri-ve-yapay-zeka')
  await page.locator('main a[href="/deneyim/hajans"]').click()
  await expect(page.locator('main h1')).toContainText('Hajans')
@@ -24,6 +24,7 @@ test('profil ve hizmetler aynı deneyime bağlanır',async({page})=>{
 })
 test('hesaplama girdilerle güncellenir ve sıfırlanır',async({page})=>{
  await page.goto('/araclar/buyume-stratejisi')
+ await page.locator('astro-island[component-export="Calculator"]:not([ssr])').waitFor()
  const inputs=page.getByRole('spinbutton')
  await inputs.first().fill('500')
  await inputs.nth(1).fill('20')

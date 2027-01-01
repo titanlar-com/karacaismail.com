@@ -159,17 +159,21 @@
       "Vergi, sigorta ve adli inceleme"
     ],
     "identity": {
-      "heading": "Yönetim, danışmanlık ve ürünler",
-      "description": "İsmail Karaca yönetici, danışman ve kurucudur. B2B e-ticaret, SaaS ve dijital dönüşüm alanlarında çalışır. Yönetim görevleri, danışmanlığı ve ürünleri bu sitededir.",
+      "heading": "Yönetim, danışmanlık ve yatırım",
+      "description": "İsmail Karaca yönetici, danışman ve kurucudur. B2B e-ticaret, SaaS ve dijital dönüşüm alanlarında çalışır. Titanlar.com’un kurucusu ve sahibidir.",
       "text": "B2B e-ticaret, SaaS ve dijital dönüşüm alanlarında çalışıyorum.",
       "groups": [
         {
-          "title": "Yönetim ve güncel çalışmalar",
-          "lead": "Bugün yürüttüğüm görevler.",
+          "title": "Yönetim deneyimi",
+          "lead": "Titanlar.com’daki çalışmalarımı sürdürüyorum. Diğer dört görevimi 16 Temmuz 2025 ile 1 Ocak 2027 arasında yürüttüm.",
           "items": [
             {
-              "name": "Turksab Group",
-              "detail": "Chief Philosophy Officer"
+              "name": "Titanlar.com",
+              "detail": "Kurucusu ve sahibi, 2023’ten beri"
+            },
+            {
+              "name": "Türksab Grup",
+              "detail": "Chief Philosophy Officer (CPO)"
             },
             {
               "name": "CronBI",
@@ -181,11 +185,7 @@
             },
             {
               "name": "thoptan.com",
-              "detail": "Genel koordinatör"
-            },
-            {
-              "name": "Titanlar",
-              "detail": "Eğitmen ve danışman"
+              "detail": "Genel Koordinatör"
             }
           ],
           "link": {
@@ -208,17 +208,16 @@
           }
         },
         {
-          "title": "Ürünlerim",
-          "lead": "Bu ürünlerin sahibi ve kurucusuyum.",
+          "title": "Mentörlük ve yatırım",
+          "lead": "Aralık 2025’ten beri AtonotA’da mentör ve yatırımcıyım.",
           "items": [
             {
-              "name": "AtonotA"
+              "name": "Titanlar.com",
+              "detail": "Gençlere eğitim veriyor, işletmelere yol gösteriyorum. Mentörlük yapıyor, eğitim sonrasında danışmanlık veriyorum."
             },
             {
-              "name": "corecore"
-            },
-            {
-              "name": "idpass"
+              "name": "AtonotA",
+              "detail": "AtonotA, corecore ve idpass’in yatırımcısıdır."
             }
           ],
           "link": {

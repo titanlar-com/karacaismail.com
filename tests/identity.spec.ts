@@ -18,9 +18,9 @@ async function head(request:APIRequestContext,path:string){
 }
 const SAME_AS=['https://github.com/karacaismail','https://www.linkedin.com/in/karacaismailofficial/','https://www.behance.net/karacaismail']
 const GROUPS:Record<string,string[]>={
- 'Yönetim ve güncel çalışmalar':['Turksab Group','Chief Philosophy Officer','CronBI','CEO','istoc.com','CTO','thoptan.com','Genel koordinatör','Titanlar','Eğitmen ve danışman'],
+ 'Yönetim deneyimi':['Türksab Grup','Chief Philosophy Officer','CronBI','CEO','istoc.com','CTO','thoptan.com','Genel Koordinatör','Titanlar.com','Kurucusu ve sahibi'],
  'Danışmanlık':['Karaca Consultant A.Ş.'],
- 'Ürünlerim':['AtonotA','corecore','idpass','sahibi ve kurucusu'],
+ 'Mentörlük ve yatırım':['AtonotA','corecore','idpass','Aralık 2025’ten beri'],
 }
 
 async function pages(request:APIRequestContext){
@@ -53,7 +53,7 @@ test('ana sayfa üç işi adlarıyla ve eşit ağırlıkta gösterir',async({pag
 test('üç iş JS olmadan da okunur',async({browser})=>{
  const page=await browser.newPage({javaScriptEnabled:false})
  await page.goto('/')
- for(const name of ['Turksab Group','Karaca Consultant A.Ş.','AtonotA']) await expect(page.locator('#kimlik')).toContainText(name)
+ for(const name of ['Türksab Grup','Karaca Consultant A.Ş.','AtonotA']) await expect(page.locator('#kimlik')).toContainText(name)
  await page.close()
 })
 
@@ -87,20 +87,27 @@ test('kimlik bölümündeki bağlantıda klavye odağı çevreyi sarmadan görü
 test('deneyim sayfası güncel görevleri başta gösterir',async({page})=>{
  await page.goto('/deneyim')
  const items=page.locator('.directory a')
- await expect(items).toHaveCount(7)
- await expect(items.nth(0)).toContainText('Turksab Group')
- await expect(items.nth(1)).toContainText('Titanlar')
- await expect(page.locator('main .intro')).not.toContainText('2010 ile 2023')
- await items.nth(0).click()
+ await expect(items).toHaveCount(10)
+ await expect(items.first()).toContainText('Titanlar.com')
+ await items.first().click()
  const main=page.locator('main')
- await expect(main.locator('.intro')).toContainText('16 Temmuz 2025')
- await expect(main.locator('.intro')).toContainText('Chief Philosophy Officer')
- await expect(main.locator('.intro')).toContainText('sürüyor')
- for(const name of ['CronBI','istoc.com','thoptan.com']) await expect(main.locator('article')).toContainText(name)
- await page.goto('/deneyim/titanlar')
  await expect(main.locator('.intro')).toContainText('2023')
- await expect(main.locator('.intro')).toContainText('sürüyor')
- await expect(main.locator('.intro')).toContainText(/eğitmen ve danışman/i)
+ await expect(main.locator('.intro')).toContainText('kurucusu ve sahibi')
+ for(const word of ['gençlere','işletmelere','mentörlük','danışmanlık']) await expect(main.locator('article')).toContainText(word)
+})
+
+for(const [slug,role,service] of [
+ ['turksab-group','Chief Philosophy Officer (CPO)','buyume-stratejisi'],
+ ['cronbi','CEO','organizasyon-ve-liderlik'],
+ ['istoc-com','CTO','teknoloji-veri-ve-yapay-zeka'],
+ ['thoptan-com','Genel Koordinatör','teknoloji-veri-ve-yapay-zeka'],
+]) test(slug+' görevi ve hizmet bağlantısı',async({page})=>{
+ await page.goto('/hizmetler/'+service)
+ await page.locator('dl a[href="/deneyim/'+slug+'"]').click()
+ const intro=page.locator('main .intro')
+ for(const term of ['16 Temmuz 2025','1 Ocak 2027',role]) await expect(intro).toContainText(term)
+ await expect(intro).not.toContainText('sürüyor')
+ if(slug.endsWith('-com')) await expect(page.locator('article')).toContainText('yazılımının geliştirilmesini yönetti')
 })
 
 test('Hajans dönemi 2019 ile başlar ve çatı şirketi yazar',async({page})=>{
@@ -109,12 +116,14 @@ test('Hajans dönemi 2019 ile başlar ve çatı şirketi yazar',async({page})=>{
  await expect(intro).toContainText('2019 ile 2023')
  await expect(intro).toContainText('HTH Group')
  await expect(intro).toContainText('çatı şirket')
+ await expect(page.locator('article')).toContainText('Hajans’ın 2021 mali yılındaki yıllık cirosu 4,2 milyon avroydu.')
+ await expect(page.locator('article')).toContainText('EBITDA marjı %34’tü.')
 })
 
 test('profil sayfası güncel görevleri ve ürünleri yansıtır',async({page})=>{
  await page.goto('/profil/ismail-karaca')
  const main=page.locator('main')
- for(const name of ['Turksab Group','Chief Philosophy Officer','CronBI','istoc.com','thoptan.com','Titanlar','Karaca Consultant A.Ş.','AtonotA','corecore','idpass','sahibi ve kurucusu']) await expect(main).toContainText(name)
+ for(const name of ['Türksab Grup','Chief Philosophy Officer','CronBI','istoc.com','thoptan.com','Titanlar','Karaca Consultant A.Ş.','AtonotA','corecore','idpass','mentör ve yatırımcı']) await expect(main).toContainText(name)
  await expect(main.locator('a[href="/deneyim/turksab-group"]')).toBeVisible()
  await expect(main.locator('a[href="/deneyim/titanlar"]')).toBeVisible()
 })
@@ -140,28 +149,26 @@ test('sitede eski tarih, yasak ifade ve hazır olmayan site bağlantısı kalmaz
   expect(text,path).not.toContain('2010 ile 2023')
   expect(text.toLocaleLowerCase('tr'),path).not.toContain('fikir babası')
   expect(text,path).not.toMatch(/Frappe|ERPNext|Keycloak|CronHR/i)
-  // CPO yalnız satın alma yöneticileri sayfasının başlığında geçer, kişinin unvanında geçmez
-  expect(text.replaceAll('COO ve CPO',''),path).not.toMatch(/\bCPO\b/)
-  expect(text,path).not.toMatch(/Türks\/AB|Türksab|Türksa\/AB/)
-  // Yalnız görev bitiş iddiasını arar. Altbilgideki telif yılı derleme yılına göre değişir, o yüzden çıplak yıl aranmaz.
-  expect(text,path).not.toMatch(/1 Ocak 2027|20\d\d\s*(-|–|ile)\s*2027|2027(’|')?(ye|e) kadar/)
+  expect(text,path).not.toMatch(/Türks\/AB|Turksab Group|Türksa\/AB|sahibi ve kurucusuyum/)
   expect(html,path).not.toMatch(/href="https?:\/\/(www\.)?(titanlar|cronbi)\.com/i)
  }
 })
 
-test('ürünler yalnız adıyla yazılır, açıklama ve durum iddiası taşımaz',async({page})=>{
+test('AtonotA ve İsmail Karaca’nın yatırımları ayrılır',async({page})=>{
  for(const path of ['/','/profil/ismail-karaca']){
   await page.goto(path)
   const products=page.locator('#kimlik .trio > section').nth(2)
-  await expect(products.locator('li')).toHaveText(['AtonotA','corecore','idpass'])
+  await expect(products).toContainText('Aralık 2025’ten beri AtonotA’da mentör ve yatırımcıyım.')
+  await expect(products).toContainText('AtonotA, corecore ve idpass’in yatırımcısıdır.')
+  await expect(products).not.toContainText(/sahibi|kurucu/i)
   await expect(products).not.toContainText(/çatı şirket|sermaye|hazır|geliştirme aşamasında|yakında/i)
  }
 })
 
-test('Turksab Group görevleri sahiplik iddiası taşımaz',async({page})=>{
+test('Türksab Grup görevleri sahiplik iddiası taşımaz',async({page})=>{
  await page.goto('/')
  const management=page.locator('#kimlik .trio > section').first()
- await expect(management).not.toContainText(/ortak|hissedar|kurucu|girişimim|sahibi/i)
+ expect((await management.locator('li').filter({hasNotText:'Titanlar.com'}).allTextContents()).join(' ')).not.toMatch(/ortak|hissedar|kurucu|girişimim|sahibi/i)
  await page.goto('/deneyim')
  await expect(page.locator('main')).not.toContainText(/Karaca’nın kurduğu/)
 })
@@ -180,13 +187,13 @@ test('ekip etiketi tek kimlik kaynağını kullanır',async({page})=>{
  await expect(page.locator('main')).not.toContainText('Stratejik yönetim danışmanı')
 })
 
-test('Turksab Group deneyim sayfası sahiplik iddiası ve bitiş tarihi taşımaz',async({page})=>{
+test('Türksab Grup deneyim sayfası strateji ve karar sorumluluğunu belirtir',async({page})=>{
  await page.goto('/deneyim/turksab-group')
  const main=page.locator('main')
  await expect(main).toContainText('Chief Philosophy Officer')
- await expect(main).toContainText('Görev sürüyor')
+ await expect(main.locator('article')).toContainText('üst düzey strateji ve karar')
  // 'karar sahibi' genel bir yönetim sözüdür, mülkiyet iddiası değildir
- await expect(main).not.toContainText(/ortak|hissedar|kurucu|girişimim|sahibi ve|sahibiyim/i)
+ await expect(main.locator('article')).not.toContainText(/ortak|hissedar|kurucu|girişimim|sahibi ve|sahibiyim/i)
 })
 
 test('ana sayfanın başlığı ve açıklaması kimliği taşır, yalnız danışmanlığı anlatmaz',async({request})=>{
