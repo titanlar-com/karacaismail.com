@@ -105,7 +105,7 @@ for(const [slug,role,service] of [
  await page.goto('/hizmetler/'+service)
  await page.locator('dl a[href="/deneyim/'+slug+'"]').click()
  const intro=page.locator('main .intro')
- for(const term of ['16 Temmuz 2025','1 Ocak 2027',role]) await expect(intro).toContainText(term)
+ for(const term of ['16 Temmuz 2025 Çarşamba günü','1 Ocak 2027 Cuma günü',role]) await expect(intro).toContainText(term)
  await expect(intro).not.toContainText('sürüyor')
  if(slug.endsWith('-com')) await expect(page.locator('article')).toContainText('yazılımının geliştirilmesini yönetti')
 })
@@ -157,6 +157,9 @@ test('sitede eski tarih, yasak ifade ve hazır olmayan site bağlantısı kalmaz
 test('AtonotA ve İsmail Karaca’nın yatırımları ayrılır',async({page})=>{
  for(const path of ['/','/profil/ismail-karaca']){
   await page.goto(path)
+  const management=page.locator('#kimlik .trio > section').first()
+  await expect(management).toContainText('16 Temmuz 2025 Çarşamba günü')
+  await expect(management).toContainText('1 Ocak 2027 Cuma günü')
   const products=page.locator('#kimlik .trio > section').nth(2)
   await expect(products).toContainText('Aralık 2025’ten beri AtonotA’da mentör ve yatırımcıyım.')
   await expect(products).toContainText('AtonotA, corecore ve idpass’in yatırımcısıdır.')
