@@ -62,6 +62,8 @@ test('Sayfa yeni adrestedir ve eski adres oraya yönlenir', async ({ page, reque
   const moved = await (await request.get(oldPath)).text();
   expect(moved).toContain('lang="tr"');
   expect(moved).toContain('Rehberin yeni adresini açın');
+  await page.goto(oldPath + '#hesap');
+  await expect(page).toHaveURL(/\/rise\/#hesap$/);
   await page.goto(oldPath);
   await expect(page).toHaveURL(/\/rise\/$/);
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
@@ -172,4 +174,12 @@ test('Hatalı yayın verisi şemadan geçmez', () => {
   expect(check(data => data.releases.push({ ...live, state: 'incelemede' }))).toBe(false);
   expect(check(data => data.releases.push(live, live))).toBe(false);
   expect(check(data => data.members.push('Bilinmeyen'))).toBe(false);
+});
+
+test('İç denemedeki platformlar süzülür', async ({ page }) => {
+  await page.goto(path);
+  await page.getByRole('radio', { name: 'İç denemede' }).check();
+  const expected = names.filter(name => inState('iç denemede', name).length);
+  expect(expected.length).toBeGreaterThan(0);
+  await expect(page.locator('[data-platform]:visible')).toHaveCount(expected.length);
 });

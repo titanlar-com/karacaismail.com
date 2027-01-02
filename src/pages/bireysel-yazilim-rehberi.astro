@@ -1,4 +1,7 @@
 ---
+import '@fontsource-variable/outfit';
+import '../styles/tokens.css';
+import '../styles/guide.css';
 // Rehberin eski adresi. Ziyaretçiyi yeni adrese götürür.
 const target = '/rise/';
 ---
@@ -7,10 +10,11 @@ const target = '/rise/';
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script is:inline>location.replace('/rise/' + location.hash)</script>
   <meta http-equiv="refresh" content={`0;url=${target}`} />
   <meta name="robots" content="noindex" />
   <link rel="canonical" href={new URL(target, Astro.site)} />
   <title>Rehber yeni adresine taşındı</title>
 </head>
-<body><a href={target}>Rehberin yeni adresini açın</a></body>
+<body class="guide"><main class="wrap"><a href={target}>Rehberin yeni adresini açın</a></main></body>
 </html>

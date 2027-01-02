@@ -21,9 +21,9 @@ const stats = [
   { value: totals.live, label: 'mağaza yayını' },
   { value: totals.review, label: 'mağaza incelemesi sürüyor' },
 ];
-const progressFilters = ['Üye oldu', 'Üye değil', 'Yayında', 'İncelemede'];
+const progressFilters = ['Üye oldu', 'Üye değil', 'Yayında', 'İncelemede', 'İç denemede'];
 const progressOf = (item: Props['platforms'][number]) => [
-  item.member ? 'Üye oldu' : 'Üye değil', item.live.length && 'Yayında', item.review.length && 'İncelemede',
+  item.member ? 'Üye oldu' : 'Üye değil', item.live.length && 'Yayında', item.review.length && 'İncelemede', item.trial.length && 'İç denemede',
 ].filter(Boolean).join('|');
 const listFormat = new Intl.ListFormat('tr');
 const names = (items: { label: string }[]) => listFormat.format(items.map(item => item.label));
