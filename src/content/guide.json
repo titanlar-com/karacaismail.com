@@ -3,7 +3,51 @@
     "id": "guide",
     "title": "Yazılım ve oyun satışı",
     "lead": "Türkiye’den bireysel hesapla satış yapabileceğiniz platformları, masrafları ve ödeme koşullarını karşılaştırın.",
-    "date": "31 Aralık 2026 Perşembe günü",
+    "date": "2 Ocak 2027 Cumartesi günü",
+    "progress": {
+      "checked": "2027-01-02",
+      "apps": [
+        { "id": "tiny-hotel", "name": "Tiny Hotel", "web": "https://karacaismail.github.io/games/tiny-hotel/" },
+        { "id": "two-little-friends", "name": "Two Little Friends", "web": "https://karacaismail.github.io/games/two-little-friends/" },
+        { "id": "tiny-island", "name": "Tiny Island", "web": "https://karacaismail.github.io/games/tiny-island/" },
+        { "id": "pota", "name": "Pota", "web": "https://karacaismail.github.io/games/pota/" },
+        { "id": "pipsworth", "name": "Pipsworth", "web": "https://karacaismail.github.io/pipsworth/" },
+        { "id": "monster-maze-3d", "name": "Monster Maze 3D", "web": "https://karacaismail.github.io/games/monster-maze-3d/" },
+        { "id": "gelin-duymasin", "name": "Gelin Duymasın", "web": "https://karacaismail.github.io/games/gelin-duymasin/" },
+        { "id": "bir-corap-daha", "name": "Bir Çorap Daha", "web": "https://karacaismail.github.io/games/bir-corap-daha/" },
+        { "id": "poz-kacti", "name": "Poz Kaçtı!", "web": "https://karacaismail.github.io/games/poz-kacti/" },
+        { "id": "yarim-duvar", "name": "Yarım Duvar", "web": "https://karacaismail.github.io/games/yarim-duvar/" },
+        { "id": "kenardan", "name": "Kenardan", "web": "https://karacaismail.github.io/games/kenardan/" },
+        { "id": "kor-sekmesi", "name": "Kor Sekmesi", "web": "https://karacaismail.github.io/games/kor-sekmesi/" }
+      ],
+      "members": [
+        "Snapcraft",
+        "Chocolatey",
+        "Apple App Store",
+        "Google Play Store",
+        "Amazon Appstore",
+        "Chrome Web Store",
+        "Mozilla Add-ons (AMO)",
+        "Opera Add-ons",
+        "Atlassian Marketplace",
+        "CrazyGames",
+        "Discord Activities",
+        "Paddle",
+        "Gumroad",
+        "JetBrains Marketplace",
+        "Unity Asset Store",
+        "CodeCanyon",
+        "ThemeForest"
+      ],
+      "releases": [
+        { "platform": "Gumroad", "app": "pipsworth", "state": "yayında", "note": "yazdırılabilir set", "href": "https://titanlar.gumroad.com/l/pipsworth-print-set" },
+        { "platform": "Apple App Store", "app": "pipsworth", "state": "incelemede" },
+        { "platform": "Chrome Web Store", "app": "pipsworth", "state": "incelemede" },
+        { "platform": "Mozilla Add-ons (AMO)", "app": "pipsworth", "state": "incelemede" },
+        { "platform": "Opera Add-ons", "app": "pipsworth", "state": "incelemede" },
+        { "platform": "Google Play Store", "app": "pipsworth", "state": "iç denemede" }
+      ]
+    },
     "sections": [
       {
         "title": "Nereden başlamalı?",

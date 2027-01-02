@@ -1,4 +1,5 @@
 ---
+import AppList from './AppList.astro';
 import KeyboardMode from './KeyboardMode.astro';
 import '@fontsource-variable/outfit';
 import '../../styles/tokens.css';
@@ -6,14 +7,26 @@ import '../../styles/guide.css';
 import type { GuideViewModel } from '../../viewmodels/GuideViewModel';
 
 type Props = Awaited<ReturnType<typeof GuideViewModel.load>>;
-const { title, lead, date, intro, sections, steps, platforms, statuses, groups } = Astro.props;
-const canonical = new URL('/bireysel-yazilim-rehberi/', Astro.site ?? 'https://karacaismail.com');
+const { title, lead, date, intro, sections, steps, platforms, totals, statuses, groups } = Astro.props;
+const canonical = new URL('/rise/', Astro.site ?? 'https://karacaismail.com');
 const starts = [
   { title: 'Android uygulaması', name: 'Google Play Store', icon: 'M8 2h8q2 0 2 2v16q0 2-2 2H8q-2 0-2-2V4q0-2 2-2ZM10 5h4M11 19h2' },
   { title: 'Bilgisayar oyunu', name: 'Itch.io', icon: 'M8 6h8q4 0 5 6l1 5q0 4-4 1l-3-3H9l-3 3q-4 3-4-1l1-5q1-6 5-6ZM6 11h4m-2-2v4m7-2h.1m2-2h.1' },
   { title: 'Dijital ürün', name: 'Shopier', icon: 'M4 8h16l1 13H3ZM8 10V7a4 4 0 0 1 8 0v3' },
 ];
 const platformId = (name: string) => 'platform-' + platforms.findIndex(item => item.name.toLowerCase() === name.toLowerCase());
+const stats = [
+  { value: `${totals.members}/${totals.platforms}`, label: 'platforma üye olundu' },
+  { value: `${totals.web.length}/${totals.apps}`, label: 'oyun web sitemizde yayında' },
+  { value: totals.live, label: 'mağaza yayını' },
+  { value: totals.review, label: 'mağaza incelemesi sürüyor' },
+];
+const progressFilters = ['Üye oldu', 'Üye değil', 'Yayında', 'İncelemede'];
+const progressOf = (item: Props['platforms'][number]) => [
+  item.member ? 'Üye oldu' : 'Üye değil', item.live.length && 'Yayında', item.review.length && 'İncelemede',
+].filter(Boolean).join('|');
+const listFormat = new Intl.ListFormat('tr');
+const names = (items: { label: string }[]) => listFormat.format(items.map(item => item.label));
 const states: Record<string, string> = { 'Uygun': 'M5 12l5 5L19 7', 'Koşullu': 'M12 5v8m0 5h.1', 'Uygun değil': 'M6 6l12 12M6 18 18 6', 'Dağıtım': 'M4 12h16m-7-7 7 7-7 7', 'Belirsiz': 'M8 9a4 4 0 1 1 6 3.5q-2 1-2 2m0 4h.1' };
 ---
 <!doctype html>
@@ -114,6 +127,14 @@ const states: Record<string, string> = { 'Uygun': 'M5 12l5 5L19 7', 'Koşullu': 
   </g>
 </svg>
     </div>
+    <section class="progress" aria-labelledby="durum">
+      <div class="bar">
+        <h2 id="durum">Yayın durumu</h2>
+        <p>Son kontrol: <time datetime={totals.checked}>{totals.checkedLabel}</time></p>
+      </div>
+      <ul class="stats">{stats.map(stat => <li><strong>{stat.value}</strong> <span>{stat.label}</span></li>)}</ul>
+      <AppList label="Web sitemizdeki oyunlar" items={totals.web} />
+    </section>
     <section class="intro">
       <h2>{intro.title}</h2>
       <div class="paths">
@@ -131,6 +152,7 @@ const states: Record<string, string> = { 'Uygun': 'M5 12l5 5L19 7', 'Koşullu': 
     </section>
     <section id="platformlar">
       <div class="bar"><h2>Platformları karşılaştırın</h2><a href="#konu-0">Teknik terimleri öğrenin</a></div>
+      <p class="notice">“Uygunluk”, bireysel hesapla satış yapılıp yapılamadığını gösterir. “Üye oldu”, o platformda hesabımız olduğunu gösterir.</p>
       <form id="filters" hidden role="search" aria-label="Platform filtreleri">
         <div class="tools">
           <label class="search">
@@ -139,7 +161,11 @@ const states: Record<string, string> = { 'Uygun': 'M5 12l5 5L19 7', 'Koşullu': 
           </label>
           <button type="reset">Filtreleri temizle</button>
         </div>
-        <fieldset><legend>Durum</legend>
+        <fieldset><legend>Üyelik ve yayın</legend>
+          <label><input type="radio" name="progress" value="" checked />Tümü</label>
+          {progressFilters.map(value => <label><input type="radio" name="progress" value={value} />{value}</label>)}
+        </fieldset>
+        <fieldset><legend>Uygunluk</legend>
           <label><input type="radio" name="status" value="" checked />Tümü</label>
           {statuses.map(s => <label><input type="radio" name="status" value={s} />{s}</label>)}
         </fieldset>
@@ -153,18 +179,28 @@ const states: Record<string, string> = { 'Uygun': 'M5 12l5 5L19 7', 'Koşullu': 
         <div class="platform-group">
           <h3>{group}</h3>
           {platforms.filter(platform => platform.group === group).map(item =>
-            <details id={platformId(item.name)} data-platform={item.name} data-status={item.status} data-group={item.group}>
+            <div data-platform={item.name} data-status={item.status} data-group={item.group} data-progress={progressOf(item)}>
+            <details class="platform" id={platformId(item.name)}>
               <summary>
                 <strong>{item.name}</strong>
                 <span class="price">{item.price}</span>
+                <span class="membership">
+                  <span class:list={['member', { off: !item.member }]}>
+                    <svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={'M10 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M3 21v-2q0-4 5-4h3' + (item.member ? 'm3 3 3 3 5-6' : 'm4 3h7')}/></svg>
+                    {item.member ? 'Üye oldu' : 'Üye değil'}
+                  </span>
+                  {item.member && <span>{item.live.length}/{totals.apps} yayında{item.review.length > 0 && ` · ${item.review.length} incelemede`}{item.trial.length > 0 && ` · ${item.trial.length} iç denemede`}</span>}
+                </span>
                 <span class="status">
                   <svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.7" fill="none" stroke-linecap="round" aria-hidden="true"><path d={states[item.status]}/></svg>
-                  {item.status}
+                  <span><span class="sr">Uygunluk: </span>{item.status}</span>
                 </span>
                 <svg class="chevron" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg>
               </summary>
               <div class="detail">
                 <dl>
+                  {item.review.length > 0 && <><dt>İncelemede</dt><dd>{names(item.review)}</dd></>}
+                  {item.trial.length > 0 && <><dt>İç denemede</dt><dd>{names(item.trial)}. Şimdilik yalnız davet edilenler deneyebilir.</dd></>}
                   <dt>Bireysel hesap</dt><dd>{item.account}</dd>
                   <dt>Ödeme</dt><dd>{item.payout}</dd>
                   <dt>Ücret</dt><dd>{item.fee}</dd>
@@ -173,6 +209,8 @@ const states: Record<string, string> = { 'Uygun': 'M5 12l5 5L19 7', 'Koşullu': 
                 <div class="links">{item.links.map(link => <a href={link.href}>{link.label}</a>)}</div>
               </div>
             </details>
+            <AppList label={`${item.name}: yayındaki uygulamalar`} items={item.live} />
+            </div>
           )}
         </div>
       )}
@@ -206,7 +244,7 @@ const states: Record<string, string> = { 'Uygun': 'M5 12l5 5L19 7', 'Koşullu': 
   <footer class="wrap bar"><a href="#icerik">Başa dönün ↑</a><span>Güncelleme · {date}</span></footer>
   <script>
     const filters = document.querySelector<HTMLFormElement>('#filters')!;
-    const cards = Array.from(document.querySelectorAll<HTMLDetailsElement>('[data-platform]'));
+    const cards = Array.from(document.querySelectorAll<HTMLElement>('[data-platform]'));
     const query = document.querySelector<HTMLInputElement>('#query')!;
     const count = document.querySelector<HTMLOutputElement>('#count')!;
     const normalize = (value: string) => value.trim().toLocaleLowerCase('tr').replaceAll('ı', 'i');
@@ -214,16 +252,18 @@ const states: Record<string, string> = { 'Uygun': 'M5 12l5 5L19 7', 'Koşullu': 
       let visible = 0;
       const term = normalize(query.value);
       const values = new FormData(filters);
+      const progress = String(values.get('progress'));
       const status = values.get('status');
       const group = values.get('group');
       for (const card of cards) {
         const data = card.dataset;
         card.hidden = !normalize(data.platform ?? '').includes(term) ||
-          (!!group && data.group !== group) || (!!status && data.status !== status);
+          (!!group && data.group !== group) || (!!status && data.status !== status) ||
+          (!!progress && !data.progress?.split('|').includes(progress));
         if (!card.hidden) visible++;
       }
       document.querySelectorAll<HTMLElement>('.platform-group').forEach(section => {
-        section.hidden = !section.querySelector('details:not([hidden])');
+        section.hidden = !section.querySelector('[data-platform]:not([hidden])');
       });
       count.value = visible ? visible + ' platform gösteriliyor.' : 'Eşleşme bulunamadı. Filtreleri temizleyin veya aramayı değiştirin.';
     }
@@ -235,7 +275,7 @@ const states: Record<string, string> = { 'Uygun': 'M5 12l5 5L19 7', 'Koşullu': 
     function openPlatform(hash: string) {
       const card = document.getElementById(hash.slice(1));
       if (!(card instanceof HTMLDetailsElement)) return;
-      if (card.hidden) {
+      if (card.closest<HTMLElement>('[data-platform]')?.hidden) {
         filters.reset();
         filter();
       }
@@ -250,7 +290,7 @@ const states: Record<string, string> = { 'Uygun': 'M5 12l5 5L19 7', 'Koşullu': 
     openPlatform(location.hash);
     const expanded = new Set<HTMLDetailsElement>();
     window.addEventListener('beforeprint', () => {
-      cards.forEach(card => {
+      document.querySelectorAll('details').forEach(card => {
         if (!card.open) expanded.add(card);
         card.open = true;
       });

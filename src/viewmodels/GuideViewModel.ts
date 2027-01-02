@@ -8,6 +8,8 @@ export class GuideViewModel {
       ...guide.content,
       intro,
       sections,
+      platforms: guide.platforms,
+      totals: guide.totals,
       groups: guide.groups,
       statuses: guide.statuses,
     };
