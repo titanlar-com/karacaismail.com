@@ -890,22 +890,18 @@
       {
         "name": "Lemon Squeezy",
         "group": "Doğrudan satış",
-        "status": "Koşullu",
-        "account": "Mağaza açılışı ürün ve kimlik incelemesine bağlıdır.",
-        "payout": "Türkiye banka ödemeleri listesinde yer alır. Kendi IBAN’ınızı doğrulayın.",
-        "fee": "Temel işlem bedeli %5 ve 0,50 USD. Uluslararası kart ve abonelik ek ücretlerini kontrol edin.",
-        "pack": "Dijital dosyayı veya lisans anahtarını tanımlayın. Test modunda ödeme ve iptal akışını deneyin.",
+        "status": "Uygun değil",
+        "account": "Yeni mağaza kaydı kapalı. Kayıt formunda Türkiye’yi seçince bu duyuru açılır.",
+        "payout": "Yeni gelir planlamayın.",
+        "fee": "Bu kanal için bütçe ayırmayın.",
+        "pack": "Yeni paket hazırlamayın. Aynı gruptaki Paddle, Gumroad ve Shopier seçeneklerine bakın.",
         "links": [
           {
-            "label": "Resmî kaynak",
-            "href": "https://docs.lemonsqueezy.com/help/getting-started/supported-countries"
-          },
-          {
-            "label": "İşlem bedeli",
-            "href": "https://docs.lemonsqueezy.com/help/getting-started/fees"
+            "label": "Kayıt formu",
+            "href": "https://auth.lemonsqueezy.com/register"
           }
         ],
-        "price": "%5 + 0,50 USD"
+        "price": "Yeni kayda kapalı"
       },
       {
         "name": "Gumroad",
